@@ -4,8 +4,15 @@ ayvexdevelopment.com: iki dilli (TR/EN), derleme adımı olmayan statik site. Ve
 push canlı yayın tetikler (Vercel Git bağlantısı).
 
 ## Dosyalar
-- `index.html` sayfa, `styles.css` görsel sistem, `script.js` dil, animasyon, özel açılır listeler ve form.
-- `api/lead.js` Vercel işlevi: iletişim formunu doğrular, imzalar (HMAC-SHA256) ve EVA'ya iletir.
+- `index.html` **elle düzenlenmez**: `node tools/site-olustur.mjs` üretir (proje içerikleri `tools/projeler-veri.mjs`,
+  ana sayfa metinleri betiğin içinde). Proje sayfaları: `node tools/projeler-olustur.mjs`.
+- `site.css` tasarım sistemi (renk, yazı ölçeği, bölümler; tüm sayfalar kullanır), `proje.css` proje sayfaları,
+  `sayfa.css` yasal sayfalar ve 404. `site.js` ana sayfa: dil, canlı pano, iş filtresi, proje planlayıcı, form.
+  (`styles.css` ve `script.js` eski tasarımdan kaldı; hiçbir sayfa kullanmıyor.)
+- `api/lead.js` Vercel işlevi: iletişim formunu doğrular, imzalar (HMAC-SHA256) ve EVA'ya iletir; ziyaretçiye
+  `AYX-XXXXXX` takip numarası döner (imzanın özetinden; EVA aynı numarayı bildirimde gösterir).
+- `api/durum.js` canlı pano: sabit 6 ürün adresini kontrol eder, sonuç CDN'de 5 dk saklanır.
+- Proje planlayıcının süre kuralları `site.js › PLAN` içinde (SSS'deki sürelere dayanır, fiyat göstermez).
 - `assets/` logolar (`logo-80/280.webp`), ikonlar, `og-image.jpg` (1200×630), proje görselleri (`-640` mobil sürüm),
   `fonts/` (Space Grotesk + Manrope, değişken woff2, latin + latin-ext; Google Fonts'a istek yok).
 - `privacy.html`, `kvkk.html`, `terms.html`, `404.html`; `vercel.json` başlıklar (CSP), yönlendirmeler.

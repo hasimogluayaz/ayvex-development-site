@@ -13,6 +13,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
 const leadHandler = require(path.join(root, "api", "lead.js"));
+const statusHandler = require(path.join(root, "api", "durum.js"));
 const vercel = JSON.parse(fs.readFileSync(path.join(root, "vercel.json"), "utf8"));
 const args = process.argv.slice(2);
 const port = Number(args.find((a) => /^\d+$/.test(a)) || process.env.PORT || 5173);
@@ -69,6 +70,16 @@ http.createServer(async (req, res) => {
       res.end("{}");
     }
     console.log("POST /api/lead →", res.statusCode);
+    return;
+  }
+  if (url.pathname === "/api/durum") {
+    try {
+      await statusHandler(req, res);
+    } catch (e) {
+      console.error(e);
+      res.statusCode = 500;
+      res.end("{}");
+    }
     return;
   }
   const file = resolveFile(url.pathname);

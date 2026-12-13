@@ -56,7 +56,9 @@ module.exports = async function handler(req, res) {
 
   // Bot tuzakları: gizli alan dolu ya da form 2.5 sn'den kısa sürede gönderildiyse sessizce "tamam" de.
   const elapsed = Number(data.elapsed);
-  if (line(data.website, 200) || !Number.isFinite(elapsed) || elapsed < 2500) return send(res, 200, { ok: true });
+  if (line(data.website, 200) || !Number.isFinite(elapsed) || elapsed < 2500) {
+    return send(res, 200, { ok: true, ref: "AYX-" + crypto.randomBytes(3).toString("hex").toUpperCase() });
+  }
 
   const lead = {
     name: line(data.name, 100),
@@ -86,6 +88,8 @@ module.exports = async function handler(req, res) {
   const body = JSON.stringify(lead);
   const ts = String(Math.floor(Date.now() / 1000));
   const sig = "sha256=" + crypto.createHmac("sha256", secret).update(ts + "." + body).digest("hex");
+  // Talep takip numarası: imzadan türetilir; EVA aynı numarayı imzanın özetinden kendisi hesaplar (sitelead.py › ref).
+  const ref = "AYX-" + crypto.createHash("sha256").update(sig).digest("hex").slice(0, 6).toUpperCase();
 
   try {
     const r = await fetch(process.env.EVA_LEAD_URL || DEFAULT_EVA_LEAD_URL, {
@@ -95,7 +99,7 @@ module.exports = async function handler(req, res) {
       redirect: "error", // imza başlıkları başka bir adrese taşınmasın
       signal: AbortSignal.timeout(8000),
     });
-    if (r.ok) return send(res, 200, { ok: true });
+    if (r.ok) return send(res, 200, { ok: true, ref });
     console.error("EVA talebi reddetti:", r.status);
     return send(res, r.status === 429 ? 429 : 502, { ok: false, error: r.status === 429 ? "rate" : "unavailable" });
   } catch (e) {
