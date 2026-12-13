@@ -1,3 +1,6 @@
 .vercel
 .claude/
 .npm-cache/
+.chrome-desktop-profile/
+.chrome-headless/
+.edge-headless/
