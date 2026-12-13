@@ -1,497 +1,2009 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>AyveX Development · Web, mobil ve SaaS geliştirme stüdyosu</title>
-    <meta name="description" content="AyveX; web sitesi, mobil uygulama ve SaaS ürünlerini tasarlayıp geliştiren, yayına alan ve ayakta tutan bağımsız stüdyo. Projenizin süresini planlayıcıyla hemen görün." />
-    <link rel="canonical" href="https://ayvexdevelopment.com/" id="canonical" />
-    <link rel="alternate" hreflang="tr" href="https://ayvexdevelopment.com/" />
-    <link rel="alternate" hreflang="en" href="https://ayvexdevelopment.com/?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="https://ayvexdevelopment.com/" />
-    <meta name="theme-color" content="#08080d" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <title>AyveX Development — Web, mobil ve SaaS geliştirme stüdyosu</title>
+
+    <meta
+      name="description"
+      content="AyveX Development; markalar ve girişimler için web sitesi, mobil uygulama ve SaaS projelerini strateji, tasarım, yazılım, deploy ve bakım dahil uçtan uca geliştirir. İstanbul."
+    />
+    <meta
+      name="keywords"
+      content="yazılım stüdyosu, web geliştirme, mobil uygulama, SaaS geliştirme, kurumsal site, özel yazılım, İstanbul yazılım, Next.js, React, Flutter"
+    />
+    <meta name="author" content="AyveX Development" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="googlebot" content="index, follow" />
+    <link
+      id="canonicalLink"
+      rel="canonical"
+      href="https://ayvexdevelopment.com/"
+    />
+    <link
+      id="alternateTr"
+      rel="alternate"
+      hreflang="tr"
+      href="https://ayvexdevelopment.com/"
+    />
+    <link
+      id="alternateEn"
+      rel="alternate"
+      hreflang="en"
+      href="https://ayvexdevelopment.com/?lang=en"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://ayvexdevelopment.com/"
+    />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta
+      id="ogUrl"
+      property="og:url"
+      content="https://ayvexdevelopment.com/"
+    />
     <meta property="og:site_name" content="AyveX Development" />
-    <meta property="og:title" content="AyveX Development · Web, mobil ve SaaS geliştirme stüdyosu" id="ogTitle" />
-    <meta property="og:description" content="Kurduğumuz ürünler şu anda çalışıyor. Web, mobil ve SaaS projelerinizi fikirden yayına taşıyoruz." id="ogDesc" />
-    <meta property="og:url" content="https://ayvexdevelopment.com/" id="ogUrl" />
-    <meta property="og:image" content="https://ayvexdevelopment.com/assets/og-image.jpg" />
-    <meta property="og:locale" content="tr_TR" id="ogLocale" />
+    <meta
+      id="ogTitle"
+      property="og:title"
+      content="AyveX Development — Web, mobil ve SaaS geliştirme stüdyosu"
+    />
+    <meta
+      id="ogDescription"
+      property="og:description"
+      content="Markalar ve girişimler için web sitesi, mobil uygulama ve SaaS projelerini tasarım, yazılım, deploy ve bakım dahil uçtan uca hayata geçiriyoruz."
+    />
+    <meta
+      property="og:image"
+      content="https://ayvexdevelopment.com/assets/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="AyveX Development — Web, mobil ve SaaS geliştirme stüdyosu" />
+    <meta id="ogLocale" property="og:locale" content="tr_TR" />
+    <meta
+      id="ogLocaleAlternate"
+      property="og:locale:alternate"
+      content="en_US"
+    />
+
+    <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/site.css" />
-    <script>
-      // Dil, ilk boyamadan önce: ?lang > kayıtlı tercih > tarayıcı
-      (function () {
-        var q = new URLSearchParams(location.search).get("lang"), s = null;
-        try { s = localStorage.getItem("ayvex-language"); } catch (e) {}
-        var l = q === "en" || q === "tr" ? q : s === "en" || s === "tr" ? s : (navigator.language || "").toLowerCase().indexOf("tr") === 0 ? "tr" : "tr";
-        if (l === "en") { document.documentElement.classList.add("is-en"); document.documentElement.lang = "en"; }
-      })();
+    <meta
+      id="twitterTitle"
+      name="twitter:title"
+      content="AyveX Development — Web, mobil ve SaaS geliştirme stüdyosu"
+    />
+    <meta
+      id="twitterDescription"
+      name="twitter:description"
+      content="Web, mobil ve SaaS projeleri için strateji, tasarım, yazılım, deploy ve bakım desteği."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ayvexdevelopment.com/assets/og-image.jpg"
+    />
+
+    <!-- Theme / PWA -->
+    <meta
+      name="theme-color"
+      content="#04090f"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta
+      name="theme-color"
+      content="#04090f"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="AyveX" />
+    <meta name="application-name" content="AyveX Development" />
+    <meta name="msapplication-TileColor" content="#04090f" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Yazı tipleri sitede barındırılır (üçüncü taraf isteği ve render engeli yok) -->
+    <link rel="preload" href="./assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <style>
+      /* Projects section: bilingual copy without changing the existing i18n system */
+      .work-section .project-en {
+        display: none;
+      }
+
+      .work-section.is-en .project-tr {
+        display: none;
+      }
+
+      .work-section.is-en .project-en {
+        display: inline;
+      }
+
+      .work-section.is-en .project-block {
+        display: block;
+      }
+
+      .work-section .project-block.project-en {
+        display: none;
+      }
+
+      .work-section.is-en .project-block.project-tr {
+        display: none;
+      }
+
+      .work-section.is-en .project-block.project-en {
+        display: block;
+      }
+    </style>
+
+    <!-- Structured data: Organization + WebSite -->
+    <script id="orgSchema" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://ayvexdevelopment.com/#organization",
+            "name": "AyveX Development",
+            "alternateName": "AyveX",
+            "url": "https://ayvexdevelopment.com/",
+            "logo": "https://ayvexdevelopment.com/assets/ayvex-logo-alone.png",
+            "image": "https://ayvexdevelopment.com/assets/og-image.jpg",
+            "email": "ayvexdevelopment@gmail.com",
+            "description": "Markalar ve girişimler için web sitesi, mobil uygulama ve SaaS projelerini strateji, tasarım, yazılım ve yayına alma dahil uçtan uca geliştiren bağımsız teknoloji stüdyosu.",
+            "foundingLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "İstanbul",
+                "addressCountry": "TR"
+              }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "İstanbul",
+              "addressCountry": "TR"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "email": "ayvexdevelopment@gmail.com",
+              "contactType": "customer support",
+              "availableLanguage": ["Turkish", "English"]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://ayvexdevelopment.com/#website",
+            "url": "https://ayvexdevelopment.com/",
+            "name": "AyveX Development",
+            "publisher": {
+              "@id": "https://ayvexdevelopment.com/#organization"
+            },
+            "inLanguage": ["tr", "en"]
+          }
+        ]
+      }
     </script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"AyveX Development","url":"https://ayvexdevelopment.com/","logo":"https://ayvexdevelopment.com/assets/logo-280.webp","image":"https://ayvexdevelopment.com/assets/og-image.jpg","email":"ayvexdevelopment@gmail.com","areaServed":["TR","Worldwide"],"address":{"@type":"PostalAddress","addressLocality":"İstanbul","addressCountry":"TR"},"description":"Web sitesi, mobil uygulama ve SaaS ürünlerini tasarlayıp geliştiren bağımsız stüdyo."}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Fiyatlandırma nasıl çalışıyor?","acceptedAnswer":{"@type":"Answer","text":"Sabit fiyat veriyoruz. Keşif görüşmesinden sonra kapsamı yazıya döker, işin tamamı için net bir teklif hazırlarız. Süreç içinde sürpriz ek ücret çıkmaz; kapsam değişirse önce yazılı olarak konuşuruz."}},{"@type":"Question","name":"Bir proje ne kadar sürer?","acceptedAnswer":{"@type":"Answer","text":"Kurumsal site genelde 1–2 hafta, özellikli bir web uygulaması 3–6 hafta, web ve mobil birlikte 6–10 hafta sürer. Yukarıdaki planlayıcı seçimlerinize göre daha yakın bir tahmin verir."}},{"@type":"Question","name":"Yayından sonra destek veriyor musunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. İlk ay hata düzeltmeleri ücretsiz. Sonrasında içerik güncellemesi, güvenlik, yedek ve aylık rapor içeren bakım paketi alabilirsiniz."}},{"@type":"Question","name":"Kodun ve hesapların sahibi kim?","acceptedAnswer":{"@type":"Answer","text":"Siz. Kod, alan adı, sunucu ve mağaza hesapları sizin adınıza açılır. İsterseniz işi daha sonra başka bir ekiple sürdürebilirsiniz."}},{"@type":"Question","name":"Tasarımım hazır, yalnız geliştirme yapar mısınız?","acceptedAnswer":{"@type":"Answer","text":"Yaparız. Figma dosyanız varsa doğrudan geliştirme ve yayın aşamalarından başlarız; tasarımdaki eksik durumları (boş ekran, hata, yükleniyor) da tamamlarız."}},{"@type":"Question","name":"Uzaktan mı çalışıyorsunuz?","acceptedAnswer":{"@type":"Answer","text":"Evet. İstanbul'dayız; görüşmeleri Google Meet ile yapıyor, ilerlemeyi her hafta paylaştığımız test adresinden gösteriyoruz."}}]}</script>
+
+    <!-- Structured data: FAQPage -->
+    <script id="faqSchema" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Fiyatlandırma nasıl çalışıyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sabit fiyat veriyoruz. Keşif görüşmesinden sonra projenin kapsamına göre net bir teklif hazırlıyoruz. Küçük landing page'ler için daha ekonomik, tam uygulama için kapsamlı paketler."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bir proje ne kadar sürede biter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Basit kurumsal site: 1-2 hafta. Özellikli web uygulaması: 3-6 hafta. Mobil + web kombinasyonu: 6-10 hafta. Keşif aşamasında net süre paylaşılır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yayına aldıktan sonra destek veriyor musunuz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. 1 aylık garanti süresi standart. Sonrası için aylık bakım paketleri (içerik güncellemesi, güvenlik, analytics raporu) sunuyoruz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kodun sahipliği kimde?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sizde. Teslim sonrası kod tamamen size ait. İsterseniz başka bir ekiple devam edebilirsiniz. Repo, domain, hosting hesapları sizin adınıza açılır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tasarımını ben yaptım, sadece geliştirme yapar mısınız?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yaparız. Figma dosyası veya mevcut bir tasarımınız varsa sadece geliştirme + deploy adımlarında da çalışabiliriz."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <a class="skip" href="#main"><span class="t-tr">İçeriğe geç</span><span class="t-en" lang="en">Skip to content</span></a>
-
-  <header class="top" data-top>
-    <div class="top-in">
-      <a class="brand" href="#top" aria-label="AyveX Development">
-        <img src="/assets/logo-80.webp" alt="" width="32" height="32" />
-        <span>AyveX</span>
-      </a>
-      <nav class="top-nav" aria-label="Ana menü" data-aria-label-tr="Ana menü" data-aria-label-en="Main menu">
-        <a href="#isler"><span class="t-tr">İşler</span><span class="t-en" lang="en">Work</span></a>
-        <a href="#hizmetler"><span class="t-tr">Hizmetler</span><span class="t-en" lang="en">Services</span></a>
-        <a href="#planla"><span class="t-tr">Planlayıcı</span><span class="t-en" lang="en">Planner</span></a>
-        <a href="#sss"><span class="t-tr">SSS</span><span class="t-en" lang="en">FAQ</span></a>
-      </nav>
-      <div class="top-end">
-        <div class="lang" role="group" aria-label="Dil · Language">
-          <button type="button" data-lang="tr" aria-pressed="true" aria-label="Türkçe">TR</button>
-          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
-        </div>
-        <a class="btn btn-small" href="#iletisim"><span class="t-tr">Teklif al</span><span class="t-en" lang="en">Get a quote</span></a>
-        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobilMenu" data-menu-btn>
-          <span class="sr-only"><span class="t-tr">Menü</span><span class="t-en" lang="en">Menu</span></span><i></i><i></i>
-        </button>
-      </div>
-    </div>
-    <div class="mobile-menu" id="mobilMenu" hidden data-menu>
-      <a href="#isler"><span class="t-tr">İşler</span><span class="t-en" lang="en">Work</span></a>
-      <a href="#hizmetler"><span class="t-tr">Hizmetler</span><span class="t-en" lang="en">Services</span></a>
-      <a href="#planla"><span class="t-tr">Projenizi planlayın</span><span class="t-en" lang="en">Plan your project</span></a>
-      <a href="#sss"><span class="t-tr">Sık sorulanlar</span><span class="t-en" lang="en">FAQ</span></a>
-      <a class="btn" href="#iletisim"><span class="t-tr">Teklif al</span><span class="t-en" lang="en">Get a quote</span></a>
-    </div>
-  </header>
-    <main id="main">
-
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1><span class="t-tr">Kurduğumuz ürünler şu anda çalışıyor.</span><span class="t-en" lang="en">Everything we've built is running right now.</span></h1>
-          <p class="hero-lede"><span class="t-tr">AyveX; web sitesi, mobil uygulama ve SaaS ürünlerini tasarlayıp geliştiren, yayına alan ve sonrasında da ayakta tutan bağımsız bir stüdyo. Buradaki pano, yayındaki ürünlerimizin şu anki durumunu gösteriyor.</span><span class="t-en" lang="en">AyveX is an independent studio that designs, builds, launches and then keeps running websites, mobile apps and SaaS products. The board here shows the current status of our live products.</span></p>
-          <div class="hero-cta">
-            <a class="btn" href="#planla"><span class="t-tr">Projenizi planlayın</span><span class="t-en" lang="en">Plan your project</span></a>
-            <a class="btn btn-quiet" href="#isler"><span class="t-tr">İşleri inceleyin</span><span class="t-en" lang="en">See the work</span></a>
-          </div>
-        </div>
-        <aside class="board" aria-labelledby="boardTitle" data-board>
-          <div class="board-head">
-            <h2 id="boardTitle"><span class="t-tr">Yayındaki ürünler</span><span class="t-en" lang="en">Live products</span></h2>
-            <p class="board-sum" data-board-sum aria-live="polite"><span class="t-tr">kontrol ediliyor…</span><span class="t-en" lang="en">checking…</span></p>
-          </div>
-          <ul class="board-list">
-            <li class="board-row" data-status="nur-vakti" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/nur-vakti">Nur Vakti</a>
-              <span class="board-where"><span class="t-tr">Google Play</span><span class="t-en" lang="en">Google Play</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-            <li class="board-row" data-status="zapfile" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/zapfile">ZapFile</a>
-              <span class="board-where"><span class="t-tr">zapfile.xyz</span><span class="t-en" lang="en">zapfile.xyz</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-            <li class="board-row" data-status="loguna" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/loguna">Loguna</a>
-              <span class="board-where"><span class="t-tr">loguna.com.tr</span><span class="t-en" lang="en">loguna.com.tr</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-            <li class="board-row" data-status="hasimoglu" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/hasimoglu">Haşimoğlu Yapı</a>
-              <span class="board-where"><span class="t-tr">hasimogluyapimantolama.com</span><span class="t-en" lang="en">hasimogluyapimantolama.com</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-            <li class="board-row" data-status="fruit-merge" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/fruit-merge">Fruit Merge</a>
-              <span class="board-where"><span class="t-tr">Google Play</span><span class="t-en" lang="en">Google Play</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-            <li class="board-row" data-status="pulse" data-state="checking">
-              <span class="dot" aria-hidden="true"></span>
-              <a class="board-name" href="/projeler/pulse">PULSE</a>
-              <span class="board-where"><span class="t-tr">Google Play</span><span class="t-en" lang="en">Google Play</span></span>
-              <span class="board-val" data-val><span class="t-tr">kontrol ediliyor</span><span class="t-en" lang="en">checking</span></span>
-            </li>
-          </ul>
-          <p class="board-foot" data-board-foot><span class="t-tr">Sunucumuz bu adresleri 5 dakikada bir otomatik kontrol eder.</span><span class="t-en" lang="en">Our server checks these addresses automatically every 5 minutes.</span></p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="sec" id="isler" aria-labelledby="islerTitle">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2 id="islerTitle"><span class="t-tr">Seçili işler</span><span class="t-en" lang="en">Selected work</span></h2>
-          <p><span class="t-tr">Müşterilerimiz için kurduğumuz siteler ve platformlar ile kendi yayınladığımız uygulamalar ve oyunlar. Rakamlar ürünlerin kendisinden.</span><span class="t-en" lang="en">Sites and platforms built for clients, plus apps and games we publish ourselves. The numbers come from the products themselves.</span></p>
-          <div class="filter" role="group" aria-label="Proje filtresi" data-aria-label-tr="Proje filtresi" data-aria-label-en="Project filter">
-            <button type="button" data-filter="all" aria-pressed="true"><span class="t-tr">Tümü</span><span class="t-en" lang="en">All</span> <small>6</small></button>
-            <button type="button" data-filter="web" aria-pressed="false"><span class="t-tr">Web ve SaaS</span><span class="t-en" lang="en">Web &amp; SaaS</span> <small>3</small></button>
-            <button type="button" data-filter="mobile" aria-pressed="false"><span class="t-tr">Mobil ve oyun</span><span class="t-en" lang="en">Mobile &amp; games</span> <small>3</small></button>
-          </div>
-        </div>
-        <div class="cases">
-        <article class="case case-lead" id="is-nur-vakti" data-cat="mobile" style="--acc:#10b981">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">Mobil uygulama</span><span class="t-en" lang="en">Mobile app</span> <span class="case-owner"><span class="t-tr">Yeni yayında</span><span class="t-en" lang="en">Just launched</span></span></p>
-            <h3><a href="/projeler/nur-vakti">Nur Vakti</a></h3>
-            <p class="case-sum"><span class="t-tr">Namaz vakitleri, ezan bildirimi, kıble, Kur'an-ı Kerîm ve günlük ibadet araçlarını tek uygulamada toplayan; reklamsız, aboneliksiz ve veri toplamayan mobil uygulama.</span><span class="t-en" lang="en">Prayer times, adhan notifications, qibla, the Holy Qur'an and daily worship tools in one app, with no ads, no subscription and no data collection.</span></p>
-            <dl class="case-facts"><div><dt>12</dt><dd><span class="t-tr">vakit hesaplama yöntemi</span><span class="t-en" lang="en">calculation methods</span></dd></div><div><dt>114</dt><dd><span class="t-tr">sûre, meâliyle</span><span class="t-en" lang="en">surahs with translation</span></dd></div><div><dt>3</dt><dd><span class="t-tr">dil (Arapça sağdan sola)</span><span class="t-en" lang="en">languages (RTL Arabic)</span></dd></div></dl>
-            <p class="case-links">
-              <a class="link" href="/projeler/nur-vakti"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://play.google.com/store/apps/details?id=com.nurvakti.nur_vakti" target="_blank" rel="noopener"><span class="t-tr">Google Play'de incele</span><span class="t-en" lang="en">View on Google Play</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-phones n3" href="/projeler/nur-vakti" tabindex="-1" aria-hidden="true" style="--acc:#10b981">
-            <img src="/assets/phone-nur-vakti-1.webp" alt="" width="460" height="817" loading="lazy" decoding="async" />
-            <img src="/assets/phone-nur-vakti-3.webp" alt="" width="460" height="817" loading="lazy" decoding="async" />
-            <img src="/assets/phone-nur-vakti-4.webp" alt="" width="460" height="817" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        <article class="case" id="is-zapfile" data-cat="web" style="--acc:#facc15">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">SaaS platformu</span><span class="t-en" lang="en">SaaS platform</span> <span class="case-owner"><span class="t-tr">Müşteri projesi</span><span class="t-en" lang="en">Client project</span></span></p>
-            <h3><a href="/projeler/zapfile">ZapFile</a></h3>
-            <p class="case-sum"><span class="t-tr">PDF, görsel, ses ve günlük işler için ücretsiz dosya araçlarını tek çatıda toplayan, dosyaları sunucuya yüklemeden doğrudan tarayıcıda işleyen platform.</span><span class="t-en" lang="en">A platform of free tools for PDFs, images, audio and everyday tasks that processes files right in the browser, without uploading them.</span></p>
-            <dl class="case-facts"><div><dt>67</dt><dd><span class="t-tr">ücretsiz araç</span><span class="t-en" lang="en">free tools</span></dd></div><div><dt>25</dt><dd><span class="t-tr">PDF aracı</span><span class="t-en" lang="en">PDF tools</span></dd></div><div><dt>15</dt><dd><span class="t-tr">görsel aracı</span><span class="t-en" lang="en">image tools</span></dd></div></dl>
-            <p class="case-links">
-              <a class="link" href="/projeler/zapfile"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://www.zapfile.xyz/" target="_blank" rel="noopener"><span class="t-tr">zapfile.xyz'yi ziyaret et</span><span class="t-en" lang="en">Visit zapfile.xyz</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-browser" href="/projeler/zapfile" tabindex="-1" aria-hidden="true">
-            <span class="art-bar"><i></i><i></i><i></i><span>zapfile.xyz</span></span>
-            <img src="/assets/projeler/zapfile-masaustu-1.webp"  alt="" width="1280" height="800" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        <article class="case" id="is-loguna" data-cat="web" style="--acc:#8b5cf6">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">Eğitim ve analiz platformu</span><span class="t-en" lang="en">Education &amp; analytics platform</span> <span class="case-owner"><span class="t-tr">Müşteri projesi</span><span class="t-en" lang="en">Client project</span></span></p>
-            <h3><a href="/projeler/loguna">Loguna</a></h3>
-            <p class="case-sum"><span class="t-tr">YKS ve LGS'ye hazırlanan öğrenciler için müfredat takibi, net analizi, sıralama tahmini, haftalık plan ve akıllı koçu tek uygulamada toplayan ücretsiz platform.</span><span class="t-en" lang="en">A free platform for YKS and LGS students that combines curriculum tracking, score analysis, ranking estimates, weekly planning and a smart coach.</span></p>
-            <dl class="case-facts"><div><dt>1500+</dt><dd><span class="t-tr">konu ve alt konu</span><span class="t-en" lang="en">topics &amp; subtopics</span></dd></div><div><dt>6</dt><dd><span class="t-tr">modül</span><span class="t-en" lang="en">modules</span></dd></div><div><dt>3</dt><dd><span class="t-tr">sınav türü: TYT · AYT · LGS</span><span class="t-en" lang="en">exams: TYT · AYT · LGS</span></dd></div></dl>
-            <p class="case-links">
-              <a class="link" href="/projeler/loguna"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://loguna.com.tr/" target="_blank" rel="noopener"><span class="t-tr">loguna.com.tr'yi ziyaret et</span><span class="t-en" lang="en">Visit loguna.com.tr</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-browser" href="/projeler/loguna" tabindex="-1" aria-hidden="true">
-            <span class="art-bar"><i></i><i></i><i></i><span>loguna.com.tr</span></span>
-            <img src="/assets/projeler/loguna-masaustu-1.webp" srcset="/assets/projeler/loguna-masaustu-1-640.webp 640w, /assets/projeler/loguna-masaustu-1.webp 1280w" sizes="(max-width: 900px) 92vw, 640px" alt="" width="1280" height="800" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        <article class="case case-wide" id="is-hasimoglu" data-cat="web" style="--acc:#3b82f6">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">Kurumsal web sitesi</span><span class="t-en" lang="en">Corporate website</span> <span class="case-owner"><span class="t-tr">Müşteri projesi</span><span class="t-en" lang="en">Client project</span></span></p>
-            <h3><a href="/projeler/hasimoglu">Haşimoğlu Yapı ve Mantolama</a></h3>
-            <p class="case-sum"><span class="t-tr">İstanbul'da mantolama ve dış cephe uygulamaları yapan firma için, ziyaretçiyi hızlıca ücretsiz keşif talebine götüren, mobil öncelikli ve SEO odaklı kurumsal site.</span><span class="t-en" lang="en">A mobile-first, SEO-focused corporate site for an Istanbul insulation and facade company, built to turn visitors into free site-survey requests.</span></p>
-            
-            <p class="case-links">
-              <a class="link" href="/projeler/hasimoglu"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://hasimogluyapimantolama.com/" target="_blank" rel="noopener"><span class="t-tr">Siteyi ziyaret et</span><span class="t-en" lang="en">Visit the site</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-browser" href="/projeler/hasimoglu" tabindex="-1" aria-hidden="true">
-            <span class="art-bar"><i></i><i></i><i></i><span>hasimogluyapimantolama.com</span></span>
-            <img src="/assets/projeler/hasimoglu-masaustu-1.webp" srcset="/assets/projeler/hasimoglu-masaustu-1-640.webp 640w, /assets/projeler/hasimoglu-masaustu-1.webp 1280w" sizes="(max-width: 900px) 92vw, 640px" alt="" width="1280" height="676" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        <article class="case" id="is-fruit-merge" data-cat="mobile" style="--acc:#fb923c">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">Mobil oyun</span><span class="t-en" lang="en">Mobile game</span> <span class="case-owner"><span class="t-tr">Kendi ürünümüz</span><span class="t-en" lang="en">Our own product</span></span></p>
-            <h3><a href="/projeler/fruit-merge">Fruit Merge – Meyve Birleştir</a></h3>
-            <p class="case-sum"><span class="t-tr">Aynı meyveleri birleştirip daha büyüğünü elde ettiğin, sakin ve renkli bir fizik tabanlı bulmaca oyunu. Reklamsız ve internetsiz oynanır.</span><span class="t-en" lang="en">A calm, colourful physics puzzle where matching fruits merge into bigger ones. Ad-free and playable offline.</span></p>
-            <dl class="case-facts"><div><dt>11</dt><dd><span class="t-tr">meyve tasarımı</span><span class="t-en" lang="en">fruit designs</span></dd></div><div><dt>28</dt><dd><span class="t-tr">dil desteği</span><span class="t-en" lang="en">languages</span></dd></div><div><dt>0</dt><dd><span class="t-tr">reklam</span><span class="t-en" lang="en">ads</span></dd></div></dl>
-            <p class="case-links">
-              <a class="link" href="/projeler/fruit-merge"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://play.google.com/store/apps/details?id=com.loguna.app" target="_blank" rel="noopener"><span class="t-tr">Google Play'de incele</span><span class="t-en" lang="en">View on Google Play</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-phones n2" href="/projeler/fruit-merge" tabindex="-1" aria-hidden="true" style="--acc:#fb923c">
-            <img src="/assets/phone-fruit-merge-1.webp" alt="" width="360" height="640" loading="lazy" decoding="async" />
-            <img src="/assets/phone-fruit-merge-2.webp" alt="" width="360" height="640" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        <article class="case" id="is-pulse" data-cat="mobile" style="--acc:#a855f7">
-          <div class="case-copy">
-            <p class="case-kind"><span class="t-tr">Mobil oyun</span><span class="t-en" lang="en">Mobile game</span> <span class="case-owner"><span class="t-tr">Kendi ürünümüz</span><span class="t-en" lang="en">Our own product</span></span></p>
-            <h3><a href="/projeler/pulse">PULSE: Refleks Oyunu</a></h3>
-            <p class="case-sum"><span class="t-tr">Topun dönen çemberde tam hedefe geldiği anda dokunduğun, kombolarla puanın katlandığı, rengârenk ve hızlı bir tek dokunuşluk refleks oyunu.</span><span class="t-en" lang="en">A fast, colourful one-tap reflex game: tap when the ball hits the target on a spinning ring and multiply your score with combos.</span></p>
-            <dl class="case-facts"><div><dt>3</dt><dd><span class="t-tr">oyun modu</span><span class="t-en" lang="en">game modes</span></dd></div><div><dt>10</dt><dd><span class="t-tr">renkli dünya</span><span class="t-en" lang="en">colourful worlds</span></dd></div><div><dt>6</dt><dd><span class="t-tr">dil</span><span class="t-en" lang="en">languages</span></dd></div></dl>
-            <p class="case-links">
-              <a class="link" href="/projeler/pulse"><span class="t-tr">Proje detayı</span><span class="t-en" lang="en">Case study</span></a>
-              <a class="link link-out" href="https://play.google.com/store/apps/details?id=com.ayvex.pulse" target="_blank" rel="noopener"><span class="t-tr">Google Play'de incele</span><span class="t-en" lang="en">View on Google Play</span><span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-          <a class="art art-phones n2" href="/projeler/pulse" tabindex="-1" aria-hidden="true" style="--acc:#a855f7">
-            <img src="/assets/phone-pulse-1.webp" alt="" width="360" height="640" loading="lazy" decoding="async" />
-            <img src="/assets/phone-pulse-2.webp" alt="" width="360" height="640" loading="lazy" decoding="async" />
-          </a>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec-alt" id="hizmetler" aria-labelledby="hizmetTitle">
-      <div class="wrap">
-        <div class="sec-head">
-          <h2 id="hizmetTitle"><span class="t-tr">Ne yapıyoruz</span><span class="t-en" lang="en">What we do</span></h2>
-          <p><span class="t-tr">Strateji, tasarım, yazılım ve yayın aynı ekipte. Tek muhatabınız olur, iş el değiştirirken kaybolmaz.</span><span class="t-en" lang="en">Strategy, design, engineering and launch in one team. You have one point of contact and nothing gets lost in hand-offs.</span></p>
-        </div>
-        <div class="svc" role="list">
-          
-          <div class="svc-row" role="listitem">
-            <h3><span class="t-tr">Kurumsal ve tanıtım siteleri</span><span class="t-en" lang="en">Company and marketing sites</span></h3>
-            <p class="svc-what"><span class="t-tr">Hızlı açılan, arama motorlarında bulunan ve teklif getiren siteler. İçeriği siz de güncelleyebilirsiniz.</span><span class="t-en" lang="en">Fast sites that get found in search and bring in enquiries. You can update the content yourself.</span></p>
-            <ul class="svc-get"><li><span class="t-tr">Mobil öncelikli tasarım</span><span class="t-en" lang="en">Mobile-first design</span></li><li><span class="t-tr">SEO ve hız ayarları</span><span class="t-en" lang="en">SEO and speed tuning</span></li><li><span class="t-tr">İletişim formu ve ölçüm</span><span class="t-en" lang="en">Contact form and analytics</span></li></ul>
-            <p class="svc-proof"><span class="svc-proof-label"><span class="t-tr">Örnek</span><span class="t-en" lang="en">Example</span></span><a href="#is-hasimoglu">Haşimoğlu Yapı</a></p>
-          </div>
-          <div class="svc-row" role="listitem">
-            <h3><span class="t-tr">Web uygulamaları ve SaaS</span><span class="t-en" lang="en">Web apps and SaaS</span></h3>
-            <p class="svc-what"><span class="t-tr">Kullanıcı hesabı, panel, dosya işleme ve raporlama gibi gerçek iş yükü taşıyan ürünler.</span><span class="t-en" lang="en">Products that carry real work: accounts, dashboards, file processing and reporting.</span></p>
-            <ul class="svc-get"><li><span class="t-tr">Bilgi mimarisi ve arayüz sistemi</span><span class="t-en" lang="en">Information architecture and UI system</span></li><li><span class="t-tr">Ölçeklenebilir altyapı</span><span class="t-en" lang="en">Scalable infrastructure</span></li><li><span class="t-tr">Yönetim paneli</span><span class="t-en" lang="en">Admin panel</span></li></ul>
-            <p class="svc-proof"><span class="svc-proof-label"><span class="t-tr">Örnek</span><span class="t-en" lang="en">Example</span></span><a href="#is-zapfile">ZapFile</a><a href="#is-loguna">Loguna</a></p>
-          </div>
-          <div class="svc-row" role="listitem">
-            <h3><span class="t-tr">Mobil uygulamalar ve oyunlar</span><span class="t-en" lang="en">Mobile apps and games</span></h3>
-            <p class="svc-what"><span class="t-tr">Android ve iOS için tasarımdan mağaza yayınına kadar; bildirim, widget ve akıllı saat dahil.</span><span class="t-en" lang="en">Android and iOS from design to store release, including notifications, widgets and watch apps.</span></p>
-            <ul class="svc-get"><li><span class="t-tr">Mağaza sayfası ve yayın süreci</span><span class="t-en" lang="en">Store listing and release</span></li><li><span class="t-tr">Çevrimdışı çalışma</span><span class="t-en" lang="en">Offline support</span></li><li><span class="t-tr">Çoklu dil</span><span class="t-en" lang="en">Multiple languages</span></li></ul>
-            <p class="svc-proof"><span class="svc-proof-label"><span class="t-tr">Örnek</span><span class="t-en" lang="en">Example</span></span><a href="#is-nur-vakti">Nur Vakti</a><a href="#is-fruit-merge">Fruit Merge</a><a href="#is-pulse">PULSE</a></p>
-          </div>
-          <div class="svc-row" role="listitem">
-            <h3><span class="t-tr">Yayın, bakım ve büyüme</span><span class="t-en" lang="en">Launch, care and growth</span></h3>
-            <p class="svc-what"><span class="t-tr">Alan adı, SSL, sunucu, izleme ve güncellemeler. Yayından sonra ürün sahipsiz kalmaz.</span><span class="t-en" lang="en">Domain, SSL, hosting, monitoring and updates. Your product is looked after once it's live.</span></p>
-            <ul class="svc-get"><li><span class="t-tr">Çalışma süresi izleme</span><span class="t-en" lang="en">Uptime monitoring</span></li><li><span class="t-tr">Yedek ve güvenlik güncellemesi</span><span class="t-en" lang="en">Backups and security updates</span></li><li><span class="t-tr">Performans ve SEO ölçümü</span><span class="t-en" lang="en">Performance and SEO reports</span></li></ul>
-            <p class="svc-proof"><span class="svc-proof-label"><span class="t-tr">Örnek</span><span class="t-en" lang="en">Example</span></span><a href="#top"><span class="t-tr">Canlı pano</span><span class="t-en" lang="en">Live board</span></a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" id="planla" aria-labelledby="planTitle">
-      <div class="wrap plan">
-        <div class="sec-head">
-          <h2 id="planTitle"><span class="t-tr">Projenizi planlayın</span><span class="t-en" lang="en">Plan your project</span></h2>
-          <p><span class="t-tr">Birkaç seçimle projenizin yaklaşık süresini ve aşamalarını görün. Hazır olduğunuzda bu planı tek tıkla bize gönderin; görüşmeye buradan başlarız.</span><span class="t-en" lang="en">Make a few choices to see a rough timeline and the phases. When you're ready, send the plan to us in one click and we'll start the conversation from there.</span></p>
-        </div>
-        <form class="plan-box" data-planner novalidate>
-          <fieldset class="plan-q">
-            <legend><span class="t-tr">Ne yapmak istiyorsunuz?</span><span class="t-en" lang="en">What are you building?</span></legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="ptype" value="website" checked /><span><span class="t-tr">Kurumsal / tanıtım sitesi</span><span class="t-en" lang="en">Company / marketing site</span></span></label>
-              <label class="opt"><input type="radio" name="ptype" value="saas" /><span><span class="t-tr">Web uygulaması / SaaS</span><span class="t-en" lang="en">Web app / SaaS</span></span></label>
-              <label class="opt"><input type="radio" name="ptype" value="mobile" /><span><span class="t-tr">Mobil uygulama</span><span class="t-en" lang="en">Mobile app</span></span></label>
-              <label class="opt"><input type="radio" name="ptype" value="web-mobile" /><span><span class="t-tr">Web + mobil ürün</span><span class="t-en" lang="en">Web + mobile product</span></span></label>
-            </div>
-          </fieldset>
-          <fieldset class="plan-q">
-            <legend><span class="t-tr">Hangileri gerekiyor?</span><span class="t-en" lang="en">What does it need?</span> <small><span class="t-tr">birden fazla seçebilirsiniz</span><span class="t-en" lang="en">pick any</span></small></legend>
-            <div class="opts">
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="accounts" /><span><span class="t-tr">Kullanıcı hesabı ve giriş</span><span class="t-en" lang="en">User accounts and sign-in</span></span></label>
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="admin" /><span><span class="t-tr">Yönetim paneli</span><span class="t-en" lang="en">Admin panel</span></span></label>
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="payments" /><span><span class="t-tr">Ödeme veya abonelik</span><span class="t-en" lang="en">Payments or subscriptions</span></span></label>
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="i18n" /><span><span class="t-tr">Birden fazla dil</span><span class="t-en" lang="en">Multiple languages</span></span></label>
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="integrations" /><span><span class="t-tr">Dış sistem entegrasyonu</span><span class="t-en" lang="en">Third-party integrations</span></span></label>
-              <label class="opt opt-check"><input type="checkbox" name="pfeat" value="content" /><span><span class="t-tr">İçerik yönetimi (blog, ürünler)</span><span class="t-en" lang="en">Content management (blog, products)</span></span></label>
-            </div>
-          </fieldset>
-          <fieldset class="plan-q plan-q-row">
-            <legend><span class="t-tr">Tasarımınız hazır mı?</span><span class="t-en" lang="en">Do you have a design?</span></legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="pdesign" value="no" checked /><span><span class="t-tr">Hayır, tasarımı da siz yapın</span><span class="t-en" lang="en">No, design it for us</span></span></label>
-              <label class="opt"><input type="radio" name="pdesign" value="yes" /><span><span class="t-tr">Evet, Figma dosyam var</span><span class="t-en" lang="en">Yes, I have a Figma file</span></span></label>
-            </div>
-          </fieldset>
-          <fieldset class="plan-q plan-q-row">
-            <legend><span class="t-tr">Ne zaman başlamak istersiniz?</span><span class="t-en" lang="en">When would you like to start?</span></legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="pstart" value="asap" checked /><span><span class="t-tr">Hemen</span><span class="t-en" lang="en">Right away</span></span></label>
-              <label class="opt"><input type="radio" name="pstart" value="2-4-weeks" /><span><span class="t-tr">2–4 hafta içinde</span><span class="t-en" lang="en">In 2–4 weeks</span></span></label>
-              <label class="opt"><input type="radio" name="pstart" value="1-2-months" /><span><span class="t-tr">1–2 ay içinde</span><span class="t-en" lang="en">In 1–2 months</span></span></label>
-            </div>
-          </fieldset>
-
-          <div class="plan-out" id="planSonuc" aria-live="polite" data-plan-out>
-            <p class="plan-total"><span data-plan-weeks>–</span> <span class="plan-unit"><span class="t-tr">hafta</span><span class="t-en" lang="en">weeks</span></span></p>
-            <p class="plan-date" data-plan-date></p>
-            <ol class="plan-bar" data-plan-bar>
-              <li data-ph="discovery"><b><span class="t-tr">Keşif</span><span class="t-en" lang="en">Discovery</span></b><span data-ph-len></span></li>
-              <li data-ph="design"><b><span class="t-tr">Tasarım</span><span class="t-en" lang="en">Design</span></b><span data-ph-len></span></li>
-              <li data-ph="build"><b><span class="t-tr">Geliştirme</span><span class="t-en" lang="en">Build</span></b><span data-ph-len></span></li>
-              <li data-ph="launch"><b><span class="t-tr">Yayın</span><span class="t-en" lang="en">Launch</span></b><span data-ph-len></span></li>
-            </ol>
-            <p class="plan-note"><span class="t-tr">Tahmindir; kesin süre ve sabit fiyatlı teklif keşif görüşmesinden sonra yazılı gelir.</span><span class="t-en" lang="en">This is an estimate. The exact timeline and a fixed-price quote come in writing after the discovery call.</span></p>
-            <a class="btn" href="#iletisim" data-plan-send><span class="t-tr">Bu planla teklif isteyin</span><span class="t-en" lang="en">Request a quote with this plan</span></a>
-          </div>
-        </form>
-        <a class="plan-mini" href="#planSonuc" data-plan-mini aria-hidden="true" tabindex="-1">
-          <span><span class="t-tr">Tahmini süre</span><span class="t-en" lang="en">Estimate</span> <b data-plan-mini-weeks>–</b> <span class="t-tr">hafta</span><span class="t-en" lang="en">weeks</span></span>
-          <span class="plan-mini-go"><span class="t-tr">Planı gör</span><span class="t-en" lang="en">See plan</span></span>
+    <a class="skip-link" href="#hero" data-i18n="a11y.skipLink">İçeriğe geç</a>
+    <div id="scroll-progress"></div>
+    <canvas id="aurora-canvas" aria-hidden="true"></canvas>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand-standalone" href="#hero" aria-label="AyveX Development">
+          <img
+            class="brand-mark-header"
+            src="./assets/logo-80.webp"
+            alt="AyveX"
+            width="80"
+            height="80"
+          />
         </a>
 
-        <ol class="steps">
-          <li><h3><span class="t-tr">Keşif görüşmesi</span><span class="t-en" lang="en">Discovery call</span></h3><p><span class="t-tr">45–60 dakikalık görüşmede hedefi, kapsamı ve başarı ölçütlerini netleştiririz. 2–3 gün içinde yazılı, sabit fiyatlı teklif gelir.</span><span class="t-en" lang="en">In a 45–60 minute call we pin down the goal, scope and success measures. A written fixed-price quote follows within 2–3 days.</span></p></li>
-          <li><h3><span class="t-tr">Tasarım</span><span class="t-en" lang="en">Design</span></h3><p><span class="t-tr">Önce yapı ve akış, sonra Figma'da görsel tasarım. Mobil ve masaüstü ekranları siz onaylamadan koda geçmeyiz.</span><span class="t-en" lang="en">Structure and flows first, then visual design in Figma. Nothing is coded until you approve the mobile and desktop screens.</span></p></li>
-          <li><h3><span class="t-tr">Geliştirme</span><span class="t-en" lang="en">Build</span></h3><p><span class="t-tr">Her hafta çalışan bir sürümü test adresinde görürsünüz. Hız, erişilebilirlik ve güvenlik geliştirmenin parçasıdır.</span><span class="t-en" lang="en">You see a working version on a test address every week. Speed, accessibility and security are part of the build.</span></p></li>
-          <li><h3><span class="t-tr">Yayın ve sonrası</span><span class="t-en" lang="en">Launch and after</span></h3><p><span class="t-tr">Yayın, alan adı, SSL ve izleme kurulumu. İlk ay ücretsiz destek, sonrasında isteğe bağlı aylık bakım.</span><span class="t-en" lang="en">Release, domain, SSL and monitoring. The first month of support is free; monthly care is optional after that.</span></p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="sec sec-alt" id="sss" aria-labelledby="sssTitle">
-      <div class="wrap faq">
-        <div class="sec-head">
-          <h2 id="sssTitle"><span class="t-tr">Sık sorulanlar</span><span class="t-en" lang="en">Common questions</span></h2>
-          <p><span class="t-tr">Sorunuz burada yoksa formdan yazın; 24 saat içinde cevaplıyoruz.</span><span class="t-en" lang="en">If your question isn't here, write to us; we reply within 24 hours.</span></p>
-        </div>
-        <div class="faq-list">
-          <details>
-            <summary><span class="t-tr">Fiyatlandırma nasıl çalışıyor?</span><span class="t-en" lang="en">How does pricing work?</span></summary>
-            <p><span class="t-tr">Sabit fiyat veriyoruz. Keşif görüşmesinden sonra kapsamı yazıya döker, işin tamamı için net bir teklif hazırlarız. Süreç içinde sürpriz ek ücret çıkmaz; kapsam değişirse önce yazılı olarak konuşuruz.</span><span class="t-en" lang="en">We work to a fixed price. After the discovery call we write up the scope and quote for the whole job. There are no surprise extras; if the scope changes, we agree it in writing first.</span></p>
-          </details>
-          <details>
-            <summary><span class="t-tr">Bir proje ne kadar sürer?</span><span class="t-en" lang="en">How long does a project take?</span></summary>
-            <p><span class="t-tr">Kurumsal site genelde 1–2 hafta, özellikli bir web uygulaması 3–6 hafta, web ve mobil birlikte 6–10 hafta sürer. Yukarıdaki planlayıcı seçimlerinize göre daha yakın bir tahmin verir.</span><span class="t-en" lang="en">A company site usually takes 1–2 weeks, a feature-rich web app 3–6 weeks and web plus mobile 6–10 weeks. The planner above gives a closer estimate for your choices.</span></p>
-          </details>
-          <details>
-            <summary><span class="t-tr">Yayından sonra destek veriyor musunuz?</span><span class="t-en" lang="en">Do you support the product after launch?</span></summary>
-            <p><span class="t-tr">Evet. İlk ay hata düzeltmeleri ücretsiz. Sonrasında içerik güncellemesi, güvenlik, yedek ve aylık rapor içeren bakım paketi alabilirsiniz.</span><span class="t-en" lang="en">Yes. Bug fixes are free for the first month. After that you can choose a care plan covering content updates, security, backups and a monthly report.</span></p>
-          </details>
-          <details>
-            <summary><span class="t-tr">Kodun ve hesapların sahibi kim?</span><span class="t-en" lang="en">Who owns the code and accounts?</span></summary>
-            <p><span class="t-tr">Siz. Kod, alan adı, sunucu ve mağaza hesapları sizin adınıza açılır. İsterseniz işi daha sonra başka bir ekiple sürdürebilirsiniz.</span><span class="t-en" lang="en">You do. The code, domain, hosting and store accounts are set up in your name, and you can continue with another team later if you wish.</span></p>
-          </details>
-          <details>
-            <summary><span class="t-tr">Tasarımım hazır, yalnız geliştirme yapar mısınız?</span><span class="t-en" lang="en">I already have a design. Can you just build it?</span></summary>
-            <p><span class="t-tr">Yaparız. Figma dosyanız varsa doğrudan geliştirme ve yayın aşamalarından başlarız; tasarımdaki eksik durumları (boş ekran, hata, yükleniyor) da tamamlarız.</span><span class="t-en" lang="en">Yes. If you have a Figma file we start from build and launch, and we fill in the states designs often miss, such as empty, error and loading screens.</span></p>
-          </details>
-          <details>
-            <summary><span class="t-tr">Uzaktan mı çalışıyorsunuz?</span><span class="t-en" lang="en">Do you work remotely?</span></summary>
-            <p><span class="t-tr">Evet. İstanbul'dayız; görüşmeleri Google Meet ile yapıyor, ilerlemeyi her hafta paylaştığımız test adresinden gösteriyoruz.</span><span class="t-en" lang="en">Yes. We're based in Istanbul, hold calls on Google Meet and share progress every week on a test address.</span></p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" id="iletisim" aria-labelledby="iletisimTitle">
-      <div class="wrap contact">
-        <div class="contact-side">
-          <h2 id="iletisimTitle"><span class="t-tr">Projenizi anlatın</span><span class="t-en" lang="en">Tell us about your project</span></h2>
-          <p><span class="t-tr">Formu doldurmak birkaç dakika sürer. Sonrasında şunlar olur:</span><span class="t-en" lang="en">The form takes a few minutes. Here's what happens next:</span></p>
-          <ol class="next">
-            <li><span class="t-tr">Talebiniz bize anında ulaşır ve size bir takip numarası verilir.</span><span class="t-en" lang="en">Your request reaches us instantly and you get a reference number.</span></li>
-            <li><span class="t-tr">24 saat içinde sorularımızla ve ilk değerlendirmemizle döneriz.</span><span class="t-en" lang="en">Within 24 hours we reply with our questions and a first assessment.</span></li>
-            <li><span class="t-tr">Keşif görüşmesinden sonra yazılı, sabit fiyatlı teklif göndeririz.</span><span class="t-en" lang="en">After the discovery call we send a written, fixed-price quote.</span></li>
-          </ol>
-          <p class="contact-mail"><span class="t-tr">Doğrudan yazmak isterseniz</span><span class="t-en" lang="en">Prefer email?</span><br /><a href="mailto:ayvexdevelopment@gmail.com">ayvexdevelopment@gmail.com</a>
-            <button class="copy" type="button" data-copy="ayvexdevelopment@gmail.com"><span class="t-tr">Kopyala</span><span class="t-en" lang="en">Copy</span></button></p>
+        <div class="header-center">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Dil seçimi"
+            data-language-switcher
+            data-i18n-aria-label="a11y.languageSwitcher"
+          >
+            <button
+              class="lang-switch-button is-active"
+              type="button"
+              data-lang-switch="tr"
+              aria-label="Dili Türkçeye çevir"
+              aria-pressed="true"
+            >
+              TR
+            </button>
+            <button
+              class="lang-switch-button"
+              type="button"
+              data-lang-switch="en"
+              aria-label="Dili İngilizceye çevir"
+              aria-pressed="false"
+            >
+              EN
+            </button>
+          </div>
         </div>
 
-        <form class="form" id="leadForm" novalidate data-lead>
-          <div class="plan-chip" data-plan-chip hidden>
-            <span data-plan-chip-text></span>
-            <button type="button" data-plan-chip-clear><span class="t-tr">Planı kaldır</span><span class="t-en" lang="en">Remove plan</span></button>
-          </div>
-          <div class="f2">
-            <label class="fld"><span><span class="t-tr">Adınız</span><span class="t-en" lang="en">Your name</span></span>
-              <input name="name" autocomplete="name" required maxlength="100" /></label>
-            <label class="fld"><span><span class="t-tr">E-posta</span><span class="t-en" lang="en">Email</span></span>
-              <input name="email" type="email" autocomplete="email" required maxlength="200" inputmode="email" /></label>
-          </div>
-          <div class="f2">
-            <label class="fld"><span><span class="t-tr">Şirket veya marka</span><span class="t-en" lang="en">Company or brand</span> <small><span class="t-tr">isteğe bağlı</span><span class="t-en" lang="en">optional</span></small></span>
-              <input name="company" autocomplete="organization" maxlength="120" /></label>
-            <label class="fld"><span><span class="t-tr">Proje türü</span><span class="t-en" lang="en">Project type</span></span>
-              <select name="projectType" required>
-                <option value="" data-tr="Seçin" data-en="Choose">Seçin</option>
-                <option value="website" data-tr="Kurumsal web sitesi" data-en="Company website">Kurumsal web sitesi</option>
-                <option value="saas" data-tr="Web uygulaması / SaaS" data-en="Web app / SaaS">Web uygulaması / SaaS</option>
-                <option value="mobile" data-tr="Mobil uygulama" data-en="Mobile app">Mobil uygulama</option>
-                <option value="web-mobile" data-tr="Web + mobil ürün" data-en="Web + mobile product">Web + mobil ürün</option>
-                <option value="other" data-tr="Diğer" data-en="Other">Diğer</option>
-              </select></label>
-          </div>
-          <div class="f2">
-            <label class="fld"><span><span class="t-tr">Bütçe aralığı</span><span class="t-en" lang="en">Budget range</span> <small><span class="t-tr">isteğe bağlı</span><span class="t-en" lang="en">optional</span></small></span>
-              <select name="budget">
-                <option value="" data-tr="Henüz net değil" data-en="Not sure yet">Henüz net değil</option>
-                <option value="under-50k" data-tr="50.000 TL altı" data-en="Under 50,000 TRY">50.000 TL altı</option>
-                <option value="50-150k" data-tr="50.000 – 150.000 TL" data-en="50,000 – 150,000 TRY">50.000 – 150.000 TL</option>
-                <option value="150-300k" data-tr="150.000 – 300.000 TL" data-en="150,000 – 300,000 TRY">150.000 – 300.000 TL</option>
-                <option value="300k-plus" data-tr="300.000 TL üzeri" data-en="Over 300,000 TRY">300.000 TL üzeri</option>
-              </select></label>
-            <label class="fld"><span><span class="t-tr">Başlangıç</span><span class="t-en" lang="en">Start</span> <small><span class="t-tr">isteğe bağlı</span><span class="t-en" lang="en">optional</span></small></span>
-              <select name="timeline">
-                <option value="" data-tr="Seçin" data-en="Choose">Seçin</option>
-                <option value="asap" data-tr="Hemen / bu hafta" data-en="Right away">Hemen / bu hafta</option>
-                <option value="2-4-weeks" data-tr="2–4 hafta içinde" data-en="In 2–4 weeks">2–4 hafta içinde</option>
-                <option value="1-2-months" data-tr="1–2 ay içinde" data-en="In 1–2 months">1–2 ay içinde</option>
-                <option value="planning" data-tr="Planlama aşamasındayım" data-en="Still planning">Planlama aşamasındayım</option>
-              </select></label>
-          </div>
-          <label class="fld"><span><span class="t-tr">Ne yapmak istiyorsunuz?</span><span class="t-en" lang="en">What would you like to build?</span></span>
-            <textarea name="message" rows="5" required maxlength="4000" data-placeholder-tr="Hedefiniz, olmazsa olmaz özellikler ve şu anki durum (varsa mevcut site, tasarım ya da rakip örnekleri)." data-placeholder-en="Your goal, must-have features and where things stand today (current site, designs or reference examples)."></textarea></label>
-          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
-          <p class="form-note"><span class="t-tr">Bilgileriniz yalnızca bu talebe yanıt vermek için kullanılır.</span><span class="t-en" lang="en">Your details are used only to reply to this request.</span> <a href="/kvkk"><span class="t-tr">KVKK aydınlatma metni</span><span class="t-en" lang="en">Privacy notice (KVKK)</span></a></p>
-          <button class="btn btn-wide" type="submit" data-submit><span class="t-tr">Talebi gönder</span><span class="t-en" lang="en">Send request</span></button>
-          <p class="form-status" role="status" data-status></p>
-        </form>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Menüyü aç"
+          aria-controls="mobileMenu"
+          aria-expanded="false"
+          data-i18n-aria-label="a11y.menuOpen"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
 
-        <div class="sent" data-sent hidden tabindex="-1">
-          <p class="sent-ref" data-sent-ref></p>
-          <h3><span class="t-tr">Talebiniz bize ulaştı.</span><span class="t-en" lang="en">We've got your request.</span></h3>
-          <p><span class="t-tr">24 saat içinde e-postanıza dönüyoruz. Yazışırken bu numarayı kullanabilirsiniz.</span><span class="t-en" lang="en">We'll reply to your email within 24 hours. You can quote this number in any message.</span></p>
-          <button class="btn btn-quiet" type="button" data-sent-again><span class="t-tr">Yeni talep gönder</span><span class="t-en" lang="en">Send another request</span></button>
+        <div id="mobileMenu" class="nav-panel">
+          <nav class="nav">
+            <a href="#work" data-i18n="nav.projects">Projeler</a>
+            <a href="#services" data-i18n="nav.services">Hizmetler</a>
+            <a href="#why" data-i18n="nav.why">Neden Biz</a>
+            <a href="#process" data-i18n="nav.process">Süreç</a>
+            <a href="#faq" data-i18n="nav.faq">SSS</a>
+          </nav>
+
+          <div class="header-actions">
+            <div
+              class="lang-switch"
+              role="group"
+              aria-label="Dil seçimi"
+              data-language-switcher
+              data-i18n-aria-label="a11y.languageSwitcher"
+            >
+              <button
+                class="lang-switch-button is-active"
+                type="button"
+                data-lang-switch="tr"
+                aria-label="Dili Türkçeye çevir"
+                aria-pressed="true"
+              >
+                TR
+              </button>
+              <button
+                class="lang-switch-button"
+                type="button"
+                data-lang-switch="en"
+                aria-label="Dili İngilizceye çevir"
+                aria-pressed="false"
+              >
+                EN
+              </button>
+            </div>
+            <a class="button button-ghost" href="#contact" data-i18n="nav.cta"
+              >Teklif Al</a
+            >
+          </div>
         </div>
-      </div>
-    </section>
-    </main>
+      </header>
 
-  <footer class="foot">
-    <div class="wrap foot-in">
-      <div class="foot-brand">
-        <a class="brand" href="#top" aria-label="AyveX Development"><img src="/assets/logo-80.webp" alt="" width="28" height="28" /><span>AyveX Development</span></a>
-        <p><span class="t-tr">Web, mobil ve SaaS ürünlerini tasarlayıp kuran bağımsız stüdyo. İstanbul.</span><span class="t-en" lang="en">An independent studio designing and building web, mobile and SaaS products. Istanbul.</span></p>
-      </div>
-      <nav class="foot-col" aria-label="Projeler" data-aria-label-tr="Projeler" data-aria-label-en="Projects">
-        <h2><span class="t-tr">Projeler</span><span class="t-en" lang="en">Projects</span></h2>
-        <a href="/projeler/nur-vakti">Nur Vakti</a>
-        <a href="/projeler/zapfile">ZapFile</a>
-        <a href="/projeler/hasimoglu">Haşimoğlu Yapı</a>
-        <a href="/projeler/loguna">Loguna</a>
-        <a href="/projeler/fruit-merge">Fruit Merge</a>
-        <a href="/projeler/pulse">PULSE</a>
-      </nav>
-      <nav class="foot-col" aria-label="Site" >
-        <h2><span class="t-tr">Site</span><span class="t-en" lang="en">Site</span></h2>
-        <a href="#hizmetler"><span class="t-tr">Hizmetler</span><span class="t-en" lang="en">Services</span></a>
-        <a href="#planla"><span class="t-tr">Planlayıcı</span><span class="t-en" lang="en">Planner</span></a>
-        <a href="#sss"><span class="t-tr">Sık sorulanlar</span><span class="t-en" lang="en">FAQ</span></a>
-        <a href="#iletisim"><span class="t-tr">İletişim</span><span class="t-en" lang="en">Contact</span></a>
-      </nav>
-      <nav class="foot-col" aria-label="Yasal" data-aria-label-tr="Yasal" data-aria-label-en="Legal">
-        <h2><span class="t-tr">Yasal</span><span class="t-en" lang="en">Legal</span></h2>
-        <a href="/kvkk"><span class="t-tr">KVKK aydınlatma metni</span><span class="t-en" lang="en">KVKK notice</span></a>
-        <a href="/privacy"><span class="t-tr">Gizlilik</span><span class="t-en" lang="en">Privacy</span></a>
-        <a href="/terms"><span class="t-tr">Kullanım şartları</span><span class="t-en" lang="en">Terms</span></a>
-      </nav>
+      <main>
+        <!-- ─── HERO ─── -->
+        <section class="hero" id="hero">
+          <div class="hero-copy reveal">
+            <a class="hero-news" href="#nur-vakti">
+              <span class="hero-news-tag" data-i18n="hero.newsTag">Yeni</span>
+              <span data-i18n="hero.newsText">Nur Vakti Google Play'de yayında</span>
+              <span class="hero-news-arrow" aria-hidden="true">→</span>
+            </a>
+            <p class="eyebrow" data-i18n="hero.eyebrow">
+              Web · Mobil · SaaS Geliştirme Stüdyosu
+            </p>
+            <div class="hero-logo" aria-hidden="true">
+              <img src="./assets/logo-280.webp" alt="" width="280" height="280" fetchpriority="high" />
+            </div>
+            <h1>
+              <span data-i18n="hero.titleLine1">Dijital ürününüzü</span>
+              <span class="gradient-word" data-i18n="hero.titleLine2"
+                >uçtan uca kurarız.</span
+              >
+              <span class="rotator-line" aria-hidden="true">
+                <span data-i18n="hero.titleLine3a">Sonra onu </span>
+                <span class="word-rotator">
+                  <span class="word is-active" data-i18n="hero.rot1"
+                    >yayına çıkarırız.</span
+                  >
+                  <span class="word" data-i18n="hero.rot2">hızlandırırız.</span>
+                  <span class="word" data-i18n="hero.rot3">ölçekleriz.</span>
+                  <span class="word" data-i18n="hero.rot4">büyütürüz.</span>
+                </span>
+              </span>
+              <span class="sr-only" data-i18n="hero.titleLine3"
+                >Sonra onu yayına çıkarırız.</span
+              >
+            </h1>
+            <p class="hero-text" data-i18n="hero.text">
+              AyveX Development; markalar, girişimler ve uzman ekipler için web
+              sitesi, mobil uygulama ve SaaS projelerini strateji, arayüz,
+              yazılım ve yayına alma dahil uçtan uca geliştirir. Gerektiğinde
+              bakım ve büyüme tarafını da tek ekipte yönetiriz.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="button button-primary"
+                href="#contact"
+                data-i18n="hero.primaryCta"
+                >Projeni Başlatalım</a
+              >
+              <a
+                class="button button-secondary"
+                href="#work"
+                data-i18n="hero.secondaryCta"
+                >Canlı İşleri Gör</a
+              >
+            </div>
+            <a class="live-status" href="#work" data-live-sum>
+              <span class="live-pulse" aria-hidden="true"></span>
+              <span class="live-text" data-live-text
+                >Şu an canlı · Nur Vakti, ZapFile, Loguna ve daha fazlası</span
+              >
+            </a>
+            <ul class="hero-metrics" role="list">
+              <li>
+                <strong data-count-to="6" data-suffix="">6</strong>
+                <span data-i18n="hero.metric1Text">Yayındaki ürün</span>
+              </li>
+              <li>
+                <strong data-count-to="3" data-suffix="">3</strong>
+                <span data-i18n="hero.metric2Text">Google Play uygulaması</span>
+              </li>
+              <li>
+                <strong data-count-to="24" data-suffix="h">24h</strong>
+                <span data-i18n="hero.metric3Text">İlk dönüş hedefi</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="orb orb-a"></div>
+            <div class="orb orb-b"></div>
+            <div class="dashboard-card glass">
+              <div class="card-topline">
+                <span class="status-dot"></span>
+                <span data-i18n="hero.panelTitle">Teslim ve Operasyon</span>
+              </div>
+              <div class="card-grid">
+                <article>
+                  <small data-i18n="hero.panel1Label">Loguna</small>
+                  <strong data-i18n="hero.panel1Value">Canlı</strong>
+                </article>
+                <article>
+                  <small data-i18n="hero.panel2Label">ZapFile</small>
+                  <strong data-i18n="hero.panel2Value">Canlı</strong>
+                </article>
+                <article>
+                  <small data-i18n="hero.panel3Label">Platform</small>
+                  <strong data-i18n="hero.panel3Value">Web + Mobil</strong>
+                </article>
+                <article>
+                  <small data-i18n="hero.panel4Label">Operasyon</small>
+                  <strong data-i18n="hero.panel4Value">Deploy + Bakım</strong>
+                </article>
+              </div>
+              <div class="mini-panels">
+                <div class="mini-panel"></div>
+                <div class="mini-panel"></div>
+                <div class="mini-panel accent"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ─── TECH STACK RIBBON ─── -->
+        <section class="trust reveal">
+          <div class="trust-head">
+            <p data-i18n="trust.text">Projelerimizde kullandığımız teknolojiler</p>
+            <span class="trust-live"
+              ><span class="trust-live-dot"></span
+              ><span data-i18n="trust.live"
+                >İşe göre teknoloji seçimi</span
+              ></span
+            >
+          </div>
+
+          <div
+            class="stack-marquee"
+            aria-label="Teknoloji altyapımız"
+            data-i18n-aria-label="a11y.stackPrimary"
+          >
+            <div class="stack-track">
+              <div class="stack-group">
+                <span>Next.js</span>
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Tailwind</span>
+                <span>Node.js</span>
+                <span>Flutter</span>
+                <span>Vercel</span>
+                <span>Cloudflare</span>
+                <span>PostgreSQL</span>
+                <span>Supabase</span>
+                <span>Firebase</span>
+                <span>Prisma</span>
+              </div>
+              <div class="stack-group" aria-hidden="true">
+                <span>Next.js</span>
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Tailwind</span>
+                <span>Node.js</span>
+                <span>Flutter</span>
+                <span>Vercel</span>
+                <span>Cloudflare</span>
+                <span>PostgreSQL</span>
+                <span>Supabase</span>
+                <span>Firebase</span>
+                <span>Prisma</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="stack-marquee stack-marquee-alt"
+            aria-label="Üretim ve büyüme kabiliyetlerimiz"
+            data-i18n-aria-label="a11y.stackSecondary"
+          >
+            <div class="stack-track">
+              <div class="stack-group">
+                <span>Figma</span>
+                <span>Design System</span>
+                <span>SEO</span>
+                <span>Analytics</span>
+                <span>CI/CD</span>
+                <span>Monitoring</span>
+                <span>PWA</span>
+                <span>REST API</span>
+                <span>Realtime</span>
+                <span>Performance</span>
+                <span>Launch Ops</span>
+                <span>Growth</span>
+              </div>
+              <div class="stack-group" aria-hidden="true">
+                <span>Figma</span>
+                <span>Design System</span>
+                <span>SEO</span>
+                <span>Analytics</span>
+                <span>CI/CD</span>
+                <span>Monitoring</span>
+                <span>PWA</span>
+                <span>REST API</span>
+                <span>Realtime</span>
+                <span>Performance</span>
+                <span>Launch Ops</span>
+                <span>Growth</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ─── WORK / PROJECTS ─── -->
+        <section class="section work-section" id="work">
+          <div class="section-head reveal">
+            <p class="eyebrow project-tr">Projeler</p>
+            <p class="eyebrow project-en">Projects</p>
+
+            <h2 class="gradient-heading project-tr">Seçili projeler.</h2>
+            <h2 class="gradient-heading project-en">Selected projects.</h2>
+
+            <p class="project-block project-tr">
+              Web siteleri, mobil uygulamalar, oyunlar ve SaaS ürünleri için
+              tasarladığımız, geliştirdiğimiz ve yayına aldığımız seçili
+              çalışmalar.
+            </p>
+            <p class="project-block project-en">
+              Selected work across websites, mobile apps, games and SaaS
+              products that we designed, developed and launched.
+            </p>
+          </div>
+
+          <div class="work-filter reveal" role="group" aria-label="Proje filtresi · Project filter">
+            <button type="button" class="work-filter-btn is-active" data-filter="all" aria-pressed="true">
+              <span class="project-tr">Tümü</span><span class="project-en">All</span><span class="work-filter-count">6</span>
+            </button>
+            <button type="button" class="work-filter-btn" data-filter="web" aria-pressed="false">
+              <span class="project-tr">Web ve SaaS</span><span class="project-en">Web &amp; SaaS</span><span class="work-filter-count">3</span>
+            </button>
+            <button type="button" class="work-filter-btn" data-filter="mobile" aria-pressed="false">
+              <span class="project-tr">Mobil ve oyun</span><span class="project-en">Mobile &amp; games</span><span class="work-filter-count">3</span>
+            </button>
+          </div>
+
+          <div class="work-grid">
+            <!-- 01 · NUR VAKTİ (öne çıkan) -->
+            <article class="work-card work-featured reveal" id="nur-vakti" data-cat="mobile">
+              <div class="featured-copy">
+                <p class="featured-badge">
+                  <span class="featured-dot" aria-hidden="true"></span>
+                  <span class="project-tr">Yeni · Google Play'de yayında</span>
+                  <span class="project-en">New · Live on Google Play</span>
+                </p>
+                <div class="featured-title">
+                  <img class="featured-icon" src="./assets/icon-nur-vakti.webp" alt="" width="48" height="48" loading="lazy" decoding="async" />
+                  <div>
+                    <h3><a class="work-card-link" href="/projeler/nur-vakti">Nur Vakti</a></h3>
+                    <p class="work-type project-tr">MOBİL UYGULAMA · ANDROID · WEAR OS</p>
+                    <p class="work-type project-en">MOBILE APP · ANDROID · WEAR OS</p>
+                  </div>
+                </div>
+                <p class="project-block project-tr">
+                  Namaz vakitleri, ezan bildirimi, kıble, Kur'an-ı Kerîm ve
+                  günlük ibadet araçlarını tek uygulamada topluyor. Reklam,
+                  abonelik ve veri toplama yok. Arayüzden Play Store yayınına
+                  kadar uçtan uca geliştirdik.
+                </p>
+                <p class="project-block project-en">
+                  Prayer times, adhan notifications, qibla, the Holy Qur'an and
+                  daily worship tools in one app, with no ads, no subscription
+                  and no data collection. We built it end to end, from interface
+                  to Play Store release.
+                </p>
+                <ul class="featured-points">
+                  <li><span class="project-tr">Diyanet ile birebir vakitler</span><span class="project-en">Diyanet-accurate prayer times</span></li>
+                  <li><span class="project-tr">İnternetsiz çalışır</span><span class="project-en">Works fully offline</span></li>
+                  <li><span class="project-tr">114 sûre, meâliyle</span><span class="project-en">All 114 surahs with translation</span></li>
+                  <li><span class="project-tr">Widget ve akıllı saat</span><span class="project-en">Widgets and smartwatch</span></li>
+                  <li><span>Türkçe · English · العربية</span></li>
+                  <li><span class="project-tr">Reklamsız, veri toplamaz</span><span class="project-en">No ads, no tracking</span></li>
+                </ul>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/nur-vakti"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a class="work-link work-link-strong" href="https://play.google.com/store/apps/details?id=com.nurvakti.nur_vakti" target="_blank" rel="noreferrer">
+                    <span class="project-tr">Google Play'de incele ↗</span><span class="project-en">View on Google Play ↗</span>
+                  </a>
+                </div>
+              </div>
+              <div class="featured-art" aria-hidden="false">
+                <div class="phone phone-1"><img src="./assets/phone-nur-vakti-2.webp" alt="Nur Vakti ezan bildirimi ayarları" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-2"><img src="./assets/phone-nur-vakti-1.webp" alt="Nur Vakti ana ekranı: sıradaki vakte geri sayım" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-3"><img src="./assets/phone-nur-vakti-3.webp" alt="Nur Vakti kıble pusulası" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-4"><img src="./assets/phone-nur-vakti-4.webp" alt="Nur Vakti akıllı saat uygulaması" loading="lazy" decoding="async" width="460" height="817" /></div>
+              </div>
+            </article>
+
+<!-- 02 · ZAPFILE -->
+            <article class="work-card reveal" id="work-zapfile" data-cat="web" data-delay="1">
+              <div class="work-art gradient-b">
+                <div class="browser-window has-shot">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="chrome-url">zapfile.xyz</div>
+                  </div>
+                  <div class="browser-shot">
+                    <img
+                      src="./assets/mockup-zapfile.webp"
+                      srcset="./assets/mockup-zapfile-640.webp 640w, ./assets/mockup-zapfile.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
+                      alt="ZapFile ekran görüntüsü"
+                      loading="eager"
+                      decoding="async"
+                      width="1200"
+                      height="540"
+                      onerror="this.classList.add('shot-missing')"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  SAAS PLATFORMU · MÜŞTERİ PROJESİ
+                </p>
+                <p class="work-type project-en">
+                  SAAS PLATFORM · CLIENT PROJECT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/zapfile">ZapFile</a></h3>
+
+                <p class="project-block project-tr">
+                  Tarayıcı içinde çalışan çok araçlı dosya ve üretkenlik
+                  platformunu sıfırdan geliştirdik; bilgi mimarisi, arayüz
+                  sistemi, performans ve production yayınını birlikte
+                  kurguladık.
+                </p>
+                <p class="project-block project-en">
+                  We built a browser-based productivity and file-tools platform
+                  from the ground up, covering information architecture,
+                  interface systems, performance and production deployment.
+                </p>
+
+                <span class="live-chip" data-live="zapfile" hidden><span class="live-chip-dot" aria-hidden="true"></span><span data-live-val></span></span>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/zapfile"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://www.zapfile.xyz/"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ zapfile.xyz</a
+                  >
+                </div>
+              </div>
+            </article>
+
+<!-- 03 · HAŞİMOĞLU -->
+            <article class="work-card reveal" id="work-hasimoglu" data-cat="web" data-delay="2">
+              <div class="work-art gradient-a">
+                <div class="browser-window has-shot">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="chrome-url">hasimogluyapimantolama.com</div>
+                  </div>
+                  <div class="browser-shot">
+                    <img
+                      src="./assets/mockup-hasimoglu.webp"
+                      srcset="./assets/mockup-hasimoglu-640.webp 640w, ./assets/mockup-hasimoglu.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
+                      alt="Haşimoğlu Yapı ve Mantolama web sitesi"
+                      loading="eager"
+                      decoding="async"
+                      width="1200"
+                      height="547"
+                      onerror="this.classList.add('shot-missing')"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  KURUMSAL WEB SİTESİ · MÜŞTERİ PROJESİ
+                </p>
+                <p class="work-type project-en">
+                  CORPORATE WEBSITE · CLIENT PROJECT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/hasimoglu">Haşimoğlu Yapı ve Mantolama</a></h3>
+
+                <p class="project-block project-tr">
+                  Haşimoğlu Yapı ve Mantolama için modern, mobil öncelikli ve
+                  SEO odaklı kurumsal web sitesini tasarlayıp geliştirerek
+                  yayına aldık.
+                </p>
+                <p class="project-block project-en">
+                  We designed, developed and launched a modern, mobile-first and
+                  SEO-ready corporate website for Haşimoğlu Yapı ve Mantolama.
+                </p>
+
+                <span class="live-chip" data-live="hasimoglu" hidden><span class="live-chip-dot" aria-hidden="true"></span><span data-live-val></span></span>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/hasimoglu"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://hasimogluyapimantolama.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ hasimogluyapimantolama.com</a
+                  >
+                </div>
+              </div>
+            </article>
+
+<!-- 04 · LOGUNA -->
+            <article class="work-card reveal" id="work-loguna" data-cat="web" data-delay="3">
+              <div class="work-art gradient-b">
+                <div class="browser-window has-shot">
+                  <div class="browser-chrome">
+                    <div class="chrome-dots">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <div class="chrome-url">loguna.com.tr</div>
+                  </div>
+                  <div class="browser-shot">
+                    <img
+                      src="./assets/mockup-loguna-analysis.webp"
+                      srcset="./assets/mockup-loguna-analysis-640.webp 640w, ./assets/mockup-loguna-analysis.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
+                      alt="Loguna YKS ve LGS analiz uygulaması"
+                      loading="lazy"
+                      decoding="async"
+                      width="1200"
+                      height="571"
+                      onerror="this.classList.add('shot-missing')"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  EĞİTİM / ANALİZ PLATFORMU · MÜŞTERİ PROJESİ
+                </p>
+                <p class="work-type project-en">
+                  EDUCATION / ANALYTICS PLATFORM · CLIENT PROJECT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/loguna">Loguna</a></h3>
+
+                <p class="project-block project-tr">
+                  YKS ve LGS'ye hazırlanan öğrenciler için geliştirilen analiz
+                  uygulaması. Konu takibi, eksik analizi, performans takibi ve
+                  çalışma planını tek deneyimde bir araya getiriyoruz.
+                </p>
+                <p class="project-block project-en">
+                  An analytics platform for YKS and LGS students, bringing topic
+                  tracking, gap analysis, performance monitoring and study
+                  planning into one experience.
+                </p>
+
+                <span class="live-chip" data-live="loguna" hidden><span class="live-chip-dot" aria-hidden="true"></span><span data-live-val></span></span>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/loguna"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://loguna.com.tr/"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ loguna.com.tr</a
+                  >
+                </div>
+              </div>
+            </article>
+
+<!-- 05 · FRUIT MERGE -->
+            <article class="work-card is-wide reveal" id="work-fruit-merge" data-cat="mobile" data-delay="1">
+              <div class="work-art art-phones art-fruit-merge" aria-hidden="false">
+                <div class="phone phone-front">
+                  <img src="./assets/phone-fruit-merge-1.webp" alt="Fruit Merge oyun ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+                <div class="phone phone-back">
+                  <img src="./assets/phone-fruit-merge-2.webp" alt="Fruit Merge koleksiyon ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  MOBİL OYUN · AYVEX DEVELOPMENT
+                </p>
+                <p class="work-type project-en">
+                  MOBILE GAME · AYVEX DEVELOPMENT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/fruit-merge">Fruit Merge – Meyve Birleştir</a></h3>
+
+                <p class="project-block project-tr">
+                  Meyveleri birleştirerek ilerlediğiniz, sade ve renkli bir
+                  mobil oyun. Koleksiyon, tema ve skor sistemiyle uzun süreli
+                  oynanış için tasarlandı.
+                </p>
+                <p class="project-block project-en">
+                  A simple and colorful mobile game built around fruit merging,
+                  collection, themes and score-based progression.
+                </p>
+
+                <span class="live-chip" data-live="fruit-merge" hidden><span class="live-chip-dot" aria-hidden="true"></span><span data-live-val></span></span>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/fruit-merge"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://play.google.com/store/apps/details?id=com.loguna.app"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ Play Store</a
+                  >
+                </div>
+              </div>
+            </article>
+
+<!-- 06 · PULSE -->
+            <article class="work-card is-wide reveal" id="work-pulse" data-cat="mobile" data-delay="2">
+              <div class="work-art art-phones art-pulse" aria-hidden="false">
+                <div class="phone phone-front">
+                  <img src="./assets/phone-pulse-1.webp" alt="PULSE ana menü ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+                <div class="phone phone-back">
+                  <img src="./assets/phone-pulse-2.webp" alt="PULSE oyun ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  MOBİL OYUN · AYVEX DEVELOPMENT
+                </p>
+                <p class="work-type project-en">
+                  MOBILE GAME · AYVEX DEVELOPMENT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/pulse">PULSE: Refleks Oyunu</a></h3>
+
+                <p class="project-block project-tr">
+                  Hızlı tepki, zamanlama ve skor odaklı bir refleks oyunu.
+                  Modern arayüz, akıcı oyun döngüsü ve yüksek tekrar
+                  oynanabilirlik için tasarlandı.
+                </p>
+                <p class="project-block project-en">
+                  A reflex game built around fast reactions, timing and score
+                  chasing, with a modern interface and a tightly designed
+                  gameplay loop.
+                </p>
+
+                <span class="live-chip" data-live="pulse" hidden><span class="live-chip-dot" aria-hidden="true"></span><span data-live-val></span></span>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/pulse"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://play.google.com/store/apps/details?id=com.ayvex.pulse"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ Play Store</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ─── SERVICES ─── -->
+        <section class="section" id="services">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="services.eyebrow">Hizmetler</p>
+            <h2 class="gradient-heading" data-i18n="services.title">
+              Stratejiden yayına, tek teknik ekip.
+            </h2>
+            <p data-i18n="services.text">
+              Marka sitesi, web uygulaması, mobil uygulama veya SaaS aracınız
+              için doğru kapsamı çıkarır; tasarım, geliştirme, deploy ve bakım
+              adımlarını tek planda yönetiriz.
+            </p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card bento-large reveal" data-delay="1">
+              <span class="service-num">01</span>
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" />
+                </svg>
+              </div>
+              <h3 data-i18n="services.card1Title">
+                Yüksek Performanslı Web Siteleri
+              </h3>
+              <p data-i18n="services.card1Text">
+                Güven veren, hızlı açılan, SEO uyumlu ve yönetilebilir web
+                siteleri. Sadece güzel değil, ölçülebilir.
+              </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#work-hasimoglu">Haşimoğlu Yapı</a> · <a href="#work-loguna">Loguna</a></p>
+              <div class="bento-tags">
+                <span>Next.js</span><span>React</span><span>SEO</span
+                ><span>Vercel</span>
+              </div>
+              <div class="bento-visual bento-shots" aria-hidden="true">
+                <img src="./assets/projeler/hasimoglu-masaustu-1-640.webp" alt="" width="640" height="338" loading="lazy" decoding="async" />
+                <img src="./assets/projeler/loguna-masaustu-1-640.webp" alt="" width="640" height="400" loading="lazy" decoding="async" />
+              </div>
+            </article>
+
+            <article class="bento-card reveal" data-delay="2">
+              <span class="service-num">02</span>
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" />
+                  <path d="M10.5 18.5h3" />
+                </svg>
+              </div>
+              <h3 data-i18n="services.card2Title">Mobil ve Web Uygulamaları</h3>
+              <p data-i18n="services.card2Text">
+                Kullanıcı hesabı, panel, bildirim, abonelik ve içerik akışlarını
+                aynı ürün deneyiminde kurgularız.
+              </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#nur-vakti">Nur Vakti</a> · <a href="#work-fruit-merge">Fruit Merge</a> · <a href="#work-pulse">PULSE</a></p>
+              <div class="bento-tags">
+                <span>Flutter</span><span>React Native</span>
+              </div>
+            </article>
+
+            <article class="bento-card reveal" data-delay="3">
+              <span class="service-num">03</span>
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+                </svg>
+              </div>
+              <h3 data-i18n="services.card3Title">SaaS ve İç Araçlar</h3>
+              <p data-i18n="services.card3Text">
+                Dashboard, otomasyon, raporlama ve dosya işleme araçlarını
+                ölçeklenebilir mimariyle geliştiririz.
+              </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#work-zapfile">ZapFile</a></p>
+              <div class="bento-tags">
+                <span>Node.js</span><span>Supabase</span>
+              </div>
+            </article>
+
+            <article class="bento-card bento-wide reveal" data-delay="4">
+              <span class="service-num">04</span>
+              <div class="service-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4.5 16.5L3 21l4.5-1.5M14.5 4.5l5 5M7.5 19.5a8 8 0 01-3-3l9-9 6 6-9 9a8 8 0 01-3-3z"
+                  />
+                </svg>
+              </div>
+              <h3 data-i18n="services.card4Title">Yayın, Bakım ve Büyüme</h3>
+              <p data-i18n="services.card4Text">
+                Domain, SSL, CDN, analytics, monitoring ve güncelleme süreci.
+                Yayına aldıktan sonra da yalnız bırakmayız.
+              </p>
+              <div class="bento-tags">
+                <span>CI/CD</span><span>Cloudflare</span><span>Analytics</span
+                ><span>Monitoring</span><span>Growth</span>
+              </div>
+              <ul class="bento-visual bento-status" aria-label="Bakımda neler var">
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops1">Çalışma süresi ve hata takibi</span></li>
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops2">Düzenli yedek ve güvenlik güncellemesi</span></li>
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops3">Performans ve SEO ölçümü</span></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- ─── WHY AYVEX ─── -->
+        <section class="section" id="why">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="why.eyebrow">Neden AyveX</p>
+            <h2 class="gradient-heading" data-i18n="why.title">
+              Teknolojiyi gösteriş için değil, sonuç için kullanıyoruz.
+            </h2>
+            <p data-i18n="why.text">
+              Animasyon, performans, SEO, analytics ve temiz kod aynı hedefe
+              hizmet eder: kullanıcı güveni, hızlı deneyim ve dönüşüm.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card reveal" data-delay="1">
+              <div class="why-badge">01</div>
+              <h3 data-i18n="why.card1Title">Ürün mantığıyla geliştiririz</h3>
+              <p data-i18n="why.card1Text">
+                Her ekranı sadece güzel görünsün diye değil, kullanıcıyı doğru
+                aksiyona taşısın diye tasarlarız. Hedef, hız ve dönüşüm aynı
+                planda ilerler.
+              </p>
+            </article>
+            <article class="why-card reveal" data-delay="2">
+              <div class="why-badge">02</div>
+              <h3 data-i18n="why.card2Title">Doğru teknoloji, temiz mimari</h3>
+              <p data-i18n="why.card2Text">
+                Next.js, React, Flutter, Node.js, Vercel, Cloudflare ve modern
+                veri araçlarını ihtiyaca göre seçeriz. Gereksiz teknoloji
+                kalabalığı değil, doğru çözüm.
+              </p>
+            </article>
+            <article class="why-card reveal" data-delay="3">
+              <div class="why-badge">03</div>
+              <h3 data-i18n="why.card3Title">Yayından sonra da yanınızdayız</h3>
+              <p data-i18n="why.card3Text">
+                Deploy sonrası performans, analytics, SEO, içerik güncellemeleri
+                ve bakım sürecini takip ederiz. Ürün yayına çıkınca iş bitmez;
+                başlar.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ─── TESTIMONIALS ─── -->
+        <section class="section process-section" id="process">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="process.eyebrow">Çalışma Modeli</p>
+            <h2 class="gradient-heading" data-i18n="process.title">
+              Fikirden yayına net ve ölçülebilir süreç.
+            </h2>
+            <p data-i18n="process.text">
+              Kapsamı, tasarımı, geliştirmeyi ve yayını adım adım planlarız; her
+              aşamada neyin ne zaman teslim edileceği nettir.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal is-expanded" data-delay="1">
+              <button
+                class="timeline-toggle"
+                type="button"
+                aria-expanded="true"
+              >
+                <div class="step-head">
+                  <span class="step-num">01</span>
+                  <svg
+                    class="step-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M20 20l-4-4" />
+                  </svg>
+                  <svg
+                    class="step-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+                <h3 data-i18n="process.step1Title">Keşif · 2-3 gün</h3>
+                <p data-i18n="process.step1Text">
+                  Hedef kitle, kapsam, zaman çizelgesi ve bütçe netleşir. Yazılı
+                  teklif gelir.
+                </p>
+              </button>
+              <div class="timeline-detail">
+                <ul>
+                  <li data-i18n="process.step1d1">
+                    Keşif görüşmesi (45-60 dk, Google Meet)
+                  </li>
+                  <li data-i18n="process.step1d2">
+                    Hedef ve başarı metriklerinin çıkarılması
+                  </li>
+                  <li data-i18n="process.step1d3">
+                    Kapsam dokümanı + yazılı sabit fiyat teklifi
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item reveal" data-delay="2">
+              <button
+                class="timeline-toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                <div class="step-head">
+                  <span class="step-num">02</span>
+                  <svg
+                    class="step-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 20l6-6-3-3-3 3v6h6z" />
+                    <path d="M14 6l4 4M13 7l6-6 3 3-6 6" />
+                  </svg>
+                  <svg
+                    class="step-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+                <h3 data-i18n="process.step2Title">Tasarım · 1-2 hafta</h3>
+                <p data-i18n="process.step2Text">
+                  Figma'da komponent bazlı tasarım sistemi. Her sayfa prototip
+                  olarak onaylanır.
+                </p>
+              </button>
+              <div class="timeline-detail">
+                <ul>
+                  <li data-i18n="process.step2d1">
+                    Wireframe + bilgi mimarisi
+                  </li>
+                  <li data-i18n="process.step2d2">
+                    Figma'da komponent kütüphanesi
+                  </li>
+                  <li data-i18n="process.step2d3">
+                    Prototip tarama, mobil + masaüstü onayı
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item reveal" data-delay="3">
+              <button
+                class="timeline-toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                <div class="step-head">
+                  <span class="step-num">03</span>
+                  <svg
+                    class="step-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 18l-6-6 6-6M15 6l6 6-6 6" />
+                  </svg>
+                  <svg
+                    class="step-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+                <h3 data-i18n="process.step3Title">Geliştirme · 2-4 hafta</h3>
+                <p data-i18n="process.step3Text">
+                  Responsive kodlama, performans optimizasyonu, iç test ve
+                  staging ortamı.
+                </p>
+              </button>
+              <div class="timeline-detail">
+                <ul>
+                  <li data-i18n="process.step3d1">
+                    Next.js / React / Flutter — ihtiyaca göre
+                  </li>
+                  <li data-i18n="process.step3d2">
+                    Lighthouse 95+ ve Core Web Vitals optimizasyonu
+                  </li>
+                  <li data-i18n="process.step3d3">
+                    Staging ortamı, iç QA ve kabul testleri
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item reveal" data-delay="4">
+              <button
+                class="timeline-toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                <div class="step-head">
+                  <span class="step-num">04</span>
+                  <svg
+                    class="step-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M4.5 16.5L3 21l4.5-1.5M14.5 4.5l5 5M7.5 19.5a8 8 0 01-3-3l9-9 6 6-9 9a8 8 0 01-3-3z"
+                    />
+                  </svg>
+                  <svg
+                    class="step-chevron"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </div>
+                <h3 data-i18n="process.step4Title">Yayın + Destek</h3>
+                <p data-i18n="process.step4Text">
+                  Domain, SSL, analytics, monitoring kurulur. Sonrasında içerik
+                  ve büyüme desteği sürer.
+                </p>
+              </button>
+              <div class="timeline-detail">
+                <ul>
+                  <li data-i18n="process.step4d1">
+                    Vercel / Cloudflare üzerine production deploy
+                  </li>
+                  <li data-i18n="process.step4d2">
+                    Plausible / GA4 + uptime monitoring kurulumu
+                  </li>
+                  <li data-i18n="process.step4d3">
+                    1 ay garanti, sonrası aylık bakım paketi
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="planner reveal" id="planla">
+            <div class="planner-head">
+              <p class="eyebrow" data-i18n="planner.eyebrow">Proje Planlayıcı</p>
+              <h3 class="gradient-heading" data-i18n="planner.title">Kendi takviminizi çıkarın.</h3>
+              <p data-i18n="planner.text">Birkaç seçim yapın; aşamaları ve yaklaşık yayın tarihini hemen görün. Bu adımda fiyat yok, sabit teklif keşif görüşmesinden sonra yazılı gelir.</p>
+            </div>
+            <div class="planner-grid">
+              <form class="planner-form" data-planner>
+                <fieldset class="planner-q">
+                  <legend><span data-i18n="planner.q1">Ne yapıyoruz?</span></legend>
+                  <div class="planner-opts">
+                    <label class="planner-opt"><input type="radio" name="ptype" value="website" checked /><span data-i18n="planner.t1">Kurumsal / tanıtım sitesi</span></label>
+                    <label class="planner-opt"><input type="radio" name="ptype" value="saas" /><span data-i18n="planner.t2">Web uygulaması / SaaS</span></label>
+                    <label class="planner-opt"><input type="radio" name="ptype" value="mobile" /><span data-i18n="planner.t3">Mobil uygulama</span></label>
+                    <label class="planner-opt"><input type="radio" name="ptype" value="web-mobile" /><span data-i18n="planner.t4">Web + mobil ürün</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="planner-q">
+                  <legend><span data-i18n="planner.q2">Hangileri gerekiyor?</span> <small data-i18n="planner.q2hint">birden fazla seçilebilir</small></legend>
+                  <div class="planner-opts">
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="accounts" /><span data-i18n="planner.f1">Kullanıcı hesabı ve giriş</span></label>
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="admin" /><span data-i18n="planner.f2">Yönetim paneli</span></label>
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="payments" /><span data-i18n="planner.f3">Ödeme veya abonelik</span></label>
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="i18n" /><span data-i18n="planner.f4">Birden fazla dil</span></label>
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="integrations" /><span data-i18n="planner.f5">Dış sistem entegrasyonu</span></label>
+                    <label class="planner-opt is-check"><input type="checkbox" name="pfeat" value="content" /><span data-i18n="planner.f6">İçerik yönetimi (blog, ürünler)</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="planner-q">
+                  <legend><span data-i18n="planner.q3">Tasarımınız hazır mı?</span></legend>
+                  <div class="planner-opts">
+                    <label class="planner-opt"><input type="radio" name="pdesign" value="no" checked /><span data-i18n="planner.d1">Hayır, tasarımı da siz yapın</span></label>
+                    <label class="planner-opt"><input type="radio" name="pdesign" value="yes" /><span data-i18n="planner.d2">Evet, Figma dosyam var</span></label>
+                  </div>
+                </fieldset>
+                <fieldset class="planner-q">
+                  <legend><span data-i18n="planner.q4">Ne zaman başlamak istersiniz?</span></legend>
+                  <div class="planner-opts">
+                    <label class="planner-opt"><input type="radio" name="pstart" value="asap" checked /><span data-i18n="planner.s1">Hemen</span></label>
+                    <label class="planner-opt"><input type="radio" name="pstart" value="2-4-weeks" /><span data-i18n="planner.s2">2–4 hafta içinde</span></label>
+                    <label class="planner-opt"><input type="radio" name="pstart" value="1-2-months" /><span data-i18n="planner.s3">1–2 ay içinde</span></label>
+                  </div>
+                </fieldset>
+              </form>
+              <div class="planner-result" id="planSonuc" data-plan-out aria-live="polite">
+                <p class="planner-label" data-i18n="planner.estimate">Tahmini süre</p>
+                <p class="planner-weeks"><strong data-plan-weeks>1–2</strong> <span data-i18n="planner.weeks">hafta</span></p>
+                <p class="planner-date" data-plan-date></p>
+                <ol class="planner-phases" data-plan-bar>
+                  <li data-ph="discovery"><span class="ph-bar" aria-hidden="true"></span><b data-i18n="planner.ph1">Keşif</b><small data-ph-len></small></li>
+                  <li data-ph="design"><span class="ph-bar" aria-hidden="true"></span><b data-i18n="planner.ph2">Tasarım</b><small data-ph-len></small></li>
+                  <li data-ph="build"><span class="ph-bar" aria-hidden="true"></span><b data-i18n="planner.ph3">Geliştirme</b><small data-ph-len></small></li>
+                  <li data-ph="launch"><span class="ph-bar" aria-hidden="true"></span><b data-i18n="planner.ph4">Yayın</b><small data-ph-len></small></li>
+                </ol>
+                <p class="planner-note" data-i18n="planner.note">Bu bir tahmin. Kesin takvim ve sabit fiyatlı teklif keşif görüşmesinden sonra yazılı gelir.</p>
+                <a class="button button-primary planner-send" href="#contact" data-plan-send data-i18n="planner.send">Bu planla teklif iste</a>
+              </div>
+            </div>
+            <a class="planner-mini" href="#planSonuc" data-plan-mini aria-hidden="true" tabindex="-1">
+              <span data-i18n="planner.estimate">Tahmini süre</span>
+              <strong><span data-plan-mini-weeks>1–2</span> <span data-i18n="planner.weeks">hafta</span></strong>
+              <span class="planner-mini-go" data-i18n="planner.miniGo">Planı gör</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- ─── FAQ ─── -->
+        <section class="section" id="faq">
+          <div class="section-head reveal">
+            <p class="eyebrow" data-i18n="faq.eyebrow">Sık Sorulan Sorular</p>
+            <h2 class="gradient-heading" data-i18n="faq.title">
+              Aklınıza takılan ilk sorular.
+            </h2>
+          </div>
+
+          <div class="faq-layout">
+          <aside class="faq-aside reveal">
+            <p class="faq-aside-title" data-i18n="faq.asideTitle">Sorunuz burada yok mu?</p>
+            <p data-i18n="faq.asideText">Projenizi kısaca anlatın, kapsam ve süre hakkında net bir cevapla dönelim.</p>
+            <a class="button button-primary" href="#contact" data-i18n="faq.asideCta">Soru sor</a>
+          </aside>
+          <div class="faq-list">
+            <details class="faq-item reveal" data-delay="1">
+              <summary>
+                <span class="faq-num">Q1</span>
+                <span class="faq-question" data-i18n="faq.q1"
+                  >Fiyatlandırma nasıl çalışıyor?</span
+                >
+              </summary>
+              <p data-i18n="faq.a1">
+                Sabit fiyat veriyoruz. Keşif görüşmesinden sonra projenin
+                kapsamına göre net bir teklif hazırlıyoruz. Küçük landing
+                page'ler için daha ekonomik, tam uygulama için kapsamlı
+                paketler.
+              </p>
+            </details>
+            <details class="faq-item reveal" data-delay="2">
+              <summary>
+                <span class="faq-num">Q2</span>
+                <span class="faq-question" data-i18n="faq.q2"
+                  >Bir proje ne kadar sürede biter?</span
+                >
+              </summary>
+              <p data-i18n="faq.a2">
+                Basit kurumsal site: 1-2 hafta. Özellikli web uygulaması: 3-6
+                hafta. Mobil + web kombinasyonu: 6-10 hafta. Keşif aşamasında
+                net süre paylaşılır.
+              </p>
+            </details>
+            <details class="faq-item reveal" data-delay="3">
+              <summary>
+                <span class="faq-num">Q3</span>
+                <span class="faq-question" data-i18n="faq.q3"
+                  >Yayına aldıktan sonra destek veriyor musunuz?</span
+                >
+              </summary>
+              <p data-i18n="faq.a3">
+                Evet. 1 aylık garanti süresi standart. Sonrası için aylık bakım
+                paketleri (içerik güncellemesi, güvenlik, analytics raporu)
+                sunuyoruz.
+              </p>
+            </details>
+            <details class="faq-item reveal" data-delay="4">
+              <summary>
+                <span class="faq-num">Q4</span>
+                <span class="faq-question" data-i18n="faq.q4"
+                  >Kodun sahipliği kimde?</span
+                >
+              </summary>
+              <p data-i18n="faq.a4">
+                Sizde. Teslim sonrası kod tamamen size ait. İsterseniz başka bir
+                ekiple devam edebilirsiniz. Repo, domain, hosting hesapları
+                sizin adınıza açılır.
+              </p>
+            </details>
+            <details class="faq-item reveal" data-delay="4">
+              <summary>
+                <span class="faq-num">Q5</span>
+                <span class="faq-question" data-i18n="faq.q5"
+                  >Tasarımını ben yaptım, sadece geliştirme yapar mısınız?</span
+                >
+              </summary>
+              <p data-i18n="faq.a5">
+                Yaparız. Figma dosyası veya mevcut bir tasarımınız varsa sadece
+                geliştirme + deploy adımlarında da çalışabiliriz.
+              </p>
+            </details>
+          </div>
+          </div>
+        </section>
+
+        <!-- ─── STATS: ürünlerden doğrulanabilir rakamlar ─── -->
+        <section class="section stats-section reveal" aria-labelledby="statsTitle">
+          <h2 class="stats-title" id="statsTitle" data-i18n="stats.title">Yayındaki ürünlerimizden rakamlar</h2>
+          <div class="stats-panel">
+            <a class="stat-item" href="/projeler/zapfile">
+              <strong data-count-to="67" data-suffix="">67</strong>
+              <span data-i18n="stats.label1">ücretsiz araç</span>
+              <small>ZapFile</small>
+            </a>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <a class="stat-item" href="/projeler/loguna">
+              <strong data-count-to="1500" data-suffix="+">1500+</strong>
+              <span data-i18n="stats.label2">konu ve alt konu</span>
+              <small>Loguna</small>
+            </a>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <a class="stat-item" href="/projeler/nur-vakti">
+              <strong data-count-to="114" data-suffix="">114</strong>
+              <span data-i18n="stats.label3">sûre, internetsiz</span>
+              <small>Nur Vakti</small>
+            </a>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <a class="stat-item" href="/projeler/fruit-merge">
+              <strong data-count-to="28" data-suffix="">28</strong>
+              <span data-i18n="stats.label4">dil desteği</span>
+              <small>Fruit Merge</small>
+            </a>
+          </div>
+        </section>
+
+        <!-- ─── CONTACT ─── -->
+        <section class="section contact-section" id="contact">
+          <div class="contact-panel reveal">
+            <div class="contact-copy">
+              <p class="eyebrow" data-i18n="contact.eyebrow">İletişim</p>
+              <h2 class="gradient-heading" data-i18n="contact.title">
+                Projeyi netleştirelim, kapsamı doğru kuralım.
+              </h2>
+              <p class="contact-copy-text" data-i18n="contact.text">
+                Hedefinizi ve mevcut durumu paylaşın. Biz de kapsamı, teknik
+                yaklaşımı ve ilk zaman planını net bir çerçeveyle size geri
+                dönelim.
+              </p>
+              <div
+                class="contact-summary"
+                role="list"
+                aria-label="İlk iletişim çerçevesi"
+                data-i18n-aria-label="contact.summaryAria"
+              >
+                <div class="contact-summary-item" role="listitem">
+                  <span
+                    class="contact-summary-label"
+                    data-i18n="contact.summary1Label"
+                    >İlk yanıt</span
+                  >
+                  <strong data-i18n="contact.summary1Value"
+                    >24 saat içinde</strong
+                  >
+                </div>
+                <div class="contact-summary-item" role="listitem">
+                  <span
+                    class="contact-summary-label"
+                    data-i18n="contact.summary2Label"
+                    >İlk çıktı</span
+                  >
+                  <strong data-i18n="contact.summary2Value"
+                    >Kapsam ve teslim yaklaşımı</strong
+                  >
+                </div>
+                <div class="contact-summary-item" role="listitem">
+                  <span
+                    class="contact-summary-label"
+                    data-i18n="contact.summary3Label"
+                    >E-posta</span
+                  >
+                  <a
+                    class="contact-summary-link"
+                    href="mailto:ayvexdevelopment@gmail.com"
+                    data-i18n="contact.summary3Value"
+                    >ayvexdevelopment@gmail.com</a
+                  >
+                </div>
+              </div>
+              <ol class="contact-steps" aria-label="Sonraki adımlar">
+                <li><strong data-i18n="contact.step1Title">Talebiniz ulaşır</strong><span data-i18n="contact.step1Text">Form doğrudan bize gelir, hiçbir talep kaybolmaz.</span></li>
+                <li><strong data-i18n="contact.step2Title">24 saat içinde dönüş</strong><span data-i18n="contact.step2Text">Sorularımızı ve ilk değerlendirmemizi iletiriz.</span></li>
+                <li><strong data-i18n="contact.step3Title">Kapsam ve teklif</strong><span data-i18n="contact.step3Text">Keşif görüşmesinin ardından yazılı, sabit fiyatlı teklif.</span></li>
+              </ol>
+            </div>
+
+            <div class="contact-actions">
+              <div class="contact-form-shell">
+                <div class="contact-form-head">
+                  <p class="contact-form-kicker" data-i18n="contact.formKicker">
+                    Proje bilgileri
+                  </p>
+                  <p class="contact-form-helper" data-i18n="contact.formHelper">
+                    Kısa bilgiler, size net bir ilk teklif çerçevesi
+                    hazırlamamız için yeterli.
+                  </p>
+                </div>
+
+                <form id="leadForm" class="contact-form">
+                  <div class="contact-form-grid">
+                    <label class="contact-field">
+                      <span data-i18n="contact.fieldName">Adınız</span>
+                      <input
+                        id="leadName"
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        required
+                        placeholder="Adınız"
+                        data-i18n-placeholder="contact.placeholderName"
+                      />
+                    </label>
+
+                    <label class="contact-field">
+                      <span data-i18n="contact.fieldEmail">E-posta</span>
+                      <input
+                        id="leadEmail"
+                        name="email"
+                        type="email"
+                        inputmode="email"
+                        autocomplete="email"
+                        required
+                        placeholder="ornek@marka.com"
+                        data-i18n-placeholder="contact.placeholderEmail"
+                      />
+                    </label>
+
+                    <label class="contact-field">
+                      <span data-i18n="contact.fieldCompany"
+                        >Şirket / Marka</span
+                      >
+                      <input
+                        id="leadCompany"
+                        name="company"
+                        type="text"
+                        autocomplete="organization"
+                        placeholder="Marka adı"
+                        data-i18n-placeholder="contact.placeholderCompany"
+                      />
+                    </label>
+
+                    <div class="contact-field">
+                      <span id="leadProjectTypeLabel" data-i18n="contact.fieldProjectType"
+                        >Proje tipi</span
+                      >
+                      <select
+                        id="leadProjectType" aria-labelledby="leadProjectTypeLabel"
+                        name="projectType"
+                        data-custom-select
+                        data-required-select="true"
+                      >
+                        <option
+                          value=""
+                          selected
+                          data-i18n="contact.projectTypePlaceholder"
+                        >
+                          Bir kategori seçin
+                        </option>
+                        <option
+                          value="website"
+                          data-i18n="contact.projectTypeWebsite"
+                        >
+                          Kurumsal web sitesi
+                        </option>
+                        <option
+                          value="saas"
+                          data-i18n="contact.projectTypeSaas"
+                        >
+                          SaaS / panel
+                        </option>
+                        <option
+                          value="mobile"
+                          data-i18n="contact.projectTypeMobile"
+                        >
+                          Mobil uygulama
+                        </option>
+                        <option
+                          value="web-mobile"
+                          data-i18n="contact.projectTypeWebMobile"
+                        >
+                          Web + mobil ürün
+                        </option>
+                        <option
+                          value="other"
+                          data-i18n="contact.projectTypeOther"
+                        >
+                          Diğer
+                        </option>
+                      </select>
+                    </div>
+
+                    <div class="contact-field">
+                      <span id="leadBudgetLabel" data-i18n="contact.fieldBudget">Bütçe aralığı</span>
+                      <select id="leadBudget" aria-labelledby="leadBudgetLabel" name="budget" data-custom-select>
+                        <option
+                          value=""
+                          selected
+                          data-i18n="contact.budgetPlaceholder"
+                        >
+                          Henüz net değil
+                        </option>
+                        <option value="under-50k" data-i18n="contact.budget1">
+                          50.000 TL altı
+                        </option>
+                        <option value="50-150k" data-i18n="contact.budget2">
+                          50.000 – 150.000 TL
+                        </option>
+                        <option value="150-300k" data-i18n="contact.budget3">
+                          150.000 – 300.000 TL
+                        </option>
+                        <option value="300k-plus" data-i18n="contact.budget4">
+                          300.000 TL+
+                        </option>
+                      </select>
+                    </div>
+
+                    <div class="plan-chip" data-plan-chip hidden>
+                    <span data-plan-chip-text></span>
+                    <button type="button" class="plan-chip-x" data-plan-chip-clear data-i18n-aria-label="planner.chipClear" aria-label="Planı kaldır">✕</button>
+                  </div>
+                  <div class="contact-field">
+                      <span id="leadTimelineLabel" data-i18n="contact.fieldTimeline"
+                        >Başlangıç zamanı</span
+                      >
+                      <select
+                        id="leadTimeline" aria-labelledby="leadTimelineLabel"
+                        name="timeline"
+                        data-custom-select
+                      >
+                        <option
+                          value=""
+                          selected
+                          data-i18n="contact.timelinePlaceholder"
+                        >
+                          Yaklaşık zamanı seçin
+                        </option>
+                        <option value="asap" data-i18n="contact.timeline1">
+                          Hemen / bu hafta
+                        </option>
+                        <option value="2-4-weeks" data-i18n="contact.timeline2">
+                          2-4 hafta içinde
+                        </option>
+                        <option
+                          value="1-2-months"
+                          data-i18n="contact.timeline3"
+                        >
+                          1-2 ay içinde
+                        </option>
+                        <option value="planning" data-i18n="contact.timeline4">
+                          Planlama aşamasındayım
+                        </option>
+                      </select>
+                    </div>
+
+                    <div class="contact-hp" aria-hidden="true">
+                      <label
+                        >Web sitesi
+                        <input type="text" name="website" tabindex="-1" autocomplete="off"
+                      /></label>
+                    </div>
+                    <label class="contact-field contact-field-full">
+                      <span data-i18n="contact.fieldMessage"
+                        >Kısaca ne yapmak istiyorsunuz?</span
+                      >
+                      <textarea
+                        id="leadMessage"
+                        name="message"
+                        rows="5"
+                        required
+                        placeholder="Hedefinizi, istediğiniz özellikleri ve mevcut durumu birkaç cümleyle yazın."
+                        data-i18n-placeholder="contact.placeholderMessage"
+                      ></textarea>
+                    </label>
+                  </div>
+
+                  <p class="contact-form-note">
+                    <span data-i18n="contact.note"
+                      >Talebiniz doğrudan bize ulaşır; bilgileriniz yalnızca bu
+                      talebe yanıt vermek için kullanılır.</span
+                    >
+                    <a href="/kvkk" data-i18n="contact.noteLink"
+                      >KVKK Aydınlatma Metni</a
+                    >
+                  </p>
+
+                  <div class="contact-primary-action">
+                    <button
+                      class="button button-primary"
+                      type="submit"
+                      data-i18n="contact.submit"
+                    >
+                      Proje talebini gönder
+                    </button>
+                    <button
+                      id="contactFallback"
+                      class="button button-ghost"
+                      type="button"
+                      data-i18n="contact.fallback"
+                      hidden
+                    >
+                      E-posta ile gönder
+                    </button>
+                  </div>
+
+                  <p class="contact-direct-line">
+                    <span data-i18n="contact.directLabel"
+                      >Doğrudan yazmak isterseniz</span
+                    >
+                    <a href="mailto:ayvexdevelopment@gmail.com"
+                      >ayvexdevelopment@gmail.com</a
+                    >
+                  </p>
+                  <p
+                    id="contactStatus"
+                    class="contact-status"
+                    role="status"
+                    aria-live="polite"
+                    tabindex="-1"
+                  ></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ─── FOOTER ─── -->
+        <footer class="footer reveal" id="footer">
+          <div class="footer-top">
+            <div class="footer-brand-block">
+              <img
+                class="footer-wordmark"
+                src="./assets/logo-80.webp"
+                alt="AyveX Development"
+                width="80"
+                height="80"
+                loading="lazy"
+                decoding="async"
+              />
+              <p class="footer-tagline" data-i18n="footer.tagline">
+                Markalar ve girişimler için web, mobil ve SaaS projelerini
+                tasarlayıp geliştiren bağımsız stüdyo.
+              </p>
+              <div class="footer-contact-card">
+                <a
+                  class="footer-email-link"
+                  href="mailto:ayvexdevelopment@gmail.com"
+                  >ayvexdevelopment@gmail.com</a
+                >
+                <button
+                  type="button"
+                  class="footer-mail-copy mail-copy-button"
+                  data-copy-mail="ayvexdevelopment@gmail.com"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                  </svg>
+                  <span
+                    class="footer-mail-copy-label"
+                    data-i18n="footer.copyMail"
+                    >E-postayı kopyala</span
+                  >
+                  <span
+                    class="copy-feedback"
+                    data-i18n="footer.copied"
+                    aria-hidden="true"
+                    >Kopyalandı</span
+                  >
+                </button>
+              </div>
+            </div>
+
+            <div class="footer-grid">
+              <div class="footer-col">
+                <h3 data-i18n="footer.colNav">Keşfet</h3>
+                <a href="#work" data-i18n="nav.projects">Projeler</a>
+                <a href="#services" data-i18n="nav.services">Hizmetler</a>
+                <a href="#why" data-i18n="nav.why">Neden Biz</a>
+                <a href="#process" data-i18n="nav.process">Süreç</a>
+                <a href="#faq" data-i18n="nav.faq">SSS</a>
+              </div>
+              <div class="footer-col">
+                <h3 data-i18n="footer.colWork">Seçili Projeler</h3>
+                <a href="/projeler/nur-vakti">Nur Vakti</a>
+                <a href="/projeler/zapfile">ZapFile</a>
+                <a href="/projeler/loguna">Loguna</a>
+                <a href="/projeler/hasimoglu">Haşimoğlu Yapı</a>
+                <a href="/projeler/fruit-merge">Fruit Merge</a>
+                <a href="/projeler/pulse">PULSE</a>
+              </div>
+              <div class="footer-col">
+                <h3 data-i18n="footer.colLegal">Yasal</h3>
+                <a href="/privacy" data-i18n="footer.privacy"
+                  >Gizlilik Politikası</a
+                >
+                <a href="/terms" data-i18n="footer.terms">Kullanım Şartları</a>
+                <a href="/kvkk" data-i18n="footer.kvkk"
+                  >KVKK Aydınlatma Metni</a
+                >
+              </div>
+              <div class="footer-col">
+                <h3 data-i18n="footer.colContact">İletişim</h3>
+                <a href="mailto:ayvexdevelopment@gmail.com"
+                  >ayvexdevelopment@gmail.com</a
+                >
+                <p class="footer-loc" data-i18n="footer.location">
+                  İstanbul, Türkiye
+                </p>
+                <p class="footer-loc" data-i18n="footer.hours">
+                  Hafta içi · 09:00 – 17:00
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="footer-brand">
+              © <span id="yearSpan">2026</span> AyveX Development
+            </p>
+            <p class="footer-note" data-i18n="footer.note">
+              Bağımsız geliştirme stüdyosu · Tüm hakları saklıdır.
+            </p>
+          </div>
+        </footer>
+      </main>
     </div>
-    <div class="wrap"><div class="foot-base">
-      <p>© <span data-year>2026</span> AyveX Development</p>
-      <p><span class="t-tr">Bu site çerez veya izleyici kullanmaz; yalnız dil tercihiniz tarayıcınızda saklanır.</span><span class="t-en" lang="en">This site uses no tracking cookies; only your language choice is stored in your browser.</span></p>
-    </div></div>
-  </footer>
-    <script src="/site.js" defer></script>
+
+    <!-- Back to top -->
+    <button
+      id="backToTop"
+      class="back-to-top"
+      type="button"
+      aria-label="Yukarı çık"
+      data-i18n-aria-label="a11y.backToTop"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- Cookie banner -->
+    <div
+      id="cookieBanner"
+      class="cookie-banner"
+      role="dialog"
+      aria-live="polite"
+      aria-label="Çerez bilgilendirmesi"
+      data-i18n-aria-label="a11y.cookieBanner"
+      hidden
+    >
+      <p data-i18n="cookie.text">
+        Bu site yalnızca temel çalışma için tarayıcı depolamasını kullanır (dil
+        tercihi). İzleme çerezi kullanmıyoruz.
+      </p>
+      <div class="cookie-actions">
+        <button
+          id="cookieAccept"
+          class="button-pill"
+          type="button"
+          data-i18n="cookie.accept"
+        >
+          Tamam
+        </button>
+        <a class="cookie-link" href="/privacy#cookies" data-i18n="cookie.more"
+          >Gizlilik</a
+        >
+      </div>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <script>
+      // Keeps the new project section bilingual in sync with the site's TR/EN switch.
+      (function () {
+        const workSection = document.getElementById("work");
+        if (!workSection) return;
+
+        const sync = function () {
+          const params = new URLSearchParams(window.location.search);
+          const isEnglish =
+            document.documentElement.lang === "en" ||
+            params.get("lang") === "en";
+
+          workSection.classList.toggle("is-en", isEnglish);
+        };
+
+        sync();
+
+        document
+          .querySelectorAll("[data-lang-switch]")
+          .forEach(function (button) {
+            button.addEventListener("click", function () {
+              setTimeout(sync, 0);
+            });
+          });
+
+        new MutationObserver(sync).observe(document.documentElement, {
+          attributes: true,
+          attributeFilter: ["lang"],
+        });
+      })();
+    </script>
+
+    <script src="./script.js" defer></script>
+    <script src="./canli.js" defer></script>
   </body>
 </html>

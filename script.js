@@ -28,6 +28,40 @@ const translations = {
     "hero.metric2Text": "Google Play uygulaması",
     "hero.metric3Text": "İlk dönüş hedefi",
     "hero.liveStatus": "Şu an canlı · Nur Vakti, ZapFile, Loguna ve daha fazlası",
+    "planner.eyebrow": "Proje Planlayıcı",
+    "planner.title": "Kendi takviminizi çıkarın.",
+    "planner.text": "Birkaç seçim yapın; aşamaları ve yaklaşık yayın tarihini hemen görün. Bu adımda fiyat yok, sabit teklif keşif görüşmesinden sonra yazılı gelir.",
+    "planner.q1": "Ne yapıyoruz?",
+    "planner.q2": "Hangileri gerekiyor?",
+    "planner.q2hint": "birden fazla seçilebilir",
+    "planner.q3": "Tasarımınız hazır mı?",
+    "planner.q4": "Ne zaman başlamak istersiniz?",
+    "planner.t1": "Kurumsal / tanıtım sitesi",
+    "planner.t2": "Web uygulaması / SaaS",
+    "planner.t3": "Mobil uygulama",
+    "planner.t4": "Web + mobil ürün",
+    "planner.f1": "Kullanıcı hesabı ve giriş",
+    "planner.f2": "Yönetim paneli",
+    "planner.f3": "Ödeme veya abonelik",
+    "planner.f4": "Birden fazla dil",
+    "planner.f5": "Dış sistem entegrasyonu",
+    "planner.f6": "İçerik yönetimi (blog, ürünler)",
+    "planner.d1": "Hayır, tasarımı da siz yapın",
+    "planner.d2": "Evet, Figma dosyam var",
+    "planner.s1": "Hemen",
+    "planner.s2": "2–4 hafta içinde",
+    "planner.s3": "1–2 ay içinde",
+    "planner.estimate": "Tahmini süre",
+    "planner.weeks": "hafta",
+    "planner.ph1": "Keşif",
+    "planner.ph2": "Tasarım",
+    "planner.ph3": "Geliştirme",
+    "planner.ph4": "Yayın",
+    "planner.note": "Bu bir tahmin. Kesin takvim ve sabit fiyatlı teklif keşif görüşmesinden sonra yazılı gelir.",
+    "planner.send": "Bu planla teklif iste",
+    "planner.miniGo": "Planı gör",
+    "planner.chipClear": "Planı kaldır",
+    "contact.refLine": "Takip numaranız: {ref}. Yazışırken bu numarayı kullanabilirsiniz.",
     "hero.newsTag": "Yeni",
     "contact.step3Text": "Keşif görüşmesinin ardından yazılı, sabit fiyatlı teklif.",
     "contact.step3Title": "Kapsam ve teklif",
@@ -241,6 +275,40 @@ const translations = {
     "hero.metric2Text": "Apps on Google Play",
     "hero.metric3Text": "First reply target",
     "hero.liveStatus": "Live now · Nur Vakti, ZapFile, Loguna and more",
+    "planner.eyebrow": "Project Planner",
+    "planner.title": "Map out your own timeline.",
+    "planner.text": "Pick a few options and see the phases and a rough launch date right away. No prices at this step; a fixed quote comes in writing after the discovery call.",
+    "planner.q1": "What are we building?",
+    "planner.q2": "What does it need?",
+    "planner.q2hint": "pick any",
+    "planner.q3": "Do you have a design?",
+    "planner.q4": "When would you like to start?",
+    "planner.t1": "Company / marketing site",
+    "planner.t2": "Web app / SaaS",
+    "planner.t3": "Mobile app",
+    "planner.t4": "Web + mobile product",
+    "planner.f1": "User accounts and sign-in",
+    "planner.f2": "Admin panel",
+    "planner.f3": "Payments or subscriptions",
+    "planner.f4": "Multiple languages",
+    "planner.f5": "Third-party integrations",
+    "planner.f6": "Content management (blog, products)",
+    "planner.d1": "No, design it for us",
+    "planner.d2": "Yes, I have a Figma file",
+    "planner.s1": "Right away",
+    "planner.s2": "In 2–4 weeks",
+    "planner.s3": "In 1–2 months",
+    "planner.estimate": "Estimated timeline",
+    "planner.weeks": "weeks",
+    "planner.ph1": "Discovery",
+    "planner.ph2": "Design",
+    "planner.ph3": "Build",
+    "planner.ph4": "Launch",
+    "planner.note": "This is an estimate. The exact timeline and a fixed-price quote come in writing after the discovery call.",
+    "planner.send": "Request a quote with this plan",
+    "planner.miniGo": "See plan",
+    "planner.chipClear": "Remove plan",
+    "contact.refLine": "Your reference number: {ref}. Mention it when you write to us.",
     "hero.newsTag": "New",
     "contact.step3Text": "A written, fixed-price quote after the discovery call.",
     "contact.step3Title": "Scope and quote",
@@ -871,6 +939,7 @@ function applyLanguage(lang) {
   syncLangToggle(lang, dict);
   syncCustomSelects();
   queueHeroRotatorWidthSync();
+  document.dispatchEvent(new CustomEvent("ayvex:lang", { detail: lang }));
 
   if (menuToggleButton) {
     const expanded = menuToggleButton.getAttribute("aria-expanded") === "true";
@@ -1349,7 +1418,7 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
       projectType: (formData.get("projectType") || "").toString(),
       budget: (formData.get("budget") || "").toString(),
       timeline: (formData.get("timeline") || "").toString(),
-      message: (formData.get("message") || "").toString().trim(),
+      message: ((leadForm.dataset.plan ? "[Planlayıcı] " + leadForm.dataset.plan + "\n\n" : "") + (formData.get("message") || "").toString().trim()),
       website: (formData.get("website") || "").toString(),
       lang: currentLang(),
       source: window.location.origin + window.location.pathname,
@@ -1365,6 +1434,7 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
 
     let ok = false;
     let rateLimited = false;
+    let ref = "";
     try {
       const response = await fetch("/api/lead", {
         method: "POST",
@@ -1374,6 +1444,9 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
       });
       ok = response.ok;
       rateLimited = response.status === 429;
+      if (ok) {
+        try { ref = ((await response.json()) || {}).ref || ""; } catch { ref = ""; }
+      }
     } catch {
       ok = false;
     }
@@ -1390,7 +1463,9 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
         select.dispatchEvent(new Event("change", { bubbles: true }));
       });
       leadForm.classList.add("is-sent");
-      setContactStatus(dict["contact.statusSent"], false);
+      delete leadForm.dataset.plan;
+      document.dispatchEvent(new CustomEvent("ayvex:lead-sent"));
+      setContactStatus(dict["contact.statusSent"] + (ref ? " " + dict["contact.refLine"].replace("{ref}", ref) : ""), false);
       contactStatus?.focus();
       return;
     }

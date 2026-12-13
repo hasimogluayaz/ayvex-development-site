@@ -98,7 +98,7 @@ function page(p, i) {
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
     <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/site.css" />
+    <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/proje.css" />
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
   </head>
@@ -106,19 +106,19 @@ function page(p, i) {
     <a class="skip-link" href="#icerik">${bi({ tr: "İçeriğe geç", en: "Skip to content" })}</a>
     <header class="pj-header">
       <a class="pj-brand" href="/" aria-label="AyveX Development ana sayfa"><img src="/assets/logo-80.webp" alt="AyveX" width="80" height="80" /></a>
-      <a class="pj-back" href="/#isler" aria-label="Tüm projeler · All projects"><span aria-hidden="true">←</span> ${bi({ tr: "Tüm projeler", en: "All projects" })}</a>
+      <a class="pj-back" href="/#work" aria-label="Tüm projeler · All projects"><span aria-hidden="true">←</span> ${bi({ tr: "Tüm projeler", en: "All projects" })}</a>
       <div class="pj-header-end">
         <div class="lang-switch" role="group" aria-label="Dil seçimi · Language">
           <button class="lang-switch-button" type="button" data-pj-lang="tr" aria-label="TR – Türkçe" aria-pressed="true">TR</button>
           <button class="lang-switch-button" type="button" data-pj-lang="en" aria-label="EN – English" aria-pressed="false">EN</button>
         </div>
-        <a class="pj-cta-small" href="/#iletisim">${bi({ tr: "Teklif al", en: "Get a quote" })}</a>
+        <a class="pj-cta-small" href="/#contact">${bi({ tr: "Teklif al", en: "Get a quote" })}</a>
       </div>
     </header>
 
     <main id="icerik">
       <section class="pj-hero">
-        <nav class="pj-crumbs" aria-label="Sayfa yolu"><a href="/">${bi({ tr: "Ana sayfa", en: "Home" })}</a><span aria-hidden="true">/</span><a href="/#isler">${bi({ tr: "Projeler", en: "Projects" })}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(p.name)}</span></nav>
+        <nav class="pj-crumbs" aria-label="Sayfa yolu"><a href="/">${bi({ tr: "Ana sayfa", en: "Home" })}</a><span aria-hidden="true">/</span><a href="/#work">${bi({ tr: "Projeler", en: "Projects" })}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(p.name)}</span></nav>
         <div class="pj-hero-grid">
           <div class="pj-hero-copy">
             <p class="pj-tags"><span class="pj-tag pj-tag-live"><span class="pj-dot" aria-hidden="true"></span>${bi({ tr: "Yayında", en: "Live" })}</span><span class="pj-tag">${bi(p.kind)}</span><span class="pj-tag">${bi(p.owner)}</span></p>
@@ -126,7 +126,7 @@ function page(p, i) {
             <p class="pj-lead">${bi(p.summary)}</p>
             <div class="pj-actions">
               <a class="button button-primary pj-primary" href="${p.link.href}" target="_blank" rel="noreferrer">${bi(p.link.label)}</a>
-              <a class="button button-ghost" href="/#iletisim">${bi({ tr: "Benzer bir proje başlat", en: "Start a similar project" })}</a>
+              <a class="button button-ghost" href="/#contact">${bi({ tr: "Benzer bir proje başlat", en: "Start a similar project" })}</a>
             </div>
             <dl class="pj-meta">
               <div><dt>${bi({ tr: "Tür", en: "Type" })}</dt><dd>${bi(p.kind)}</dd></div>
@@ -188,13 +188,13 @@ ${p.facts.length ? `
       <section class="pj-section pj-cta">
         <h2>${bi({ tr: "Sıradaki proje sizinki olabilir.", en: "Your project could be next." })}</h2>
         <p>${bi({ tr: "Fikrinizi kısaca anlatın; kapsamı ve yol haritasını birlikte çıkaralım.", en: "Tell us briefly about your idea; we'll map out the scope and roadmap together." })}</p>
-        <a class="button button-primary" href="/#iletisim">${bi({ tr: "Proje talebi gönder", en: "Send a project request" })}</a>
+        <a class="button button-primary" href="/#contact">${bi({ tr: "Proje talebi gönder", en: "Send a project request" })}</a>
       </section>
     </main>
 
     <footer class="pj-footer">
       <a href="/"><img src="/assets/logo-80.webp" alt="" width="80" height="80" loading="lazy" /> AyveX Development</a>
-      <nav aria-label="Alt bağlantılar"><a href="/#isler">${bi({ tr: "Projeler", en: "Projects" })}</a><a href="/privacy">${bi({ tr: "Gizlilik", en: "Privacy" })}</a><a href="/kvkk">KVKK</a></nav>
+      <nav aria-label="Alt bağlantılar"><a href="/#work">${bi({ tr: "Projeler", en: "Projects" })}</a><a href="/privacy">${bi({ tr: "Gizlilik", en: "Privacy" })}</a><a href="/kvkk">KVKK</a></nav>
     </footer>
 
     <dialog class="pj-lightbox" id="pjLightbox" aria-label="Görsel">
