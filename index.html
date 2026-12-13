@@ -65,9 +65,11 @@
     />
     <meta
       property="og:image"
-      content="https://ayvexdevelopment.com/assets/ayvex-logo-alone.png"
+      content="https://ayvexdevelopment.com/assets/og-image.jpg"
     />
-    <meta property="og:image:alt" content="AyveX Development logosu" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="AyveX Development — Web, mobil ve SaaS geliştirme stüdyosu" />
     <meta id="ogLocale" property="og:locale" content="tr_TR" />
     <meta
       id="ogLocaleAlternate"
@@ -89,7 +91,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://ayvexdevelopment.com/assets/ayvex-logo-alone.png"
+      content="https://ayvexdevelopment.com/assets/og-image.jpg"
     />
 
     <!-- Theme / PWA -->
@@ -114,39 +116,14 @@
     <meta name="msapplication-TileColor" content="#04090f" />
 
     <!-- Favicons -->
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/ayvex-logo-alone.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="192x192"
-      href="./assets/ayvex-logo-alone.png"
-    />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="./assets/ayvex-logo-alone.png"
-    />
-    <link
-      rel="mask-icon"
-      href="./assets/ayvex-logo-alone.png"
-      color="#5eead4"
-    />
-    <link rel="shortcut icon" href="./assets/ayvex-logo-alone.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
     <link rel="manifest" href="./site.webmanifest" />
 
-    <!-- Performance hints -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Non-blocking font load: print trick defers until after render -->
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-    />
+    <!-- Yazı tipleri sitede barındırılır (üçüncü taraf isteği ve render engeli yok) -->
+    <link rel="preload" href="./assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./styles.css" />
 
     <style>
@@ -192,7 +169,7 @@
             "alternateName": "AyveX",
             "url": "https://ayvexdevelopment.com/",
             "logo": "https://ayvexdevelopment.com/assets/ayvex-logo-alone.png",
-            "image": "https://ayvexdevelopment.com/assets/ayvex-logo-alone.png",
+            "image": "https://ayvexdevelopment.com/assets/og-image.jpg",
             "email": "ayvexdevelopment@gmail.com",
             "description": "Markalar ve girişimler için web sitesi, mobil uygulama ve SaaS projelerini strateji, tasarım, yazılım ve yayına alma dahil uçtan uca geliştiren bağımsız teknoloji stüdyosu.",
             "foundingLocation": {
@@ -288,8 +265,10 @@
         <a class="brand-standalone" href="#hero" aria-label="AyveX Development">
           <img
             class="brand-mark-header"
-            src="./assets/ayvex-logo-alone.png"
+            src="./assets/logo-80.webp"
             alt="AyveX"
+            width="80"
+            height="80"
           />
         </a>
 
@@ -386,7 +365,7 @@
               Web · Mobil · SaaS Geliştirme Stüdyosu
             </p>
             <div class="hero-logo" aria-hidden="true">
-              <img src="./assets/ayvex-logo-alone.png" alt="" />
+              <img src="./assets/logo-280.webp" alt="" width="280" height="280" fetchpriority="high" />
             </div>
             <h1>
               <span data-i18n="hero.titleLine1">Dijital ürününüzü</span>
@@ -606,9 +585,10 @@
                   <div class="browser-shot">
                     <img
                       src="./assets/mockup-zapfile.webp"
+                      srcset="./assets/mockup-zapfile-640.webp 640w, ./assets/mockup-zapfile.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
                       alt="ZapFile ekran görüntüsü"
                       loading="eager"
-                      fetchpriority="high"
                       decoding="async"
                       width="1200"
                       height="540"
@@ -665,9 +645,10 @@
                   <div class="browser-shot">
                     <img
                       src="./assets/mockup-hasimoglu.webp"
+                      srcset="./assets/mockup-hasimoglu-640.webp 640w, ./assets/mockup-hasimoglu.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
                       alt="Haşimoğlu Yapı ve Mantolama web sitesi"
                       loading="eager"
-                      fetchpriority="high"
                       decoding="async"
                       width="1200"
                       height="547"
@@ -722,9 +703,10 @@
                   <div class="browser-shot">
                     <img
                       src="./assets/mockup-fruit-merge.webp"
+                      srcset="./assets/mockup-fruit-merge-640.webp 640w, ./assets/mockup-fruit-merge.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
                       alt="Fruit Merge Meyve Birleştir mobil oyunu"
                       loading="eager"
-                      fetchpriority="high"
                       decoding="async"
                       width="1200"
                       height="1200"
@@ -836,6 +818,8 @@
                   <div class="browser-shot">
                     <img
                       src="./assets/mockup-loguna-analysis.webp"
+                      srcset="./assets/mockup-loguna-analysis-640.webp 640w, ./assets/mockup-loguna-analysis.webp 1200w"
+                      sizes="(max-width: 860px) 92vw, 600px"
                       alt="Loguna YKS ve LGS analiz uygulaması"
                       loading="lazy"
                       decoding="async"
@@ -893,6 +877,8 @@
                   <div class="browser-shot">
                     <img
                       src="./assets/mockup-nur-vakti.webp"
+                      srcset="./assets/mockup-nur-vakti-640.webp 640w, ./assets/mockup-nur-vakti.webp 1024w"
+                      sizes="(max-width: 860px) 92vw, 600px"
                       alt="Nur Vakti uygulaması"
                       loading="lazy"
                       decoding="async"
@@ -1617,11 +1603,11 @@
                     </label>
 
                     <div class="contact-field">
-                      <span data-i18n="contact.fieldProjectType"
+                      <span id="leadProjectTypeLabel" data-i18n="contact.fieldProjectType"
                         >Proje tipi</span
                       >
                       <select
-                        id="leadProjectType"
+                        id="leadProjectType" aria-labelledby="leadProjectTypeLabel"
                         name="projectType"
                         data-custom-select
                         data-required-select="true"
@@ -1667,8 +1653,8 @@
                     </div>
 
                     <div class="contact-field">
-                      <span data-i18n="contact.fieldBudget">Bütçe aralığı</span>
-                      <select id="leadBudget" name="budget" data-custom-select>
+                      <span id="leadBudgetLabel" data-i18n="contact.fieldBudget">Bütçe aralığı</span>
+                      <select id="leadBudget" aria-labelledby="leadBudgetLabel" name="budget" data-custom-select>
                         <option
                           value=""
                           selected
@@ -1692,11 +1678,11 @@
                     </div>
 
                     <div class="contact-field">
-                      <span data-i18n="contact.fieldTimeline"
+                      <span id="leadTimelineLabel" data-i18n="contact.fieldTimeline"
                         >Başlangıç zamanı</span
                       >
                       <select
-                        id="leadTimeline"
+                        id="leadTimeline" aria-labelledby="leadTimelineLabel"
                         name="timeline"
                         data-custom-select
                       >
@@ -1725,6 +1711,12 @@
                       </select>
                     </div>
 
+                    <div class="contact-hp" aria-hidden="true">
+                      <label
+                        >Web sitesi
+                        <input type="text" name="website" tabindex="-1" autocomplete="off"
+                      /></label>
+                    </div>
                     <label class="contact-field contact-field-full">
                       <span data-i18n="contact.fieldMessage"
                         >Kısaca ne yapmak istiyorsunuz?</span
@@ -1740,9 +1732,14 @@
                     </label>
                   </div>
 
-                  <p class="contact-form-note" data-i18n="contact.note">
-                    Gönderim, varsayılan e-posta uygulamanızda hazır bir proje
-                    e-postası açar.
+                  <p class="contact-form-note">
+                    <span data-i18n="contact.note"
+                      >Talebiniz doğrudan bize ulaşır; bilgileriniz yalnızca bu
+                      talebe yanıt vermek için kullanılır.</span
+                    >
+                    <a href="/kvkk" data-i18n="contact.noteLink"
+                      >KVKK Aydınlatma Metni</a
+                    >
                   </p>
 
                   <div class="contact-primary-action">
@@ -1751,7 +1748,16 @@
                       type="submit"
                       data-i18n="contact.submit"
                     >
-                      Proje talebini hazırla
+                      Proje talebini gönder
+                    </button>
+                    <button
+                      id="contactFallback"
+                      class="button button-ghost"
+                      type="button"
+                      data-i18n="contact.fallback"
+                      hidden
+                    >
+                      E-posta ile gönder
                     </button>
                   </div>
 
@@ -1766,7 +1772,9 @@
                   <p
                     id="contactStatus"
                     class="contact-status"
+                    role="status"
                     aria-live="polite"
+                    tabindex="-1"
                   ></p>
                 </form>
               </div>
@@ -1780,8 +1788,12 @@
             <div class="footer-brand-block">
               <img
                 class="footer-wordmark"
-                src="./assets/ayvex-logo-alone.png"
+                src="./assets/logo-80.webp"
                 alt="AyveX Development"
+                width="80"
+                height="80"
+                loading="lazy"
+                decoding="async"
               />
               <p class="footer-tagline" data-i18n="footer.tagline">
                 Markalar ve girişimler için web, mobil ve SaaS projelerini
@@ -1827,7 +1839,7 @@
 
             <div class="footer-grid">
               <div class="footer-col">
-                <h4 data-i18n="footer.colNav">Keşfet</h4>
+                <h3 data-i18n="footer.colNav">Keşfet</h3>
                 <a href="#work" data-i18n="nav.projects">Projeler</a>
                 <a href="#services" data-i18n="nav.services">Hizmetler</a>
                 <a href="#why" data-i18n="nav.why">Neden Biz</a>
@@ -1835,7 +1847,7 @@
                 <a href="#faq" data-i18n="nav.faq">SSS</a>
               </div>
               <div class="footer-col">
-                <h4 data-i18n="footer.colWork">Seçili Projeler</h4>
+                <h3 data-i18n="footer.colWork">Seçili Projeler</h3>
                 <a
                   href="https://loguna.com.tr/"
                   target="_blank"
@@ -1856,7 +1868,7 @@
                 >
               </div>
               <div class="footer-col">
-                <h4 data-i18n="footer.colLegal">Yasal</h4>
+                <h3 data-i18n="footer.colLegal">Yasal</h3>
                 <a href="/privacy" data-i18n="footer.privacy"
                   >Gizlilik Politikası</a
                 >
@@ -1866,7 +1878,7 @@
                 >
               </div>
               <div class="footer-col">
-                <h4 data-i18n="footer.colContact">İletişim</h4>
+                <h3 data-i18n="footer.colContact">İletişim</h3>
                 <a href="mailto:ayvexdevelopment@gmail.com"
                   >ayvexdevelopment@gmail.com</a
                 >

@@ -150,11 +150,17 @@ const translations = {
     "contact.timeline2": "2-4 hafta içinde",
     "contact.timeline3": "1-2 ay içinde",
     "contact.timeline4": "Planlama aşamasındayım",
-    "contact.note": "Gönderim, varsayılan e-posta uygulamanızda hazır bir proje e-postası açar.",
-    "contact.submit": "Proje talebini hazırla",
+    "contact.note": "Talebiniz doğrudan bize ulaşır; bilgileriniz yalnızca bu talebe yanıt vermek için kullanılır.",
+    "contact.submit": "Proje talebini gönder",
     "contact.directLabel": "Doğrudan yazmak isterseniz",
     "contact.validationProjectType": "Lütfen proje tipini seçin.",
     "contact.statusOpening": "E-posta taslağı açılıyor. Açılmazsa doğrudan ayvexdevelopment@gmail.com adresine yazabilirsiniz.",
+    "contact.statusSending": "Gönderiliyor…",
+    "contact.statusSent": "Teşekkürler, talebiniz bize ulaştı. 24 saat içinde e-postayla dönüş yapacağız.",
+    "contact.statusFailed": "Talep şu an iletilemedi. Aşağıdaki düğmeyle e-posta olarak gönderebilirsiniz.",
+    "contact.statusRate": "Şu an çok fazla talep var. Lütfen biraz sonra tekrar deneyin ya da e-postayla yazın.",
+    "contact.fallback": "E-posta ile gönder",
+    "contact.noteLink": "KVKK Aydınlatma Metni",
     "footer.note": "Bağımsız geliştirme stüdyosu · Tüm hakları saklıdır.",
     "footer.tagline": "Markalar ve girişimler için web, mobil ve SaaS projelerini tasarlayıp geliştiren bağımsız stüdyo.",
     "footer.colNav": "Keşfet",
@@ -191,8 +197,8 @@ const translations = {
     "a11y.cookieBanner": "Çerez bilgilendirmesi",
     "a11y.stackPrimary": "Teknoloji altyapımız",
     "a11y.stackSecondary": "Üretim ve büyüme kabiliyetlerimiz",
-    "a11y.switchToEnglish": "Dili İngilizceye çevir",
-    "a11y.switchToTurkish": "Dili Türkçeye çevir",
+    "a11y.switchToEnglish": "EN – İngilizce",
+    "a11y.switchToTurkish": "TR – Türkçe",
     "a11y.languageSwitcher": "Dil seçimi",
   },
 
@@ -341,11 +347,17 @@ const translations = {
     "contact.timeline2": "Within 2-4 weeks",
     "contact.timeline3": "Within 1-2 months",
     "contact.timeline4": "Still planning",
-    "contact.note": "Submitting opens a prepared project email in your default mail app.",
-    "contact.submit": "Prepare project inquiry",
+    "contact.note": "Your inquiry reaches us directly; your details are only used to reply to it.",
+    "contact.submit": "Send project inquiry",
     "contact.directLabel": "If you prefer to write directly",
     "contact.validationProjectType": "Please choose a project type.",
     "contact.statusOpening": "Opening your draft. If nothing opens, you can write directly to ayvexdevelopment@gmail.com.",
+    "contact.statusSending": "Sending…",
+    "contact.statusSent": "Thank you, your inquiry reached us. We will reply by email within 24 hours.",
+    "contact.statusFailed": "We could not deliver your inquiry right now. Use the button below to send it by email.",
+    "contact.statusRate": "We are receiving many inquiries right now. Please try again shortly or email us.",
+    "contact.fallback": "Send by email",
+    "contact.noteLink": "Privacy notice (KVKK)",
     "footer.note": "Independent development studio · All rights reserved.",
     "footer.tagline": "Independent studio designing and building web, mobile and SaaS projects for brands and founders.",
     "footer.colNav": "Explore",
@@ -382,8 +394,8 @@ const translations = {
     "a11y.cookieBanner": "Cookie notice",
     "a11y.stackPrimary": "Our core technology stack",
     "a11y.stackSecondary": "Our delivery and growth capabilities",
-    "a11y.switchToEnglish": "Switch language to English",
-    "a11y.switchToTurkish": "Switch language to Turkish",
+    "a11y.switchToEnglish": "EN – English",
+    "a11y.switchToTurkish": "TR – Turkish",
     "a11y.languageSwitcher": "Language selector",
   }
 };
@@ -674,6 +686,7 @@ function syncCustomSelectInstance(instance) {
       instance.select.value = option.value;
       instance.select.dispatchEvent(new Event("change", { bubbles: true }));
       closeCustomSelect(instance);
+      instance.trigger.focus();
     });
 
     instance.menu.appendChild(optionButton);
@@ -696,6 +709,8 @@ function initCustomSelects() {
 
     field.classList.add("has-custom-select");
     select.classList.add("contact-native-select");
+    select.setAttribute("tabindex", "-1");
+    select.setAttribute("aria-hidden", "true");
 
     const root = document.createElement("div");
     root.className = "contact-select";
@@ -708,7 +723,10 @@ function initCustomSelects() {
 
     const value = document.createElement("span");
     value.className = "contact-select-value";
+    value.id = select.id + "Value";
     trigger.appendChild(value);
+    const labelId = select.getAttribute("aria-labelledby");
+    if (labelId) trigger.setAttribute("aria-labelledby", labelId + " " + value.id);
 
     const menu = document.createElement("div");
     menu.className = "contact-select-menu";
@@ -735,6 +753,38 @@ function initCustomSelects() {
       field.classList.add("is-open");
       trigger.setAttribute("aria-expanded", "true");
       document.body.classList.add("has-select-open");
+      if (event.detail === 0) focusSelectedOption();
+    });
+
+    // Menü görünürlük geçişiyle açılır; ilk karede odak alamaz, bu yüzden kısa bir gecikmeyle odaklanır.
+    const focusSelectedOption = () => {
+      window.setTimeout(() => {
+        (menu.querySelector(".is-selected") || menu.querySelector(".contact-select-option"))?.focus();
+      }, 60);
+    };
+
+    trigger.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+      event.preventDefault();
+      if (!root.classList.contains("is-open")) trigger.click();
+      else focusSelectedOption();
+    });
+
+    menu.addEventListener("keydown", (event) => {
+      const items = Array.from(menu.querySelectorAll(".contact-select-option"));
+      const index = items.indexOf(document.activeElement);
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        const next = event.key === "ArrowDown" ? Math.min(items.length - 1, index + 1) : Math.max(0, index - 1);
+        items[next]?.focus();
+      } else if (event.key === "Home" || event.key === "End") {
+        event.preventDefault();
+        items[event.key === "Home" ? 0 : items.length - 1]?.focus();
+      } else if (event.key === "Escape" || event.key === "Tab") {
+        if (event.key === "Escape") event.preventDefault();
+        closeCustomSelect(instance);
+        if (event.key === "Escape") trigger.focus();
+      }
     });
 
     select.addEventListener("change", () => {
@@ -1225,9 +1275,22 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
     setContactStatus("", false);
   });
 
-  leadForm.addEventListener("submit", (event) => {
+  const formStartedAt = Date.now();
+  const submitButton = leadForm.querySelector('button[type="submit"]');
+  const fallbackAction = document.getElementById("contactFallback");
+
+  const showFallback = (show) => {
+    if (fallbackAction) fallbackAction.hidden = !show;
+  };
+
+  fallbackAction?.addEventListener("click", () => {
+    window.location.href = createLeadDraft().mailto;
+  });
+
+  leadForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     setContactStatus("", false);
+    showFallback(false);
 
     if (!leadForm.reportValidity()) return;
 
@@ -1238,10 +1301,62 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
       return;
     }
 
-    const draft = createLeadDraft();
+    const dict = currentDict();
+    const formData = new FormData(leadForm);
+    const payload = {
+      name: (formData.get("name") || "").toString().trim(),
+      email: (formData.get("email") || "").toString().trim(),
+      company: (formData.get("company") || "").toString().trim(),
+      projectType: (formData.get("projectType") || "").toString(),
+      budget: (formData.get("budget") || "").toString(),
+      timeline: (formData.get("timeline") || "").toString(),
+      message: (formData.get("message") || "").toString().trim(),
+      website: (formData.get("website") || "").toString(),
+      lang: currentLang(),
+      source: window.location.origin + window.location.pathname,
+      elapsed: Date.now() - formStartedAt
+    };
 
-    setContactStatus(draft.dict["contact.statusOpening"], false);
+    leadForm.setAttribute("aria-busy", "true");
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.classList.add("is-loading");
+    }
+    setContactStatus(dict["contact.statusSending"], false);
 
-    window.location.href = draft.mailto;
+    let ok = false;
+    let rateLimited = false;
+    try {
+      const response = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        signal: AbortSignal.timeout ? AbortSignal.timeout(15000) : undefined
+      });
+      ok = response.ok;
+      rateLimited = response.status === 429;
+    } catch {
+      ok = false;
+    }
+
+    leadForm.removeAttribute("aria-busy");
+    if (submitButton) {
+      submitButton.disabled = false;
+      submitButton.classList.remove("is-loading");
+    }
+
+    if (ok) {
+      leadForm.reset();
+      leadForm.querySelectorAll("select[data-custom-select]").forEach((select) => {
+        select.dispatchEvent(new Event("change", { bubbles: true }));
+      });
+      leadForm.classList.add("is-sent");
+      setContactStatus(dict["contact.statusSent"], false);
+      contactStatus?.focus();
+      return;
+    }
+
+    setContactStatus(dict[rateLimited ? "contact.statusRate" : "contact.statusFailed"], true);
+    showFallback(true);
   });
 })();

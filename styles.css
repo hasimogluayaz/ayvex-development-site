@@ -3,6 +3,20 @@
    Ryne-level polish, performant, dark/violet theme
    ═══════════════════════════════════════════════════════════════════ */
 
+/* Yazı tipleri (değişken, sitede barındırılır; Türkçe karakterler latin-ext'te) */
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("./assets/fonts/manrope-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 800; font-display: swap;
+  src: url("./assets/fonts/manrope-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("./assets/fonts/space-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("./assets/fonts/space-grotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
 :root {
   --bg: #050308;
   --bg-2: #0a0613;
@@ -1709,7 +1723,7 @@ body.has-select-open .cookie-banner {
   gap: 24px;
 }
 
-.footer-col h4 {
+.footer-col h3 {
   font-family: var(--font-display);
   font-size: 13px;
   font-weight: 700;
@@ -3291,3 +3305,41 @@ body::after {
   mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.6 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
 }
+
+
+/* ═══ Kalite katmanı (2026-12): tipografi, odak, form durumları ═══ */
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.contact-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-primary-action { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.contact-primary-action [hidden] { display: none; }
+.button.is-loading { opacity: 0.7; cursor: progress; }
+.contact-status:focus { outline: none; }
+.contact-form.is-sent .contact-status:not(.is-error) { color: #6ee7b7; }
+.contact-form-note a { color: var(--violet-200); text-decoration: underline; text-underline-offset: 3px; }
+.contact-select-option:focus-visible { outline-offset: -2px; }
+
+/* Yatay kayma düzeltmesi: dekoratif ışımalar sayfayı genişletiyordu (alan odaklanınca sayfa yana kayıyordu).
+   clip, hidden'dan farklı olarak programatik kaydırmaya da izin vermez ve sticky başlığı bozmaz. */
+html, body { overflow-x: hidden; overflow-x: clip; }
+
+.footer-wordmark { width: auto; }
