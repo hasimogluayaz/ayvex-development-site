@@ -25,10 +25,26 @@ const translations = {
     "hero.text": "AyveX Development; markalar, girişimler ve uzman ekipler için web sitesi, mobil uygulama ve SaaS projelerini strateji, arayüz, yazılım ve yayına alma dahil uçtan uca geliştirir. Gerektiğinde bakım ve büyüme tarafını da tek ekipte yönetiriz.",
     "hero.primaryCta": "Projeni Başlatalım",
     "hero.secondaryCta": "Canlı İşleri Gör",
-    "hero.metric1Text": "Yayındaki proje",
-    "hero.metric2Text": "Canlı araç",
+    "hero.metric2Text": "Google Play uygulaması",
     "hero.metric3Text": "İlk dönüş hedefi",
-    "hero.liveStatus": "Şu an canlı · 5 yayındaki iş, 71 araç aktif",
+    "hero.liveStatus": "Şu an canlı · Nur Vakti, ZapFile, Loguna ve daha fazlası",
+    "hero.newsTag": "Yeni",
+    "contact.step3Text": "Keşif görüşmesinin ardından yazılı, sabit fiyatlı teklif.",
+    "contact.step3Title": "Kapsam ve teklif",
+    "contact.step2Text": "Sorularımızı ve ilk değerlendirmemizi iletiriz.",
+    "contact.step2Title": "24 saat içinde dönüş",
+    "contact.step1Text": "Form doğrudan bize gelir, hiçbir talep kaybolmaz.",
+    "contact.step1Title": "Talebiniz ulaşır",
+    "faq.asideCta": "Soru sor",
+    "faq.asideText": "Projenizi kısaca anlatın, kapsam ve süre hakkında net bir cevapla dönelim.",
+    "faq.asideTitle": "Sorunuz burada yok mu?",
+    "services.ops3": "Performans ve SEO ölçümü",
+    "services.ops2": "Düzenli yedek ve güvenlik güncellemesi",
+    "services.ops1": "Çalışma süresi ve hata takibi",
+    "stats.title": "Yayındaki ürünlerimizden rakamlar",
+    "hero.metric1Text": "Yayındaki ürün",
+    "hero.newsText": "Nur Vakti Google Play'de yayında",
+    "services.proofLabel": "Örnek:",
     "hero.panelTitle": "Teslim ve Operasyon",
     "hero.panel1Label": "Loguna",
     "hero.panel1Value": "Canlı",
@@ -38,7 +54,7 @@ const translations = {
     "hero.panel3Value": "Web + Mobil",
     "hero.panel4Label": "Operasyon",
     "hero.panel4Value": "Deploy + Bakım",
-    "trust.text": "Çalıştığımız teknolojiler:",
+    "trust.text": "Projelerimizde kullandığımız teknolojiler",
     "trust.live": "İşe göre teknoloji seçimi",
     "work.eyebrow": "Projeler",
     "work.title": "Müşteriler için tasarladık, geliştirdik, yayına aldık.",
@@ -168,10 +184,10 @@ const translations = {
     "footer.colContact": "İletişim",
     "footer.location": "İstanbul, Türkiye",
     "footer.hours": "Hafta içi · 09:00 – 17:00",
-    "stats.label1": "Yayındaki proje",
-    "stats.label2": "Canlı araç",
-    "stats.label3": "Yayınlanan içerik öğesi",
-    "stats.label4": "Ortalama ilk dönüş",
+    "stats.label1": "ücretsiz araç",
+    "stats.label2": "konu ve alt konu",
+    "stats.label3": "sûre, internetsiz",
+    "stats.label4": "dil desteği",
     "a11y.skipLink": "İçeriğe geç",
     "cookie.text": "Bu site yalnızca temel çalışma için tarayıcı depolaması ve dil tercihi çerezi kullanır. İzleme veya reklam çerezi kullanmıyoruz.",
     "cookie.accept": "Tamam",
@@ -222,10 +238,26 @@ const translations = {
     "hero.text": "AyveX Development helps brands, founders and specialist teams turn ideas into shipped websites, mobile apps and SaaS products. Strategy, interface design, software delivery, launch and post-launch care are handled in one technical team.",
     "hero.primaryCta": "Start Your Project",
     "hero.secondaryCta": "See Live Work",
-    "hero.metric1Text": "Live client launches",
-    "hero.metric2Text": "Live tools",
+    "hero.metric2Text": "Apps on Google Play",
     "hero.metric3Text": "First reply target",
-    "hero.liveStatus": "Live now · 5 launched projects, 71 tools active",
+    "hero.liveStatus": "Live now · Nur Vakti, ZapFile, Loguna and more",
+    "hero.newsTag": "New",
+    "contact.step3Text": "A written, fixed-price quote after the discovery call.",
+    "contact.step3Title": "Scope and quote",
+    "contact.step2Text": "We send our questions and a first assessment.",
+    "contact.step2Title": "Reply within 24 hours",
+    "contact.step1Text": "The form comes straight to us; no request gets lost.",
+    "contact.step1Title": "Your request arrives",
+    "faq.asideCta": "Ask a question",
+    "faq.asideText": "Tell us briefly about your project and we'll reply with a clear answer on scope and timing.",
+    "faq.asideTitle": "Question not listed?",
+    "services.ops3": "Performance and SEO measurement",
+    "services.ops2": "Regular backups and security updates",
+    "services.ops1": "Uptime and error tracking",
+    "stats.title": "Numbers from our live products",
+    "hero.metric1Text": "Live products",
+    "hero.newsText": "Nur Vakti is live on Google Play",
+    "services.proofLabel": "See:",
     "hero.panelTitle": "Delivery & Operations",
     "hero.panel1Label": "Loguna",
     "hero.panel1Value": "Online",
@@ -235,7 +267,7 @@ const translations = {
     "hero.panel3Value": "Web + Mobile",
     "hero.panel4Label": "Operations",
     "hero.panel4Value": "Deploy + Care",
-    "trust.text": "Technologies we work with:",
+    "trust.text": "Technology we use in our projects",
     "trust.live": "Stack choices matched to the job",
     "work.eyebrow": "Selected Work",
     "work.title": "Designed, built and launched for clients.",
@@ -365,10 +397,10 @@ const translations = {
     "footer.colContact": "Contact",
     "footer.location": "Istanbul, Turkey",
     "footer.hours": "Weekdays · 09:00 – 17:00",
-    "stats.label1": "Live launches",
-    "stats.label2": "Live tools",
-    "stats.label3": "Published content items",
-    "stats.label4": "Average first reply",
+    "stats.label1": "free tools",
+    "stats.label2": "topics & subtopics",
+    "stats.label3": "surahs, offline",
+    "stats.label4": "languages",
     "a11y.skipLink": "Skip to content",
     "cookie.text": "This site only uses essential browser storage and a language-preference cookie. No tracking or marketing cookies.",
     "cookie.accept": "Got it",
@@ -905,7 +937,14 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
   if (prefersReducedMotion) return;
   if (heroRotatorWords.length < 2) return;
   let idx = 0;
+  // Hero ekranda değilse ya da sekme gizliyse kelime değiştirme (boşuna stil/yerleşim hesabı yapılmasın)
+  let heroVisible = true;
+  const heroEl = document.getElementById("hero");
+  if (heroEl && "IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => { heroVisible = entries[0].isIntersecting; }).observe(heroEl);
+  }
   setInterval(() => {
+    if (!heroVisible || document.hidden) return;
     const current = heroRotatorWords[idx];
     idx = (idx + 1) % heroRotatorWords.length;
     const next = heroRotatorWords[idx];
@@ -1359,4 +1398,49 @@ sectionMap.forEach((_, section) => spyOb.observe(section));
     setContactStatus(dict[rateLimited ? "contact.statusRate" : "contact.statusFailed"], true);
     showFallback(true);
   });
+})();
+
+/* ─── Proje filtresi ve hizmet kartlarından projeye geçiş ─── */
+(() => {
+  const grid = document.querySelector(".work-grid");
+  const buttons = Array.from(document.querySelectorAll(".work-filter-btn"));
+  if (!grid || !buttons.length) return;
+  const cards = Array.from(grid.querySelectorAll(".work-card[data-cat]"));
+
+  const apply = (filter) => {
+    buttons.forEach((b) => {
+      const on = b.dataset.filter === filter;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    cards.forEach((card) => {
+      const show = filter === "all" || card.dataset.cat === filter;
+      card.hidden = !show;
+      if (show) card.classList.add("is-visible");
+    });
+  };
+  buttons.forEach((b) => b.addEventListener("click", () => apply(b.dataset.filter)));
+
+  // "Örnek:" bağlantısı ya da hero duyurusu bir kartı gösteriyorsa: filtre onu gizlemesin, kart kısa süre parlasın
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const card = cards.find((c) => "#" + c.id === link.getAttribute("href"));
+    if (!card) return;
+    if (card.hidden) apply("all");
+    card.classList.remove("is-spotlit");
+    void card.offsetWidth;
+    card.classList.add("is-spotlit");
+    setTimeout(() => card.classList.remove("is-spotlit"), 1800);
+  });
+})();
+
+/* ─── Görünmeyen bölümlerde sürekli animasyonları duraklat ─── */
+(() => {
+  if (!("IntersectionObserver" in window)) return;
+  const zones = document.querySelectorAll(".hero, .trust, .work-section, .site-header");
+  const ob = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle("anim-paused", !e.isIntersecting));
+  }, { rootMargin: "100px 0px" });
+  zones.forEach((z) => ob.observe(z));
 })();

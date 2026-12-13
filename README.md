@@ -34,3 +34,12 @@ Kurulum (bir kez, yayından önce):
 ## Yayın
 Yayın, Ayaz'ın açık onayıyla yapılır: `master`'a push (Vercel otomatik yayınlar). Önce önizleme istenirse
 `vercel` (production'a değil, önizleme adresine yayınlar).
+
+## Proje detay sayfaları (`/projeler/<ad>`)
+- İçerik tek dosyada: `tools/projeler-veri.mjs` (metinler TR/EN, rakamlar, özellikler, teknolojiler, galeri).
+- Sayfaları üret: `node tools/projeler-olustur.mjs` → `projeler/*.html` yazılır ve `sitemap.xml` güncellenir.
+  Üretilen HTML'i elle düzenleme; veriyi değiştirip yeniden üret.
+- Görseller: `assets/projeler/<ad>-masaustu-N.webp`, `-mobil-1.webp`, `-ekran-N.webp` (Play ekranları).
+- Stil ve davranış: `proje.css`, `proje.js` (dil tercihi ana sayfayla ortak, görsel büyütme).
+- Kural: yalnız doğrulanabilir bilgi (canlı site, Play Store, proje deposu). Uydurma rakam ya da müşteri sözü yok.
+- Yeni proje eklemek: veriye bir kayıt ekle, görselleri koy, üret; ana sayfadaki kartı da `/projeler/<ad>`'a bağla.

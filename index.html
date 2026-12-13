@@ -361,6 +361,11 @@
         <!-- ─── HERO ─── -->
         <section class="hero" id="hero">
           <div class="hero-copy reveal">
+            <a class="hero-news" href="#nur-vakti">
+              <span class="hero-news-tag" data-i18n="hero.newsTag">Yeni</span>
+              <span data-i18n="hero.newsText">Nur Vakti Google Play'de yayında</span>
+              <span class="hero-news-arrow" aria-hidden="true">→</span>
+            </a>
             <p class="eyebrow" data-i18n="hero.eyebrow">
               Web · Mobil · SaaS Geliştirme Stüdyosu
             </p>
@@ -410,17 +415,17 @@
             <div class="live-status">
               <span class="live-pulse" aria-hidden="true"></span>
               <span class="live-text" data-i18n="hero.liveStatus"
-                >Şu an canlı · 5 yayındaki iş, 71 araç aktif</span
+                >Şu an canlı · Nur Vakti, ZapFile, Loguna ve daha fazlası</span
               >
             </div>
             <ul class="hero-metrics" role="list">
               <li>
-                <strong data-count-to="5" data-suffix="">5</strong>
-                <span data-i18n="hero.metric1Text">Yayındaki müşteri işi</span>
+                <strong data-count-to="6" data-suffix="">6</strong>
+                <span data-i18n="hero.metric1Text">Yayındaki ürün</span>
               </li>
               <li>
-                <strong data-count-to="71" data-suffix="+">71+</strong>
-                <span data-i18n="hero.metric2Text">Canlı araç</span>
+                <strong data-count-to="3" data-suffix="">3</strong>
+                <span data-i18n="hero.metric2Text">Google Play uygulaması</span>
               </li>
               <li>
                 <strong data-count-to="24" data-suffix="h">24h</strong>
@@ -467,7 +472,7 @@
         <!-- ─── TECH STACK RIBBON ─── -->
         <section class="trust reveal">
           <div class="trust-head">
-            <p data-i18n="trust.text">Çalıştığımız teknolojiler:</p>
+            <p data-i18n="trust.text">Projelerimizde kullandığımız teknolojiler</p>
             <span class="trust-live"
               ><span class="trust-live-dot"></span
               ><span data-i18n="trust.live"
@@ -571,9 +576,72 @@
             </p>
           </div>
 
+          <div class="work-filter reveal" role="group" aria-label="Proje filtresi · Project filter">
+            <button type="button" class="work-filter-btn is-active" data-filter="all" aria-pressed="true">
+              <span class="project-tr">Tümü</span><span class="project-en">All</span><span class="work-filter-count">6</span>
+            </button>
+            <button type="button" class="work-filter-btn" data-filter="web" aria-pressed="false">
+              <span class="project-tr">Web ve SaaS</span><span class="project-en">Web &amp; SaaS</span><span class="work-filter-count">3</span>
+            </button>
+            <button type="button" class="work-filter-btn" data-filter="mobile" aria-pressed="false">
+              <span class="project-tr">Mobil ve oyun</span><span class="project-en">Mobile &amp; games</span><span class="work-filter-count">3</span>
+            </button>
+          </div>
+
           <div class="work-grid">
-            <!-- 01 · ZAPFILE -->
-            <article class="work-card reveal" data-delay="1">
+            <!-- 01 · NUR VAKTİ (öne çıkan) -->
+            <article class="work-card work-featured reveal" id="nur-vakti" data-cat="mobile">
+              <div class="featured-copy">
+                <p class="featured-badge">
+                  <span class="featured-dot" aria-hidden="true"></span>
+                  <span class="project-tr">Yeni · Google Play'de yayında</span>
+                  <span class="project-en">New · Live on Google Play</span>
+                </p>
+                <div class="featured-title">
+                  <img class="featured-icon" src="./assets/icon-nur-vakti.webp" alt="" width="48" height="48" loading="lazy" decoding="async" />
+                  <div>
+                    <h3><a class="work-card-link" href="/projeler/nur-vakti">Nur Vakti</a></h3>
+                    <p class="work-type project-tr">MOBİL UYGULAMA · ANDROID · WEAR OS</p>
+                    <p class="work-type project-en">MOBILE APP · ANDROID · WEAR OS</p>
+                  </div>
+                </div>
+                <p class="project-block project-tr">
+                  Namaz vakitleri, ezan bildirimi, kıble, Kur'an-ı Kerîm ve
+                  günlük ibadet araçlarını tek uygulamada topluyor. Reklam,
+                  abonelik ve veri toplama yok. Arayüzden Play Store yayınına
+                  kadar uçtan uca geliştirdik.
+                </p>
+                <p class="project-block project-en">
+                  Prayer times, adhan notifications, qibla, the Holy Qur'an and
+                  daily worship tools in one app, with no ads, no subscription
+                  and no data collection. We built it end to end, from interface
+                  to Play Store release.
+                </p>
+                <ul class="featured-points">
+                  <li><span class="project-tr">Diyanet ile birebir vakitler</span><span class="project-en">Diyanet-accurate prayer times</span></li>
+                  <li><span class="project-tr">İnternetsiz çalışır</span><span class="project-en">Works fully offline</span></li>
+                  <li><span class="project-tr">114 sûre, meâliyle</span><span class="project-en">All 114 surahs with translation</span></li>
+                  <li><span class="project-tr">Widget ve akıllı saat</span><span class="project-en">Widgets and smartwatch</span></li>
+                  <li><span>Türkçe · English · العربية</span></li>
+                  <li><span class="project-tr">Reklamsız, veri toplamaz</span><span class="project-en">No ads, no tracking</span></li>
+                </ul>
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/nur-vakti"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a class="work-link work-link-strong" href="https://play.google.com/store/apps/details?id=com.nurvakti.nur_vakti" target="_blank" rel="noreferrer">
+                    <span class="project-tr">Google Play'de incele ↗</span><span class="project-en">View on Google Play ↗</span>
+                  </a>
+                </div>
+              </div>
+              <div class="featured-art" aria-hidden="false">
+                <div class="phone phone-1"><img src="./assets/phone-nur-vakti-2.webp" alt="Nur Vakti ezan bildirimi ayarları" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-2"><img src="./assets/phone-nur-vakti-1.webp" alt="Nur Vakti ana ekranı: sıradaki vakte geri sayım" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-3"><img src="./assets/phone-nur-vakti-3.webp" alt="Nur Vakti kıble pusulası" loading="lazy" decoding="async" width="460" height="817" /></div>
+                <div class="phone phone-4"><img src="./assets/phone-nur-vakti-4.webp" alt="Nur Vakti akıllı saat uygulaması" loading="lazy" decoding="async" width="460" height="817" /></div>
+              </div>
+            </article>
+
+<!-- 02 · ZAPFILE -->
+            <article class="work-card reveal" id="work-zapfile" data-cat="web" data-delay="1">
               <div class="work-art gradient-b">
                 <div class="browser-window has-shot">
                   <div class="browser-chrome">
@@ -606,7 +674,7 @@
                   SAAS PLATFORM · CLIENT PROJECT
                 </p>
 
-                <h3>ZapFile</h3>
+                <h3><a class="work-card-link" href="/projeler/zapfile">ZapFile</a></h3>
 
                 <p class="project-block project-tr">
                   Tarayıcı içinde çalışan çok araçlı dosya ve üretkenlik
@@ -621,6 +689,7 @@
                 </p>
 
                 <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/zapfile"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
                   <a
                     class="work-link"
                     href="https://www.zapfile.xyz/"
@@ -632,8 +701,8 @@
               </div>
             </article>
 
-            <!-- 02 · HAŞİMOĞLU -->
-            <article class="work-card reveal" data-delay="2">
+<!-- 03 · HAŞİMOĞLU -->
+            <article class="work-card reveal" id="work-hasimoglu" data-cat="web" data-delay="2">
               <div class="work-art gradient-a">
                 <div class="browser-window has-shot">
                   <div class="browser-chrome">
@@ -666,7 +735,7 @@
                   CORPORATE WEBSITE · CLIENT PROJECT
                 </p>
 
-                <h3>Haşimoğlu Yapı ve Mantolama</h3>
+                <h3><a class="work-card-link" href="/projeler/hasimoglu">Haşimoğlu Yapı ve Mantolama</a></h3>
 
                 <p class="project-block project-tr">
                   Haşimoğlu Yapı ve Mantolama için modern, mobil öncelikli ve
@@ -679,6 +748,7 @@
                 </p>
 
                 <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/hasimoglu"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
                   <a
                     class="work-link"
                     href="https://hasimogluyapimantolama.com/"
@@ -690,123 +760,8 @@
               </div>
             </article>
 
-            <!-- 03 · FRUIT MERGE -->
-            <article class="work-card reveal" data-delay="3">
-              <div class="work-art gradient-a">
-                <div class="browser-window has-shot">
-                  <div class="browser-chrome">
-                    <div class="chrome-dots">
-                      <span></span><span></span><span></span>
-                    </div>
-                    <div class="chrome-url">Fruit Merge · Mobile Game</div>
-                  </div>
-                  <div class="browser-shot">
-                    <img
-                      src="./assets/mockup-fruit-merge.webp"
-                      srcset="./assets/mockup-fruit-merge-640.webp 640w, ./assets/mockup-fruit-merge.webp 1200w"
-                      sizes="(max-width: 860px) 92vw, 600px"
-                      alt="Fruit Merge Meyve Birleştir mobil oyunu"
-                      loading="eager"
-                      decoding="async"
-                      width="1200"
-                      height="1200"
-                      onerror="this.classList.add('shot-missing')"
-                    />
-                  </div>
-                </div>
-              </div>
-
-              <div class="work-copy">
-                <p class="work-type project-tr">
-                  MOBİL OYUN · AYVEX DEVELOPMENT
-                </p>
-                <p class="work-type project-en">
-                  MOBILE GAME · AYVEX DEVELOPMENT
-                </p>
-
-                <h3>Fruit Merge – Meyve Birleştir</h3>
-
-                <p class="project-block project-tr">
-                  Meyveleri birleştirerek ilerlediğiniz, sade ve renkli bir
-                  mobil oyun. Koleksiyon, tema ve skor sistemiyle uzun süreli
-                  oynanış için tasarlandı.
-                </p>
-                <p class="project-block project-en">
-                  A simple and colorful mobile game built around fruit merging,
-                  collection, themes and score-based progression.
-                </p>
-
-                <div class="work-links">
-                  <a
-                    class="work-link"
-                    href="https://play.google.com/store/apps/details?id=com.loguna.app"
-                    target="_blank"
-                    rel="noreferrer"
-                    >↗ Play Store</a
-                  >
-                </div>
-              </div>
-            </article>
-
-            <!-- 04 · PULSE -->
-            <article class="work-card reveal" data-delay="4">
-              <div class="work-art gradient-c">
-                <div class="browser-window has-shot">
-                  <div class="browser-chrome">
-                    <div class="chrome-dots">
-                      <span></span><span></span><span></span>
-                    </div>
-                    <div class="chrome-url">PULSE · Reflect Game</div>
-                  </div>
-                  <div class="browser-shot">
-                    <img
-                      src="./assets/mockup-pulse.webp"
-                      alt="PULSE Refleks Oyunu"
-                      loading="lazy"
-                      decoding="async"
-                      width="512"
-                      height="512"
-                      onerror="this.classList.add('shot-missing')"
-                    />
-                  </div>
-                </div>
-              </div>
-
-              <div class="work-copy">
-                <p class="work-type project-tr">
-                  MOBİL OYUN · AYVEX DEVELOPMENT
-                </p>
-                <p class="work-type project-en">
-                  MOBILE GAME · AYVEX DEVELOPMENT
-                </p>
-
-                <h3>PULSE: Refleks Oyunu</h3>
-
-                <p class="project-block project-tr">
-                  Hızlı tepki, zamanlama ve skor odaklı bir refleks oyunu.
-                  Modern arayüz, akıcı oyun döngüsü ve yüksek tekrar
-                  oynanabilirlik için tasarlandı.
-                </p>
-                <p class="project-block project-en">
-                  A reflex game built around fast reactions, timing and score
-                  chasing, with a modern interface and a tightly designed
-                  gameplay loop.
-                </p>
-
-                <div class="work-links">
-                  <a
-                    class="work-link"
-                    href="https://play.google.com/store/apps/details?id=com.ayvex.pulse"
-                    target="_blank"
-                    rel="noreferrer"
-                    >↗ Play Store</a
-                  >
-                </div>
-              </div>
-            </article>
-
-            <!-- 05 · LOGUNA -->
-            <article class="work-card reveal" data-delay="5">
+<!-- 04 · LOGUNA -->
+            <article class="work-card reveal" id="work-loguna" data-cat="web" data-delay="3">
               <div class="work-art gradient-b">
                 <div class="browser-window has-shot">
                   <div class="browser-chrome">
@@ -839,7 +794,7 @@
                   EDUCATION / ANALYTICS PLATFORM · CLIENT PROJECT
                 </p>
 
-                <h3>Loguna</h3>
+                <h3><a class="work-card-link" href="/projeler/loguna">Loguna</a></h3>
 
                 <p class="project-block project-tr">
                   YKS ve LGS'ye hazırlanan öğrenciler için geliştirilen analiz
@@ -853,6 +808,7 @@
                 </p>
 
                 <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/loguna"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
                   <a
                     class="work-link"
                     href="https://loguna.com.tr/"
@@ -864,50 +820,91 @@
               </div>
             </article>
 
-            <!-- 06 · NUR VAKTİ -->
-            <article class="work-card reveal" data-delay="6">
-              <div class="work-art gradient-c">
-                <div class="browser-window has-shot">
-                  <div class="browser-chrome">
-                    <div class="chrome-dots">
-                      <span></span><span></span><span></span>
-                    </div>
-                    <div class="chrome-url">Nur Vakti</div>
-                  </div>
-                  <div class="browser-shot">
-                    <img
-                      src="./assets/mockup-nur-vakti.webp"
-                      srcset="./assets/mockup-nur-vakti-640.webp 640w, ./assets/mockup-nur-vakti.webp 1024w"
-                      sizes="(max-width: 860px) 92vw, 600px"
-                      alt="Nur Vakti uygulaması"
-                      loading="lazy"
-                      decoding="async"
-                      width="1024"
-                      height="1024"
-                      onerror="this.classList.add('shot-missing')"
-                    />
-                  </div>
+<!-- 05 · FRUIT MERGE -->
+            <article class="work-card is-wide reveal" id="work-fruit-merge" data-cat="mobile" data-delay="1">
+              <div class="work-art art-phones art-fruit-merge" aria-hidden="false">
+                <div class="phone phone-front">
+                  <img src="./assets/phone-fruit-merge-1.webp" alt="Fruit Merge oyun ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+                <div class="phone phone-back">
+                  <img src="./assets/phone-fruit-merge-2.webp" alt="Fruit Merge koleksiyon ekranı" loading="lazy" decoding="async" width="360" height="640" />
                 </div>
               </div>
 
               <div class="work-copy">
-                <p class="work-type project-tr">MOBİL UYGULAMA · YAKINDA</p>
-                <p class="work-type project-en">MOBILE APP · COMING SOON</p>
+                <p class="work-type project-tr">
+                  MOBİL OYUN · AYVEX DEVELOPMENT
+                </p>
+                <p class="work-type project-en">
+                  MOBILE GAME · AYVEX DEVELOPMENT
+                </p>
 
-                <h3>Nur Vakti</h3>
+                <h3><a class="work-card-link" href="/projeler/fruit-merge">Fruit Merge – Meyve Birleştir</a></h3>
 
                 <p class="project-block project-tr">
-                  Günlük ibadet deneyimini sade ve modern bir arayüzle
-                  buluşturan mobil uygulama. Yakında yayında.
+                  Meyveleri birleştirerek ilerlediğiniz, sade ve renkli bir
+                  mobil oyun. Koleksiyon, tema ve skor sistemiyle uzun süreli
+                  oynanış için tasarlandı.
                 </p>
                 <p class="project-block project-en">
-                  A modern mobile app designed to make the daily prayer-time
-                  experience simpler and more focused. Launching soon.
+                  A simple and colorful mobile game built around fruit merging,
+                  collection, themes and score-based progression.
                 </p>
 
                 <div class="work-links">
-                  <span class="work-link project-tr">Yakında ↗</span>
-                  <span class="work-link project-en">Coming Soon ↗</span>
+                  <a class="work-link work-link-detail" href="/projeler/fruit-merge"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://play.google.com/store/apps/details?id=com.loguna.app"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ Play Store</a
+                  >
+                </div>
+              </div>
+            </article>
+
+<!-- 06 · PULSE -->
+            <article class="work-card is-wide reveal" id="work-pulse" data-cat="mobile" data-delay="2">
+              <div class="work-art art-phones art-pulse" aria-hidden="false">
+                <div class="phone phone-front">
+                  <img src="./assets/phone-pulse-1.webp" alt="PULSE ana menü ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+                <div class="phone phone-back">
+                  <img src="./assets/phone-pulse-2.webp" alt="PULSE oyun ekranı" loading="lazy" decoding="async" width="360" height="640" />
+                </div>
+              </div>
+
+              <div class="work-copy">
+                <p class="work-type project-tr">
+                  MOBİL OYUN · AYVEX DEVELOPMENT
+                </p>
+                <p class="work-type project-en">
+                  MOBILE GAME · AYVEX DEVELOPMENT
+                </p>
+
+                <h3><a class="work-card-link" href="/projeler/pulse">PULSE: Refleks Oyunu</a></h3>
+
+                <p class="project-block project-tr">
+                  Hızlı tepki, zamanlama ve skor odaklı bir refleks oyunu.
+                  Modern arayüz, akıcı oyun döngüsü ve yüksek tekrar
+                  oynanabilirlik için tasarlandı.
+                </p>
+                <p class="project-block project-en">
+                  A reflex game built around fast reactions, timing and score
+                  chasing, with a modern interface and a tightly designed
+                  gameplay loop.
+                </p>
+
+                <div class="work-links">
+                  <a class="work-link work-link-detail" href="/projeler/pulse"><span class="project-tr">Proje detayı</span><span class="project-en">Case study</span> →</a>
+                  <a
+                    class="work-link"
+                    href="https://play.google.com/store/apps/details?id=com.ayvex.pulse"
+                    target="_blank"
+                    rel="noreferrer"
+                    >↗ Play Store</a
+                  >
                 </div>
               </div>
             </article>
@@ -952,11 +949,15 @@
                 Güven veren, hızlı açılan, SEO uyumlu ve yönetilebilir web
                 siteleri. Sadece güzel değil, ölçülebilir.
               </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#work-hasimoglu">Haşimoğlu Yapı</a> · <a href="#work-loguna">Loguna</a></p>
               <div class="bento-tags">
                 <span>Next.js</span><span>React</span><span>SEO</span
                 ><span>Vercel</span>
               </div>
-              <span class="service-arrow" aria-hidden="true">→</span>
+              <div class="bento-visual bento-shots" aria-hidden="true">
+                <img src="./assets/projeler/hasimoglu-masaustu-1-640.webp" alt="" width="640" height="338" loading="lazy" decoding="async" />
+                <img src="./assets/projeler/loguna-masaustu-1-640.webp" alt="" width="640" height="400" loading="lazy" decoding="async" />
+              </div>
             </article>
 
             <article class="bento-card reveal" data-delay="2">
@@ -971,8 +972,8 @@
                   stroke-linejoin="round"
                   aria-hidden="true"
                 >
-                  <rect x="5" y="2.5" width="14" height="19" rx="2.5" />
-                  <path d="M9 6h6M9 10h6M9 14h4" />
+                  <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" />
+                  <path d="M10.5 18.5h3" />
                 </svg>
               </div>
               <h3 data-i18n="services.card2Title">Mobil ve Web Uygulamaları</h3>
@@ -980,10 +981,10 @@
                 Kullanıcı hesabı, panel, bildirim, abonelik ve içerik akışlarını
                 aynı ürün deneyiminde kurgularız.
               </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#nur-vakti">Nur Vakti</a> · <a href="#work-fruit-merge">Fruit Merge</a> · <a href="#work-pulse">PULSE</a></p>
               <div class="bento-tags">
                 <span>Flutter</span><span>React Native</span>
               </div>
-              <span class="service-arrow" aria-hidden="true">→</span>
             </article>
 
             <article class="bento-card reveal" data-delay="3">
@@ -1006,10 +1007,10 @@
                 Dashboard, otomasyon, raporlama ve dosya işleme araçlarını
                 ölçeklenebilir mimariyle geliştiririz.
               </p>
+              <p class="bento-proof"><span data-i18n="services.proofLabel">Örnek:</span> <a href="#work-zapfile">ZapFile</a></p>
               <div class="bento-tags">
                 <span>Node.js</span><span>Supabase</span>
               </div>
-              <span class="service-arrow" aria-hidden="true">→</span>
             </article>
 
             <article class="bento-card bento-wide reveal" data-delay="4">
@@ -1038,7 +1039,11 @@
                 <span>CI/CD</span><span>Cloudflare</span><span>Analytics</span
                 ><span>Monitoring</span><span>Growth</span>
               </div>
-              <span class="service-arrow" aria-hidden="true">→</span>
+              <ul class="bento-visual bento-status" aria-label="Bakımda neler var">
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops1">Çalışma süresi ve hata takibi</span></li>
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops2">Düzenli yedek ve güvenlik güncellemesi</span></li>
+                <li><span class="ok" aria-hidden="true"></span><span data-i18n="services.ops3">Performans ve SEO ölçümü</span></li>
+              </ul>
             </article>
           </div>
         </section>
@@ -1398,6 +1403,12 @@
             </h2>
           </div>
 
+          <div class="faq-layout">
+          <aside class="faq-aside reveal">
+            <p class="faq-aside-title" data-i18n="faq.asideTitle">Sorunuz burada yok mu?</p>
+            <p data-i18n="faq.asideText">Projenizi kısaca anlatın, kapsam ve süre hakkında net bir cevapla dönelim.</p>
+            <a class="button button-primary" href="#contact" data-i18n="faq.asideCta">Soru sor</a>
+          </aside>
           <div class="faq-list">
             <details class="faq-item reveal" data-delay="1">
               <summary>
@@ -1465,30 +1476,36 @@
               </p>
             </details>
           </div>
+          </div>
         </section>
 
-        <!-- ─── STATS / GÜVEN ─── -->
-        <section class="section stats-section reveal">
+        <!-- ─── STATS: ürünlerden doğrulanabilir rakamlar ─── -->
+        <section class="section stats-section reveal" aria-labelledby="statsTitle">
+          <h2 class="stats-title" id="statsTitle" data-i18n="stats.title">Yayındaki ürünlerimizden rakamlar</h2>
           <div class="stats-panel">
-            <div class="stat-item">
-              <strong data-count-to="5" data-suffix="">0</strong>
-              <span data-i18n="stats.label1">Yayındaki proje</span>
-            </div>
+            <a class="stat-item" href="/projeler/zapfile">
+              <strong data-count-to="67" data-suffix="">67</strong>
+              <span data-i18n="stats.label1">ücretsiz araç</span>
+              <small>ZapFile</small>
+            </a>
             <div class="stat-divider" aria-hidden="true"></div>
-            <div class="stat-item">
-              <strong data-count-to="71" data-suffix="+">0</strong>
-              <span data-i18n="stats.label2">Canlı araç</span>
-            </div>
+            <a class="stat-item" href="/projeler/loguna">
+              <strong data-count-to="1500" data-suffix="+">1500+</strong>
+              <span data-i18n="stats.label2">konu ve alt konu</span>
+              <small>Loguna</small>
+            </a>
             <div class="stat-divider" aria-hidden="true"></div>
-            <div class="stat-item">
-              <strong data-count-to="1500" data-suffix="+">0</strong>
-              <span data-i18n="stats.label3">Eğitim içeriği</span>
-            </div>
+            <a class="stat-item" href="/projeler/nur-vakti">
+              <strong data-count-to="114" data-suffix="">114</strong>
+              <span data-i18n="stats.label3">sûre, internetsiz</span>
+              <small>Nur Vakti</small>
+            </a>
             <div class="stat-divider" aria-hidden="true"></div>
-            <div class="stat-item">
-              <strong data-count-to="24" data-suffix="h">0</strong>
-              <span data-i18n="stats.label4">Ortalama ilk dönüş</span>
-            </div>
+            <a class="stat-item" href="/projeler/fruit-merge">
+              <strong data-count-to="28" data-suffix="">28</strong>
+              <span data-i18n="stats.label4">dil desteği</span>
+              <small>Fruit Merge</small>
+            </a>
           </div>
         </section>
 
@@ -1545,6 +1562,11 @@
                   >
                 </div>
               </div>
+              <ol class="contact-steps" aria-label="Sonraki adımlar">
+                <li><strong data-i18n="contact.step1Title">Talebiniz ulaşır</strong><span data-i18n="contact.step1Text">Form doğrudan bize gelir, hiçbir talep kaybolmaz.</span></li>
+                <li><strong data-i18n="contact.step2Title">24 saat içinde dönüş</strong><span data-i18n="contact.step2Text">Sorularımızı ve ilk değerlendirmemizi iletiriz.</span></li>
+                <li><strong data-i18n="contact.step3Title">Kapsam ve teklif</strong><span data-i18n="contact.step3Text">Keşif görüşmesinin ardından yazılı, sabit fiyatlı teklif.</span></li>
+              </ol>
             </div>
 
             <div class="contact-actions">
@@ -1848,24 +1870,12 @@
               </div>
               <div class="footer-col">
                 <h3 data-i18n="footer.colWork">Seçili Projeler</h3>
-                <a
-                  href="https://loguna.com.tr/"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Loguna ↗</a
-                >
-                <a
-                  href="https://www.zapfile.xyz/"
-                  target="_blank"
-                  rel="noreferrer"
-                  >ZapFile ↗</a
-                >
-                <a
-                  href="https://hasimogluyapimantolama.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Haşimoğlu Yapı ↗</a
-                >
+                <a href="/projeler/nur-vakti">Nur Vakti</a>
+                <a href="/projeler/zapfile">ZapFile</a>
+                <a href="/projeler/loguna">Loguna</a>
+                <a href="/projeler/hasimoglu">Haşimoğlu Yapı</a>
+                <a href="/projeler/fruit-merge">Fruit Merge</a>
+                <a href="/projeler/pulse">PULSE</a>
               </div>
               <div class="footer-col">
                 <h3 data-i18n="footer.colLegal">Yasal</h3>

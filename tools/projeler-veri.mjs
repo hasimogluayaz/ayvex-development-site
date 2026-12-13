@@ -1,0 +1,243 @@
+// Proje detay sayfalarının içeriği. Sayfaları üretmek için: node tools/projeler-olustur.mjs
+// Kural: buraya yalnız doğrulanabilir bilgi yazılır (canlı site, Play Store sayfası, proje deposu).
+// Uydurma rakam, müşteri sözü ya da sonuç metriği eklenmez.
+
+export const PROJECTS = [
+  {
+    slug: "nur-vakti",
+    name: "Nur Vakti",
+    accent: "#10b981",
+    bg: "linear-gradient(160deg, #0f3d30 0%, #0b2a22 55%, #081a16 100%)",
+    icon: "/assets/icon-nur-vakti.webp",
+    kind: { tr: "Mobil uygulama", en: "Mobile app" },
+    owner: { tr: "Yeni yayında", en: "Just launched" },
+    platform: { tr: "Android · Wear OS · Android Auto", en: "Android · Wear OS · Android Auto" },
+    link: { href: "https://play.google.com/store/apps/details?id=com.nurvakti.nur_vakti", label: { tr: "Google Play'de incele", en: "View on Google Play" } },
+    summary: {
+      tr: "Namaz vakitleri, ezan bildirimi, kıble, Kur'an-ı Kerîm ve günlük ibadet araçlarını tek uygulamada toplayan; reklamsız, aboneliksiz ve veri toplamayan mobil uygulama.",
+      en: "Prayer times, adhan notifications, qibla, the Holy Qur'an and daily worship tools in one app, with no ads, no subscription and no data collection.",
+    },
+    overview: {
+      tr: [
+        "Nur Vakti'yi, günlük ibadet için gereken her şeyi tek bir sade uygulamada toplamak için tasarladık. Vakitler Diyanet dahil 12 hesaplama yöntemiyle hesaplanıyor; bildirimler 30 gün önceden kurulduğu için internet ve uçak modunda da çalışıyor.",
+        "Uygulama Türkçe, İngilizce ve Arapça çalışıyor; Arapça arayüz sağdan sola akıyor. Konum yalnızca cihazda hesaplama için kullanılıyor, hesap açmak gerekmiyor ve hiçbir kişisel veri sunucuya gitmiyor.",
+      ],
+      en: [
+        "We designed Nur Vakti to bring everything needed for daily worship into one calm app. Prayer times use 12 calculation methods including Diyanet, and notifications are scheduled 30 days ahead, so they work offline and in airplane mode.",
+        "The app runs in Turkish, English and Arabic, with a right-to-left Arabic interface. Location is used only on the device, no account is needed and no personal data ever reaches a server.",
+      ],
+    },
+    facts: [
+      { value: "12", label: { tr: "vakit hesaplama yöntemi", en: "calculation methods" } },
+      { value: "114", label: { tr: "sûre, meâliyle", en: "surahs with translation" } },
+      { value: "3", label: { tr: "dil (Arapça sağdan sola)", en: "languages (RTL Arabic)" } },
+      { value: "0", label: { tr: "reklam ve izleyici", en: "ads and trackers" } },
+    ],
+    features: [
+      { tr: "Sıradaki vakte geri sayım ve günün tüm vakitleri", en: "Countdown to the next prayer and the full day at a glance" },
+      { tr: "Vakit başına ayarlanabilir ezan bildirimi", en: "Per-prayer adhan notifications and sounds" },
+      { tr: "Pusula ile kıble yönü ve Kâbe'ye uzaklık", en: "Compass qibla direction and distance to the Kaaba" },
+      { tr: "114 sûre, internetsiz okuma ve ezber modu", en: "All 114 surahs, offline reading and memorisation mode" },
+      { tr: "Ana ekran widget'ı ve akıllı saat uygulaması", en: "Home-screen widget and smartwatch app" },
+      { tr: "Zikirmatik, kaza takibi, zekât hesaplama", en: "Dhikr counter, missed-prayer tracker, zakat calculator" },
+    ],
+    stack: ["Android", "Wear OS", "Android Auto", "Offline-first"],
+    gallery: { type: "phone", count: 8, alt: { tr: "Nur Vakti ekran görüntüsü", en: "Nur Vakti screenshot" } },
+  },
+  {
+    slug: "zapfile",
+    name: "ZapFile",
+    accent: "#facc15",
+    bg: "linear-gradient(150deg, #2a2408 0%, #12100a 60%, #0a0a0c 100%)",
+    kind: { tr: "SaaS platformu", en: "SaaS platform" },
+    owner: { tr: "Müşteri projesi", en: "Client project" },
+    platform: { tr: "Web · tarayıcı içinde çalışır", en: "Web · runs in the browser" },
+    link: { href: "https://www.zapfile.xyz/", label: { tr: "zapfile.xyz'yi ziyaret et", en: "Visit zapfile.xyz" } },
+    summary: {
+      tr: "PDF, görsel, ses ve günlük işler için ücretsiz dosya araçlarını tek çatıda toplayan, dosyaları sunucuya yüklemeden doğrudan tarayıcıda işleyen platform.",
+      en: "A platform of free tools for PDFs, images, audio and everyday tasks that processes files right in the browser, without uploading them.",
+    },
+    overview: {
+      tr: [
+        "ZapFile'ı sıfırdan geliştirdik: bilgi mimarisi, arayüz sistemi, performans ve yayın birlikte kurgulandı. Araçların neredeyse tamamı dosyayı cihazdan çıkarmadan, WebAssembly ve tarayıcı API'leriyle çalışıyor.",
+        "Ziyaretçi dosyasını sürükleyip bıraktığında hangi araçları kullanabileceğini görüyor; hesap açmak gerekmiyor. Araç kütüphanesi kategoriler ve aramayla düzenli kalacak şekilde büyütüldü.",
+      ],
+      en: [
+        "We built ZapFile from the ground up, covering information architecture, the interface system, performance and release. Almost every tool runs without the file leaving the device, using WebAssembly and browser APIs.",
+        "Visitors drop a file and immediately see which tools apply, with no account needed. The tool library grew with categories and search so it stays easy to navigate.",
+      ],
+    },
+    facts: [
+      { value: "67", label: { tr: "ücretsiz araç", en: "free tools" } },
+      { value: "25", label: { tr: "PDF aracı", en: "PDF tools" } },
+      { value: "15", label: { tr: "görsel aracı", en: "image tools" } },
+      { value: "0", label: { tr: "zorunlu hesap", en: "accounts required" } },
+    ],
+    features: [
+      { tr: "Dosyalar sunucuya yüklenmeden tarayıcıda işlenir", en: "Files are processed in the browser, never uploaded" },
+      { tr: "Dosyayı bırak, uygun araçları anında gör", en: "Drop a file, instantly see the tools that fit" },
+      { tr: "PDF birleştirme, imzalama, OCR, Word/Excel dönüştürme", en: "Merge, sign, OCR and convert PDFs to Word/Excel" },
+      { tr: "Cihaz üzerinde yapay zekâ ile arka plan silme", en: "On-device AI background removal" },
+      { tr: "Kategori ve aramayla düzenli araç kütüphanesi", en: "Tool library organised by category and search" },
+      { tr: "Mobil uyumlu, karanlık temalı arayüz", en: "Responsive, dark-themed interface" },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "WebAssembly", "pdf-lib", "Vercel"],
+    gallery: { type: "web" },
+  },
+  {
+    slug: "hasimoglu",
+    name: "Haşimoğlu Yapı ve Mantolama",
+    accent: "#3b82f6",
+    bg: "linear-gradient(150deg, #0b2547 0%, #0a1830 60%, #070d1a 100%)",
+    kind: { tr: "Kurumsal web sitesi", en: "Corporate website" },
+    owner: { tr: "Müşteri projesi", en: "Client project" },
+    platform: { tr: "Web · mobil öncelikli", en: "Web · mobile-first" },
+    link: { href: "https://hasimogluyapimantolama.com/", label: { tr: "Siteyi ziyaret et", en: "Visit the site" } },
+    summary: {
+      tr: "İstanbul'da mantolama ve dış cephe uygulamaları yapan firma için, ziyaretçiyi hızlıca ücretsiz keşif talebine götüren, mobil öncelikli ve SEO odaklı kurumsal site.",
+      en: "A mobile-first, SEO-focused corporate site for an Istanbul insulation and facade company, built to turn visitors into free site-survey requests.",
+    },
+    overview: {
+      tr: [
+        "Sitenin tek bir işi var: doğru kişiyi hızlıca keşif talebine ulaştırmak. Bu yüzden ilk ekranda hizmet, güven unsurları ve WhatsApp ile tek dokunuşla iletişim bir arada.",
+        "Hizmet sayfaları, sık yapılan hatalar, çalışma süreci ve mantolama rehberi yazıları; hem ziyaretçinin karar vermesine yardım ediyor hem de arama motorlarında görünürlük sağlıyor.",
+      ],
+      en: [
+        "The site has one job: get the right visitor to a survey request fast. The first screen combines services, trust signals and one-tap WhatsApp contact.",
+        "Service pages, common mistakes, the work process and guide articles help visitors decide and give the site search visibility.",
+      ],
+    },
+    facts: [],
+    features: [
+      { tr: "WhatsApp ve telefonla tek dokunuşla iletişim", en: "One-tap contact via WhatsApp and phone" },
+      { tr: "Hizmet detay sayfaları ve çalışma süreci", en: "Service detail pages and work process" },
+      { tr: "Mantolama rehberi blog yazıları", en: "Insulation guide blog articles" },
+      { tr: "Sık sorulan sorular ve müşteri yorumları", en: "FAQ and customer reviews" },
+      { tr: "Ayarlanabilir çerez tercihleri", en: "Adjustable cookie preferences" },
+      { tr: "Mobil öncelikli, hızlı açılan tasarım", en: "Mobile-first, fast-loading design" },
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "Vercel"],
+    gallery: { type: "web" },
+  },
+  {
+    slug: "loguna",
+    name: "Loguna",
+    accent: "#8b5cf6",
+    bg: "linear-gradient(150deg, #2b1a5c 0%, #160f33 60%, #0b0818 100%)",
+    kind: { tr: "Eğitim ve analiz platformu", en: "Education & analytics platform" },
+    owner: { tr: "Müşteri projesi", en: "Client project" },
+    platform: { tr: "Web · Android", en: "Web · Android" },
+    link: { href: "https://loguna.com.tr/", label: { tr: "loguna.com.tr'yi ziyaret et", en: "Visit loguna.com.tr" } },
+    summary: {
+      tr: "YKS ve LGS'ye hazırlanan öğrenciler için müfredat takibi, net analizi, sıralama tahmini, haftalık plan ve akıllı koçu tek uygulamada toplayan ücretsiz platform.",
+      en: "A free platform for YKS and LGS students that combines curriculum tracking, score analysis, ranking estimates, weekly planning and a smart coach.",
+    },
+    overview: {
+      tr: [
+        "Öğrencilerin birkaç farklı uygulama yerine tek yerde çalışabilmesi için konu takibini, deneme analizini ve planlamayı tek deneyimde birleştirdik.",
+        "TYT, AYT ve LGS için müfredat hazır geliyor; öğrenci denemelerini girdikçe zayıf konular, tahmini puan ve sıralama bandı otomatik güncelleniyor.",
+      ],
+      en: [
+        "We combined topic tracking, mock-exam analysis and planning into one experience, so students don't have to juggle several apps.",
+        "The TYT, AYT and LGS curricula come ready; as students log mock exams, weak topics, estimated score and ranking update automatically.",
+      ],
+    },
+    facts: [
+      { value: "1500+", label: { tr: "konu ve alt konu", en: "topics & subtopics" } },
+      { value: "6", label: { tr: "modül", en: "modules" } },
+      { value: "3", label: { tr: "sınav türü: TYT · AYT · LGS", en: "exams: TYT · AYT · LGS" } },
+      { value: "%100", label: { tr: "ücretsiz", en: "free" } },
+    ],
+    features: [
+      { tr: "Konu konu müfredat takibi", en: "Topic-by-topic curriculum tracking" },
+      { tr: "Deneme net analizi ve gelişim grafikleri", en: "Mock-exam score analysis and progress charts" },
+      { tr: "Puan hesaplayıcı ve sıralama tahmini", en: "Score calculator and ranking estimate" },
+      { tr: "Haftalık plan ve bildirimli hatırlatmalar", en: "Weekly plan with reminder notifications" },
+      { tr: "Veriye göre günlük konu önerileri", en: "Data-driven daily topic suggestions" },
+      { tr: "Rozetler ve motivasyon sistemi", en: "Badges and motivation system" },
+    ],
+    stack: ["React", "TypeScript", "Vite", "Firebase", "Capacitor"],
+    gallery: { type: "web" },
+  },
+  {
+    slug: "fruit-merge",
+    name: "Fruit Merge – Meyve Birleştir",
+    accent: "#fb923c",
+    bg: "radial-gradient(circle at 30% 20%, #ffd7a8 0%, #ff9d6c 45%, #e2537a 100%)",
+    icon: "/assets/projeler/fruit-merge-ikon.webp",
+    kind: { tr: "Mobil oyun", en: "Mobile game" },
+    owner: { tr: "Kendi ürünümüz", en: "Our own product" },
+    platform: { tr: "Android", en: "Android" },
+    link: { href: "https://play.google.com/store/apps/details?id=com.loguna.app", label: { tr: "Google Play'de incele", en: "View on Google Play" } },
+    summary: {
+      tr: "Aynı meyveleri birleştirip daha büyüğünü elde ettiğin, sakin ve renkli bir fizik tabanlı bulmaca oyunu. Reklamsız ve internetsiz oynanır.",
+      en: "A calm, colourful physics puzzle where matching fruits merge into bigger ones. Ad-free and playable offline.",
+    },
+    overview: {
+      tr: [
+        "Fruit Merge'ü tek dokunuşla oynanan, herkesin saniyeler içinde anlayacağı bir oyun olarak tasarladık. Meyveler gerçek fizikle kavanozda yuvarlanıyor; iki aynı meyve değince bir üst boyuta dönüşüyor.",
+        "Kalıcı koleksiyon, açılabilir temalar ve kombo sistemi oyunu uzun süre ilginç tutuyor. Oyun 28 dilde, reklamsız ve internet gerektirmeden çalışıyor.",
+      ],
+      en: [
+        "We designed Fruit Merge as a one-tap game anyone understands in seconds. Fruits roll in the jar with real physics; two matching fruits merge into the next size.",
+        "A persistent collection, unlockable themes and a combo system keep it interesting. It runs in 28 languages, ad-free and offline.",
+      ],
+    },
+    facts: [
+      { value: "11", label: { tr: "meyve tasarımı", en: "fruit designs" } },
+      { value: "28", label: { tr: "dil desteği", en: "languages" } },
+      { value: "0", label: { tr: "reklam", en: "ads" } },
+    ],
+    features: [
+      { tr: "Tek dokunuşla oynanış", en: "One-tap gameplay" },
+      { tr: "Gerçekçi fizik motoru", en: "Realistic physics engine" },
+      { tr: "Kalıcı meyve koleksiyonu", en: "Persistent fruit collection" },
+      { tr: "Açılabilir renk temaları", en: "Unlockable colour themes" },
+      { tr: "Bonus puanlı kombo sistemi", en: "Combo system with bonus points" },
+      { tr: "İnternet gerektirmez", en: "No internet required" },
+    ],
+    stack: ["TypeScript", "Vite", "Matter.js", "Capacitor", "Android"],
+    gallery: { type: "phone", count: 4, alt: { tr: "Fruit Merge ekran görüntüsü", en: "Fruit Merge screenshot" } },
+  },
+  {
+    slug: "pulse",
+    name: "PULSE: Refleks Oyunu",
+    accent: "#a855f7",
+    bg: "radial-gradient(circle at 70% 15%, #ff8bd1 0%, #8b5cf6 45%, #3b2bd9 100%)",
+    icon: "/assets/projeler/pulse-ikon.webp",
+    kind: { tr: "Mobil oyun", en: "Mobile game" },
+    owner: { tr: "Kendi ürünümüz", en: "Our own product" },
+    platform: { tr: "Android", en: "Android" },
+    link: { href: "https://play.google.com/store/apps/details?id=com.ayvex.pulse", label: { tr: "Google Play'de incele", en: "View on Google Play" } },
+    summary: {
+      tr: "Topun dönen çemberde tam hedefe geldiği anda dokunduğun, kombolarla puanın katlandığı, rengârenk ve hızlı bir tek dokunuşluk refleks oyunu.",
+      en: "A fast, colourful one-tap reflex game: tap when the ball hits the target on a spinning ring and multiply your score with combos.",
+    },
+    overview: {
+      tr: [
+        "PULSE'ta her isabet topu biraz daha hızlandırıyor; amaç akışı koruyabildiğin kadar korumak. Mükemmel vuruşlar Turbo barını dolduruyor, kombolar ve Ateş modu puanı katlıyor.",
+        "Üç oyun modu, seviyeyle açılan on dünya, günlük görevler ve paylaşılabilir skor kartı oyuncuyu geri getiriyor. Oyun hesap, reklam ve veri toplama olmadan tamamen çevrimdışı çalışıyor.",
+      ],
+      en: [
+        "In PULSE every hit speeds the ball up; the goal is to keep the flow alive. Perfect hits fill the Turbo bar, while combos and Fire mode multiply the score.",
+        "Three modes, ten worlds unlocked by levelling, daily quests and a shareable score card keep players coming back. It runs fully offline with no account, no ads and no data collection.",
+      ],
+    },
+    facts: [
+      { value: "3", label: { tr: "oyun modu", en: "game modes" } },
+      { value: "10", label: { tr: "renkli dünya", en: "colourful worlds" } },
+      { value: "6", label: { tr: "dil", en: "languages" } },
+      { value: "0", label: { tr: "reklam", en: "ads" } },
+    ],
+    features: [
+      { tr: "Tek elle oynanan tek dokunuş kontrolü", en: "One-handed, one-tap control" },
+      { tr: "Turbo barı, kombolar ve Ateş modu", en: "Turbo bar, combos and Fire mode" },
+      { tr: "Kalkan, yavaşlatma, 2x puan güçlendirmeleri", en: "Shield, slow-mo and 2x score power-ups" },
+      { tr: "Klasik, Sonsuz ve 60 sn Zamana Karşı", en: "Classic, Endless and 60-second Time Attack" },
+      { tr: "XP ödüllü günlük görevler", en: "Daily quests with XP rewards" },
+      { tr: "Paylaşılabilir skor kartı", en: "Shareable score card" },
+    ],
+    stack: ["Android", "Offline-first"],
+    gallery: { type: "phone", count: 6, alt: { tr: "PULSE ekran görüntüsü", en: "PULSE screenshot" } },
+  },
+];
